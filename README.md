@@ -8,7 +8,7 @@ Controlled research investigation of AI-based analytic essay scoring against the
 .
 ├── data/
 │   ├── README.md           # Dataset provenance & attribution
-│   └── raw/                # Downloaded corpus & manifest (gitignored)
+│   └── raw/                # Downloaded corpus CSVs & rubric (gitignored)
 ├── scripts/
 │   └── download_data.py    # Downloads & extracts ELLIPSE corpus + rubric
 ├── .env.example            # Template for API keys (copy to .env)

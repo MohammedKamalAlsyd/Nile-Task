@@ -1,4 +1,4 @@
-"""Shallow-clone the ELLIPSE corpus into `data/raw/` and unlock its zip archives.
+"""Download and unpack the ELLIPSE corpus flat into `data/raw/`.
 
 Source: https://github.com/scrosseye/ELLIPSE-Corpus (Crossley et al., 2023)
 Usage:  uv run python scripts/download_data.py [--force]
@@ -7,83 +7,72 @@ Usage:  uv run python scripts/download_data.py [--force]
 from __future__ import annotations
 
 import argparse
-import json
-import zipfile
+import shutil
 from pathlib import Path
 
+import pyzipper
 from git import Repo
 from git.util import rmtree
 
 REPO_URL = "https://github.com/scrosseye/ELLIPSE-Corpus.git"
 DEFAULT_OUT = Path(__file__).resolve().parent.parent / "data" / "raw"
+KEEP_EXTENSIONS = {".csv", ".docx"}
 ZIP_PASSWORDS = {
     "ELLIPSE_Final_github_test.zip": b"ellipse_test",
     "ellipsis_raw_rater_scores_anon_all_essay.zip": b"ellipse_raw_data",
 }
 
 
-def clone_corpus(out_dir: Path, force: bool = False) -> str:
-    """Shallow-clone the ELLIPSE GitHub repo and return its commit SHA."""
-    if out_dir.exists() and force:
-        rmtree(out_dir)
-
-    if (out_dir / ".git").exists():
-        repo = Repo(out_dir)
-        print(f"[skip] Already cloned at {out_dir}")
-    else:
-        print(f"[clone] {REPO_URL} -> {out_dir}")
-        repo = Repo.clone_from(REPO_URL, out_dir, depth=1)
-
-    sha = repo.head.commit.hexsha
-    repo.close()
-    return sha
+def extract_flat(archive: Path, out_dir: Path, password: bytes) -> None:
+    """Extract files from a password-protected zip directly into `out_dir`."""
+    with pyzipper.AESZipFile(archive, "r") as zf:
+        for info in zf.infolist():
+            name = Path(info.filename).name
+            if info.is_dir() or "__MACOSX" in info.filename or name.startswith("._"):
+                continue
+            with zf.open(info, pwd=password) as src, (out_dir / name).open("wb") as dst:
+                shutil.copyfileobj(src, dst)
 
 
-def extract_zip(archive: Path, dest_dir: Path, password: bytes) -> list[str]:
-    """Unlock a password-protected archive (uses pyzipper for AES zips)."""
+def download_corpus(out_dir: Path, force: bool = False) -> None:
+    """Shallow-clone the repo into a temp dir, keep only data/rubric files, and clean up."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    if not force and (out_dir / "ELLIPSE_Final_github_test.csv").exists():
+        print(f"[skip] Dataset already present in {out_dir}")
+        return
+
+    tmp_dir = out_dir / "_tmp_clone"
+    if tmp_dir.exists():
+        rmtree(tmp_dir)
+
     try:
-        import pyzipper
+        print(f"[clone] {REPO_URL}")
+        repo = Repo.clone_from(REPO_URL, tmp_dir, depth=1)
+        commit_sha = repo.head.commit.hexsha[:10]
+        repo.close()
 
-        opener = pyzipper.AESZipFile
-    except ImportError:
-        opener = zipfile.ZipFile
+        for file in tmp_dir.iterdir():
+            if file.is_file() and file.suffix.lower() in KEEP_EXTENSIONS:
+                shutil.move(str(file), out_dir / file.name)
 
-    extracted: list[str] = []
-    try:
-        with opener(archive, "r") as zf:
-            for member in zf.namelist():
-                if member.endswith("/") or "__MACOSX" in member or Path(member).name.startswith("._"):
-                    continue
-                zf.extract(member, path=dest_dir, pwd=password)
-                extracted.append(str((dest_dir / member).relative_to(archive.parent)))
-    except NotImplementedError as exc:
-        raise RuntimeError(
-            f"{archive.name} uses AES encryption. Run `uv sync` and re-run with `uv run`."
-        ) from exc
-    return extracted
+        for zip_name, password in ZIP_PASSWORDS.items():
+            archive = tmp_dir / zip_name
+            if archive.exists():
+                print(f"[extract] {zip_name} -> {out_dir}")
+                extract_flat(archive, out_dir, password)
+
+        print(f"Done! Files saved to {out_dir} (commit {commit_sha})")
+    finally:
+        if tmp_dir.exists():
+            rmtree(tmp_dir)
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Clone and unpack the ELLIPSE corpus.")
+    parser = argparse.ArgumentParser(description="Download and unpack the ELLIPSE corpus.")
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT)
-    parser.add_argument("--force", action="store_true", help="Re-clone from scratch.")
+    parser.add_argument("--force", action="store_true", help="Re-download and overwrite files.")
     args = parser.parse_args()
-
-    out_dir = args.out_dir.resolve()
-    commit_sha = clone_corpus(out_dir, force=args.force)
-
-    extracted: dict[str, list[str]] = {}
-    for zip_name, password in ZIP_PASSWORDS.items():
-        archive = out_dir / zip_name
-        if archive.exists():
-            dest = out_dir / "extracted" / archive.stem
-            dest.mkdir(parents=True, exist_ok=True)
-            print(f"[extract] {zip_name} -> {dest}")
-            extracted[zip_name] = extract_zip(archive, dest, password)
-
-    manifest = {"repo": REPO_URL, "commit_sha": commit_sha, "extracted": extracted}
-    (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-    print(f"Done! Pinned commit: {commit_sha[:10]}")
+    download_corpus(args.out_dir.resolve(), force=args.force)
 
 
 if __name__ == "__main__":
