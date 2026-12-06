@@ -1,0 +1,97 @@
+# =============================================================================
+# Data & Artifacts (never commit raw/processed datasets or private brief PDFs)
+# =============================================================================
+data/*
+!data/.gitkeep
+!data/README.md
+
+# Take-home brief PDF (keep private / out of public repo)
+One-Week Technical Challenge*.pdf
+
+# =============================================================================
+# Secrets & Environment Variables
+# =============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Testing, linting & type checking
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# =============================================================================
+# Notebooks & Scratch
+# =============================================================================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+scratch/
+tmp/
+
+# =============================================================================
+# ML Models, Weights, Caches & Logs
+# =============================================================================
+models/
+checkpoints/
+adapters/
+huggingface_cache/
+.cache/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.gguf
+*.onnx
+logs/
+*.log
+wandb/
+
+# =============================================================================
+# IDE & OS
+# =============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
