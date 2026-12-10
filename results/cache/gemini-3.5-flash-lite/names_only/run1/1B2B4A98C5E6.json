@@ -1,0 +1,57 @@
+{
+  "essay_id": "1B2B4A98C5E6",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:01:35.169505+00:00",
+  "latency_s": 8.308,
+  "parse_attempts": 1,
+  "prompt_tokens": 290,
+  "output_tokens": 442,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "I like this own because if students is in class room in take a test someone cal for him",
+      "justification": "The writer attempts to connect clauses using basic conjunctions, but repetitive run-on structures impede logical flow."
+    },
+    "syntax": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "maybe he is confused about his test and he is fail in his test",
+      "justification": "Sentence structures are overly simplistic and marred by severe structural fragments and non-standard clause formations."
+    },
+    "vocabulary": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "he is forget what hi is steady about",
+      "justification": "Lexical choice is extremely limited and includes inappropriate word forms like steady instead of studying."
+    },
+    "phraseology": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "in take a test",
+      "justification": "The writing lacks natural multi-word chunks, relying instead on awkward literal translations and severe collocation errors."
+    },
+    "grammar": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "if students is in class room in take a test",
+      "justification": "Frequent errors in subject-verb agreement, verb tenses, and prepositions undermine basic grammatical accuracy."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "I thing it is own big problem",
+      "justification": "Frequent spelling and punctuation errors, such as thing for think and own for one, interfere with readability."
+    }
+  }
+}

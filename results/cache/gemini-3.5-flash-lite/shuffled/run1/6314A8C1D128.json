@@ -1,0 +1,57 @@
+{
+  "essay_id": "6314A8C1D128",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:50:42.408584+00:00",
+  "latency_s": 2.221,
+  "parse_attempts": 1,
+  "prompt_tokens": 1388,
+  "output_tokens": 682,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Example 1, a pottery class, a class where you can mold clay and make what the teacher ask you to make, can help you make new friends,be more focused depending on what your doing when making, shaping, talking about it with people who might enjoy that class with you, therefore will help you grow and move on in life.",
+      "justification": "The essay uses repeated transitional structures and phrases to connect ideas, but the paragraphs rely heavily on extremely long, run-on sentences that make the logical flow mechanical and repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Why students should participate is because you are taking a healthy risk and can benefit you in many ways depending on all of the activities like soccer can help with entertainment and boredom and like volleyball can help with strateging and self asteem, common theme in all of these is having to learn from them and find solutions to problems and can help you find new interest later in life, that is why i agree with the principle.",
+      "justification": "The text suffers from severe run-on sentence structures where multiple clauses and distinct thoughts are strung together with commas instead of proper coordination or punctuation."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "a class or sport is when two people wrestle it out and whoever taps out loses, can make you stronger faster and better at making up strategies that can influence on what you wanna do when your grown up",
+      "justification": "The vocabulary is minimally adequate for the topic, utilizing simple descriptive terms and occasional topic-related words alongside colloquial phrasing like 'wrestle it out'."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "can make you stronger faster and better at making up strategies that can influence on what you wanna do when your grown up",
+      "justification": "There is a narrow range of phraseology with noticeable awkward collocations and informal or unidiomatic phrasing such as 'influence on what you wanna do'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "a class where you can mold clay and make what the teacher ask you to make",
+      "justification": "Grammatical errors such as subject-verb agreement issues ('the teacher ask') and pronoun shifts are present throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "friends,be more focused depending on what your doing when making, shaping, talking about it",
+      "justification": "There are frequent punctuation and capitalization oversights, including missing spaces after commas and confusing 'your' with 'you're'."
+    }
+  }
+}

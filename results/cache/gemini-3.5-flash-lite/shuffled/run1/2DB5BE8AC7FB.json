@@ -1,0 +1,57 @@
+{
+  "essay_id": "2DB5BE8AC7FB",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:14:28.811654+00:00",
+  "latency_s": 1.958,
+  "parse_attempts": 1,
+  "prompt_tokens": 1671,
+  "output_tokens": 551,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Is a good idea for students graduate before 4 years high school because the students can take this year for take a military help or others activites to help the students in college, some student take this option better than others because this program make more easy the school year for some students.",
+      "justification": "The text relies heavily on run-on sentences with minimal effective transitional devices, showing only partially developed organization."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Is not bad to stay in school 4 years but this plan offer a better option to live before 4 years the plan is very well",
+      "justification": "Pervasive run-on structures and comma splices demonstrate basic sentence formation problems and a lack of control over complex syntax."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "the students can take this year for take a military help or others activites to help the students in college",
+      "justification": "The vocabulary is limited and elementary, featuring repetitive and sometimes imprecise word choices like 'military help'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "this program make more easy the school year",
+      "justification": "Frequent awkward collocations and non-standard phrasing, such as 'make more easy' instead of 'make easier', indicate weak control of English phraseology."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "when you recibe this plan you finish the school more early and that's better and more fast than others.",
+      "justification": "Grammatical errors involving tense, missing subjects, incorrect comparative forms, and prepositions occur throughout the text."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The program make more easey your high school yaers",
+      "justification": "Frequent spelling errors like 'easey' and 'yaers', along with missing capitalization and punctuation, cause noticeable distractions."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "176EC75DBB38",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:57:57.728643+00:00",
+  "latency_s": 9.746,
+  "parse_attempts": 1,
+  "prompt_tokens": 855,
+  "output_tokens": 544,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "There are many advantages and disadvantages of graduating high school in three years.",
+      "justification": "The essay uses basic transitional devices and repetitive structure to connect ideas, resulting in limited and mechanical cohesion."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "If the student start college one year early, so the student have so many advantage to graduate from the college one year early and he can do some work or he can start applying for the jobs a year early or he can apply to several jobs.",
+      "justification": "Sentence structures are predominantly simple or awkwardly chained together with coordinating conjunctions and conditional errors."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The fact most of the student do this is to safe a year and they can take a break for an year or they can do some work or start college early.",
+      "justification": "Word choice is elementary and heavily repetitive throughout the text, with frequent lexical errors such as using 'safe' instead of 'save'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "do not have enough time to give my friends and family",
+      "justification": "The essay features unnatural collocations and awkward phrasal expressions that deviate from standard native English usage."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Mostly students who have completed high school in three years instead of four years they suggest that it can safe a lot of time.",
+      "justification": "Frequent grammatical errors include subject-verb agreement issues, redundant pronoun usage, and incorrect tense or modal constructions."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "For example if i have to finish high school in three years, then i won't have enough time to give my friends and family",
+      "justification": "There are consistent mechanical errors such as lowercase 'i', missing punctuation marks, and improper comma splices."
+    }
+  }
+}

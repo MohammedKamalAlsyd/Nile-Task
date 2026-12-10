@@ -1,0 +1,57 @@
+{
+  "essay_id": "31A831175A3F",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:19:43.564382+00:00",
+  "latency_s": 4.305,
+  "parse_attempts": 1,
+  "prompt_tokens": 1578,
+  "output_tokens": 512,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "In another words if you got new job in fast food restaurant then you need someone who is experts in the that particular spot.",
+      "justification": "The text relies on basic, repetitive transitional phrases and shows limited control over logical sequencing across sentences."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Most likely the people make there ideas to invent or make something that will be use in the future.",
+      "justification": "The essay displays severe structural issues in sentence formation, including awkward clauses and frequent syntactic confusion."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Because when you are at work and your manager is really strict and also you wanna ask for the race then you need the ability to convince that person.",
+      "justification": "The vocabulary range is narrow with noticeable word choice errors, such as using 'race' instead of 'raise'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "some people need the guidance from experts, some people ask from there older siblings about the things",
+      "justification": "The phraseology is repetitive and exhibits frequent misuses of standard collocations and prepositions."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Then for the help i will go to my brother because he been working and living here for 25 years.",
+      "justification": "There are pervasive errors in verb tenses, subject-verb agreement, and missing auxiliary verbs throughout the text."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "self reliance own efforts and abilities about there ideas and there own instincts.",
+      "justification": "Errors in capitalization, punctuation, and homophones such as 'there' instead of 'their' are frequent and distracting."
+    }
+  }
+}

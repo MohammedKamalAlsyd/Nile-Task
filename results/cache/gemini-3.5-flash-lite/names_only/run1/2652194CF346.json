@@ -1,0 +1,57 @@
+{
+  "essay_id": "2652194CF346",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:10:51.962448+00:00",
+  "latency_s": 7.722,
+  "parse_attempts": 1,
+  "prompt_tokens": 700,
+  "output_tokens": 494,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "On the other hand, electives courses are not important to take during high school.",
+      "justification": "The writer uses transitional phrases like On the other hand and Secondly to connect paragraphs, though the logical progression is occasionally weak."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "This is good idea because we could have a quicker way to graduate early.",
+      "justification": "The essay demonstrates control over simple and compound-complex sentence structures, but lacks advanced syntactic variety."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Courses like art or band isn't needed during our life because majority of us humans don't like drawing or playing instruments.",
+      "justification": "The vocabulary is largely basic and repetitive, utilizing everyday terms with limited precision."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Secondly, family issues is a way why mostly half of the students choose to graduate early",
+      "justification": "Several phrasal constructions and collocations sound unnatural or awkward, such as 'is a way why'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Courses like art or band isn't needed during our life",
+      "justification": "Grammatical errors are present, including subject-verb agreement issues like 'courses... isn't'."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Many professional jobs that require a master degree the employees that have more school hours are most likely to get a better paycheck",
+      "justification": "Punctuation is generally acceptable, but run-on structures and missing commas in complex sentences detract from overall mechanical control."
+    }
+  }
+}

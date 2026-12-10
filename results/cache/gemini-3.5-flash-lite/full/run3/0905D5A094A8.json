@@ -1,0 +1,57 @@
+{
+  "essay_id": "0905D5A094A8",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:03:19.384770+00:00",
+  "latency_s": 2.211,
+  "parse_attempts": 1,
+  "prompt_tokens": 1571,
+  "output_tokens": 497,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Because for many people is their first job and they don't have experience in none type of job.",
+      "justification": "The text displays basic cohesive links like 'Because' and 'So', but overall logical progression is frequently disrupted by repetitive structures and somewhat disjointed transitions."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "So how they can have experience, if they never work.",
+      "justification": "Sentence formation suffers from frequent word order errors, missing auxiliary inversions in questions, and awkward clause integration."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Most companies or employers are looking employ person who has experience in the work.",
+      "justification": "Vocabulary is narrow and basic, showing frequent missing articles, prepositions, and imprecise word choices regarding employment terminology."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "don't have experience in none type of job",
+      "justification": "The essay relies heavily on awkward phrasal patterns, double negatives, and non-standard collocations instead of natural lexical bundles."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "The companies or employers have to look firstly for someone how wants to work",
+      "justification": "Grammatical errors are pervasive throughout the text, including subject-verb agreement issues, relative pronoun confusion, and incorrect verb forms."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I think the employers can evaluated to the employee during a couple of time",
+      "justification": "Punctuation and capitalization are mostly functional, but spelling and punctuation control are hindered by frequent grammatical and drafting errors."
+    }
+  }
+}

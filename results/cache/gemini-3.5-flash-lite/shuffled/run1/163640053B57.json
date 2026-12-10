@@ -1,0 +1,57 @@
+{
+  "essay_id": "163640053B57",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:57:22.658077+00:00",
+  "latency_s": 11.848,
+  "parse_attempts": 1,
+  "prompt_tokens": 1414,
+  "output_tokens": 572,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Furthermore, people shouldn't act like they are someone or something else to be cool or to fit in and people shouldn't have to feel the need to hate who they are because people made fun of it.",
+      "justification": "The writer uses transitional words like Furthermore to connect ideas, though the paragraphs are lengthy and rely on repetitive structural links."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Even thought, most people act like their someone else to be cool or to get more attention from their friends, not everyone does it for the same reason, some people do it because they truly don't like who they really are...",
+      "justification": "Simple, compound, and complex sentences are present, though run-on structures and comma splices appear in more complex sentences."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People and specially kids are alwasy influenced by the things they watch and the people they hangout with.",
+      "justification": "The vocabulary is minimally adequate for the topic, lacking precise distinctions and showing basic word choice limitations."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "force their self to prtend like they are someone else so that they could fit in with people and places they couln't before.",
+      "justification": "The phrasing shows misuse and awkward collocations such as force their self and prtend like."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "First, you as a person and as yourself is worth more then what the world is trying to change you in to.",
+      "justification": "Frequent errors in grammar and usage are evident, including subject-verb agreement issues and incorrect prepositions."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Even thought, most people act like their someone else...",
+      "justification": "Spelling errors such as thought instead of though, their instead of they're, alwasy, religon, in sted, and becuse are frequent and distracting."
+    }
+  }
+}

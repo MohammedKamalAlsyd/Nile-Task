@@ -1,0 +1,57 @@
+{
+  "essay_id": "AD6A562C13A3",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:14:47.019672+00:00",
+  "latency_s": 2.014,
+  "parse_attempts": 2,
+  "prompt_tokens": 1347,
+  "output_tokens": 480,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "A few things a person can accomplish by working is work, goals, and, even dreams.",
+      "justification": "This sentence demonstrates basic and somewhat repetitive organizational patterns typical of Band 3 text structuring."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If people don't do anything then there just going to be lazy and aren't going to accomplish anything.",
+      "justification": "The writer employs simple, compound, and complex sentence structures, but with limited variety and noticeable structural flaws."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "A few things a person can accomplish by working is work, goals, and, even dreams.",
+      "justification": "The vocabulary range is relatively narrow and repetitive, relying heavily on basic words like 'work' and 'goals'."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Always working can achieve little things.",
+      "justification": "The text shows evident use of basic phrasal patterns and common collocations without much idiomatic variety."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Those goals were that that person was going to lose weight, become manager of your, and visit your family.",
+      "justification": "There are several noticeable errors in grammar and usage, including pronoun confusion and awkward phrasing."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "With time and patients that person can visit their parents",
+      "justification": "Developing use of conventions is evident, featuring spelling errors like 'patients' for 'patience' and missing punctuation."
+    }
+  }
+}

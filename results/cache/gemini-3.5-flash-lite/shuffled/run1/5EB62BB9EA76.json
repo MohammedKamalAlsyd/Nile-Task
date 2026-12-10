@@ -1,0 +1,57 @@
+{
+  "essay_id": "5EB62BB9EA76",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:44:44.930223+00:00",
+  "latency_s": 1.807,
+  "parse_attempts": 1,
+  "prompt_tokens": 1850,
+  "output_tokens": 475,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Organization generally controlled; cohesive devices used but limited in type; Some repetitive, mechanical, or faulty use of cohesion use within and/or between sentences and paragraphs.",
+      "justification": "The text is generally organized with basic transitional phrases, but some linkages feel repetitive or slightly mechanical."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If we want to invent something, we get to use our knowledge very hard making sure that we make it real, by which we grow our knowledge.",
+      "justification": "Simple, compound, and complex sentences are present, though more complex structures occasionally contain formation errors."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "There is many advantages from our imaginating power.",
+      "justification": "The vocabulary range is minimally adequate for the topic, featuring some non-standard word forms and occasional inaccuracies."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "In this suituation also imagination is important for their desired thougts.",
+      "justification": "Phrases and collocations are used understandably, though with noticeable spelling errors and occasional awkward phrasing."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "There is many advantages from our imaginating power.",
+      "justification": "There are noticeable errors in grammar and usage, such as subject-verb agreement issues."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Albert Einsten",
+      "justification": "Conventions show a developing control with spelling errors like proper name misspellings that can sometimes be distracting."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "38B5AFD473E1",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:27:01.910591+00:00",
+  "latency_s": 6.582,
+  "parse_attempts": 4,
+  "prompt_tokens": 1295,
+  "output_tokens": 457,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Second reason,Is it can help the older students on communicating with other students.",
+      "justification": "The text is generally organized into paragraphs, but transitional phrasing and idea connections are somewhat mechanical and repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "For help a student you can get a skill like you can help people out better.",
+      "justification": "There is an attempt at varied sentence structures, but structural awkwardness and run-on phrasing are frequent."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "It help on communicating with other people.",
+      "justification": "The vocabulary range is basic and repetitive, relying heavily on simple terms like 'help' and 'people'."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "they what a job that help people out",
+      "justification": "Phrasal patterns show frequent misuse and non-idiomatic collocations such as 'help on communicating'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "It help the younger students to understand thing better if some one helps them out.",
+      "justification": "Grammatical errors involving subject-verb agreement and pluralization occur throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Second reason,Is it can help the older students on communicating with other students.",
+      "justification": "Punctuation errors, such as missing spaces after commas and incorrect capitalization, are noticeably distracting."
+    }
+  }
+}

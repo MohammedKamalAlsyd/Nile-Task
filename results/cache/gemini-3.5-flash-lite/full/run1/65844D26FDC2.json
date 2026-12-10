@@ -1,0 +1,57 @@
+{
+  "essay_id": "65844D26FDC2",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:52:00.291480+00:00",
+  "latency_s": 10.27,
+  "parse_attempts": 1,
+  "prompt_tokens": 1929,
+  "output_tokens": 629,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The first reason i think that you should be yourself in this world is because, there are a lot of people who are going to judge you no matter how you act.",
+      "justification": "Paragraph transitions are attempted, but ideas are often repetitive and run together with limited advanced cohesive devices."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I agree to this statement i feel like you should be yourself in this world, because why would you try to be like everyone if you could be yourself and live your life how you want it to be and if people judnge toy then you dont have to worry about it becsue your not like evyone else you diffrent and are very great.",
+      "justification": "The writing relies heavily on run-on sentences containing multiple clauses strung together with conjunctions and punctuation errors."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I love the way i am i love myself I would not triad myself for nothing in this world.",
+      "justification": "The vocabulary is basic and repetitive, featuring incorrect word choices such as 'triad' instead of 'trade'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.85,
+      "quote": "why would you want to be the same like everyone else",
+      "justification": "The text contains awkward phrasing and non-standard collocations throughout."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "i fell like if you choose to be like everyone else you would not be special or different out of anyone else because you are the same as everyone else",
+      "justification": "There are frequent grammatical errors, including missing articles, incorrect verb forms, and spelling confusion such as 'fell' for 'feel'."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "i have another example, so like say if everyone acted the same then there will be no fun in jokes and having fun because evyone is the same so if people are diffrent then they will have a great time becasue they are not the reast they dont know how they going to respond or how are they going to act.",
+      "justification": "The essay lacks proper capitalization for the pronoun 'i', contains numerous spelling errors, and lacks standard punctuation like terminal periods in long run-on sentences."
+    }
+  }
+}

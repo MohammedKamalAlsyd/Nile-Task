@@ -1,0 +1,57 @@
+{
+  "essay_id": "64FA1F7F556F",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:50:56.318719+00:00",
+  "latency_s": 9.708,
+  "parse_attempts": 1,
+  "prompt_tokens": 1841,
+  "output_tokens": 612,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Other reason why I agree with his statement is: a person can be inspired to make their dreams true because of this frase, and the last reason is that we've to be enthusiastic persons to overcome our problems.",
+      "justification": "The writer attempts to structure the essay with transitional phrases like first of all and the last reason, but the overall progression of ideas feels repetitive and mechanically formulaic."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Wen you're doing something that you like , but you see that other people are doing it better than you and you wanna be like them, what are you going to do?, are you going to stop doing it, or you are going to keep doing it and each day be better than the last day.",
+      "justification": "Although the writer attempts long, complex sentences with multiple clauses, the syntax becomes run-on and structurally confused."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "if you're playing for a good and reconized team of soccer, but one day the coach doesn't lets you play in a game because you're not good enough as is required to play",
+      "justification": "The vocabulary range is basic and repetitive, utilizing everyday terms with occasional awkward word choices like reconized."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "make their dreams true",
+      "justification": "The writer relies on awkward collocations and misused phrasal patterns such as make their dreams true instead of make their dreams come true."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "How does it proves that constancy make us a successful person?.",
+      "justification": "The text contains frequent grammatical errors, including subject-verb agreement issues and incorrect auxiliary verb usage."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "When we're talking about the Fatrmer British Prime Minister Winton Churchill and his frase success consists of going from faillure to faillure without loss of enthusiasm",
+      "justification": "Frequent spelling errors like Fatrmer, Winton, frase, and faillure, along with missing quotation marks and punctuation issues, noticeably distract from the text."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "03E6BECDC070",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:02:53.479173+00:00",
+  "latency_s": 2.13,
+  "parse_attempts": 1,
+  "prompt_tokens": 1480,
+  "output_tokens": 518,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "To begin with,school is where we get to make our friends and can have experiences with new opportunities.",
+      "justification": "The essay demonstrates generally controlled organization with standard transitional phrases, though some transitions like 'Although... nevertheless' are misused."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Although, students can save their time by attending online classes nevertheless,students might use their notes on the test without their teacher's consent and students can become unsocial because they will not get to meet new people or will not able to hangout with their friends.",
+      "justification": "A mix of simple, compound, and complex sentences is present, but longer sentences suffer from run-on structures and punctuation errors."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People uses technology to make their life more comfortable.",
+      "justification": "The vocabulary is minimally adequate for the topic, using common words with some basic word form errors like 'unsocial' instead of 'antisocial'."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "take advantages for not attending school",
+      "justification": "The text shows evident use of phrases, but features noticeable collocate misuses such as 'take advantages for' instead of 'take advantage of'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People uses technology to make their life more comfortable.",
+      "justification": "There are several grammatical errors in agreement and usage throughout the essay, such as subject-verb agreement issues."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Furthermore,online classes are not worth it for students.",
+      "justification": "Punctuation errors, such as missing spaces after commas, are frequent and somewhat distracting throughout the text."
+    }
+  }
+}

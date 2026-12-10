@@ -1,0 +1,57 @@
+{
+  "essay_id": "0905D5A094A8",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:37:02.272514+00:00",
+  "latency_s": 4.413,
+  "parse_attempts": 2,
+  "prompt_tokens": 714,
+  "output_tokens": 460,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "Because for many people is their first job and they don't have experience in none type of job.",
+      "justification": "The writer uses basic transitional words like 'Because' and 'So', but overall structural progression is repetitive and disjointed."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "So how they can have experience, if they never work.",
+      "justification": "The sentence structures are predominantly simple or poorly formed complex clauses with frequent word-order errors in questions."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "Most companies or employers are looking employ person who has experience in the work.",
+      "justification": "The vocabulary is repetitive and relies on basic terms with noticeable gaps in word choice and derivations."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "give to then the opportunity to try it.",
+      "justification": "Frequent awkward collocations and non-idiomatic phrasing indicate weak control over natural English word combinations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "The companies or employers have to look firstly for someone how wants to work",
+      "justification": "The text contains persistent grammatical errors including missing infinitive markers, incorrect pronouns, and subject-verb agreement issues."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "I",
+      "justification": "There are occasional punctuation and capitalization errors, including a stray dangling pronoun letter on its own line."
+    }
+  }
+}

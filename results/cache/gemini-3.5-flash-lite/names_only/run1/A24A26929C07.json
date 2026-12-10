@@ -1,0 +1,57 @@
+{
+  "essay_id": "A24A26929C07",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:34:03.241671+00:00",
+  "latency_s": 2.314,
+  "parse_attempts": 1,
+  "prompt_tokens": 536,
+  "output_tokens": 497,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "These are the reasons why students should not be required to take a music, a drama, or an art class.",
+      "justification": "The text uses basic transitional phrases and repetitive reiterations to link ideas, resulting in a somewhat mechanical flow."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "It should be considered an elective class for students, because it is useless for some students art classes do not apply to some students, help them in their future, and is not part of some of the students interest.",
+      "justification": "The writer relies heavily on simple and run-on compound-complex sentences with frequent clunky phrasing."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "These art classes are only applied to students that have a passion and/or have interest for these subjects.",
+      "justification": "The vocabulary is simple and repetitive, frequently reusing basic words like class, students, and arts."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Some students art classes is not their interest.",
+      "justification": "Collocations and phrasal patterns are awkward and unidiomatic, such as mismatched subject-verb formulations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Some students art classes is not their interest.",
+      "justification": "Frequent grammatical errors include subject-verb agreement issues and fragmented clause structures."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example: like a future career, a student wants to be become part of the medical field...",
+      "justification": "Punctuation is occasionally misused, though basic sentence capitalization and spelling are mostly controlled."
+    }
+  }
+}

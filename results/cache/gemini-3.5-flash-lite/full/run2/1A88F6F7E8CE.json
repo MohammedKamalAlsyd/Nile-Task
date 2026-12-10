@@ -1,0 +1,57 @@
+{
+  "essay_id": "1A88F6F7E8CE",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:59:14.678945+00:00",
+  "latency_s": 2.07,
+  "parse_attempts": 1,
+  "prompt_tokens": 1436,
+  "output_tokens": 529,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Also you do not have to go stritets to college you can take a break for a litel bed or you can work and save some money for the college so when you start going to college it will be easeir for you to focs in your stude not work and study in the same time.",
+      "justification": "The essay relies heavily on run-on sentences and repetitive transitional words like 'Also' with limited control over logical sequencing."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "saving time it's good idea for everyone all of us some time we need extra time to do somthing but we dont have it.",
+      "justification": "There are pervasive sentence structure problems such as run-ons and missing copular verbs."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "the benfet of it ,saving time,money.",
+      "justification": "The vocabulary range is quite narrow and basic, showing frequent spelling and word-choice inaccuracies like 'benfet'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "work and study in the same time.",
+      "justification": "Phrasal patterns are misused or non-standard, such as 'in the same time' instead of 'at the same time'."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "a lot of pepole strageal with that when high school students graduate in four years.",
+      "justification": "Grammatical errors are frequent throughout, involving verb tenses, subject-verb agreement, and missing articles."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "So i am with high school students graduate early.",
+      "justification": "Punctuation and capitalization are poorly controlled, evidenced by lowercase 'i' and missing terminal punctuation in places."
+    }
+  }
+}

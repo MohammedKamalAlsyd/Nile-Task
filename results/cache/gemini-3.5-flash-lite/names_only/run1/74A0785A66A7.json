@@ -1,0 +1,57 @@
+{
+  "essay_id": "74A0785A66A7",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T19:03:15.622403+00:00",
+  "latency_s": 7.673,
+  "parse_attempts": 1,
+  "prompt_tokens": 948,
+  "output_tokens": 503,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "First of all: many people think that is good to their child to be in their home playing",
+      "justification": "The essay attempts to organize points with transitional phrases like 'First of all', but overall paragraph structure and logical flow are disjointed."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "Technology allow many people to cmplete many tasks and be contact with their people who live far away.",
+      "justification": "Sentences frequently suffer from run-on structures, comma splices, and heavily convoluted phrasing that obscures the intended meaning."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "adults people by doing job work in their house they stop speding time with their family.",
+      "justification": "Word choice is very basic, repetitive, and often imprecise, utilizing awkward collocations like 'job work'."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "they don't what they are doing or want.",
+      "justification": "The writing contains numerous unidiomatic expressions and missing auxiliary verbs that disrupt natural phrasing."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "Technology have a nevative and a positive effect in poeple lives.",
+      "justification": "Frequent grammatical errors include subject-verb agreement issues, tense inconsistencies, and incorrect prepositions throughout the text."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "he does't sleep alot he is tired and he sleeping in the cleses his grades are not that good.",
+      "justification": "The essay is heavily impacted by spelling mistakes, missing apostrophes, and a lack of proper punctuation like terminal periods."
+    }
+  }
+}

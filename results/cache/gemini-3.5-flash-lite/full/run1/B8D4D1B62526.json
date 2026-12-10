@@ -1,0 +1,57 @@
+{
+  "essay_id": "B8D4D1B62526",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:44:19.932549+00:00",
+  "latency_s": 8.799,
+  "parse_attempts": 1,
+  "prompt_tokens": 1773,
+  "output_tokens": 510,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "In the first place, attend school instead of take classes from home would benefit students to identify talents and potentials",
+      "justification": "The essay uses standard transitional phrases like 'In the first place' and 'Finally' to structure paragraphs, though some mechanical repetition occurs."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "However; the question is students would benefit from being able to attend class from home?",
+      "justification": "A mix of simple, compound, and complex sentences is attempted, but structural errors and improper punctuation appear in more complex formulations."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Generic_Name went to numerous fascinating fill trips of her Floral Design Class.",
+      "justification": "The vocabulary is adequate for the topic with some less common words, but lexical choices and word forms sometimes lack precision or contain errors like 'fill trips'."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "With out a doubt, school provides knowledge, values, and skills",
+      "justification": "While some phrasal bundles are used, there are noticeable misuses and awkward phrasal constructions like 'With out a doubt' and 'take classes at home'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "It is seems to me that attend school instead of take classes from home would benefit students",
+      "justification": "Frequent grammatical errors in verb forms, infinitives, and subject-verb agreement appear throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "However; the question is students would benefit",
+      "justification": "Punctuation conventions are handled poorly with frequent misuse of semicolons and missing question marks or apostrophes."
+    }
+  }
+}

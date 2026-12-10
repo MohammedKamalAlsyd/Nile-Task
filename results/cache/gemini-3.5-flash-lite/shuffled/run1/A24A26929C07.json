@@ -1,0 +1,57 @@
+{
+  "essay_id": "A24A26929C07",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:34:11.042143+00:00",
+  "latency_s": 3.599,
+  "parse_attempts": 1,
+  "prompt_tokens": 1393,
+  "output_tokens": 510,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "These are the reasons why students should not be required to take a music, a drama, or an art class.",
+      "justification": "The essay uses basic transitional framing and repetition to organize paragraphs, though cohesion is somewhat mechanical."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example: like a future career, a student wants to be become part of the medical field and the student has to take an art class than a class that is teaching about medicine and helping others.",
+      "justification": "The text contains a mix of simple and complex sentences, but longer constructions suffer from structural confusion and run-on tendencies."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "These art classes are only applied to students that have a passion and/or have interest for these subjects.",
+      "justification": "Vocabulary is minimally adequate for discussing the topic, but lacks precision and relies heavily on repetitive word choices."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "It should be considered an elective class for students, because it is useless for some students art classes do not apply to some students...",
+      "justification": "Grammar and usage show noticeable errors, particularly in clause coordination and redundant phrasing."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some students art classes is not their interest.",
+      "justification": "There are distinct grammatical errors such as subject-verb agreement issues and awkward noun phrase possessives."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Students should not be required to take a music, a drama, or an art class.",
+      "justification": "Punctuation, capitalization, and spelling are generally controlled and do not significantly impede readability."
+    }
+  }
+}

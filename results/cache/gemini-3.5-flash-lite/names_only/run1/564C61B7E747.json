@@ -1,0 +1,57 @@
+{
+  "essay_id": "564C61B7E747",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:40:03.333535+00:00",
+  "latency_s": 5.397,
+  "parse_attempts": 2,
+  "prompt_tokens": 615,
+  "output_tokens": 478,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "1st first,you can always master anything you put your minds to be up for the game be prepared",
+      "justification": "The text relies on repetitive transitions and run-on phrasing, making the overall organization difficult to follow."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "with my thesis you will always grow no matter whatever you master beyond and over the moons you will always always mastered something and grow, prefect become great in every ways, However being chanellege is always fun to do.",
+      "justification": "The sentence structures are severely tangled with run-ons, comma splices, and a lack of proper subordination."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "situationship its just help you and guard you to do better",
+      "justification": "The vocabulary includes inappropriate slang and basic repetitions that limit precision and academic tone."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "I strong disagree with, what",
+      "justification": "The essay displays awkward collocations and frequent unnatural phrasing throughout."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "reason they didn't study the follow days so they fail just because they didnt study they fail",
+      "justification": "Numerous grammatical errors, including tense inconsistencies and missing articles, hinder comprehension."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "That why i disagree with Author Ralph waldo Emerson wrote",
+      "justification": "Punctuation errors, capitalization mistakes, and spelling issues are pervasive across the entire text."
+    }
+  }
+}

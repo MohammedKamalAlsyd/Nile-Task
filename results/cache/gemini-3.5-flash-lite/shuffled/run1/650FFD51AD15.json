@@ -1,0 +1,57 @@
+{
+  "essay_id": "650FFD51AD15",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:51:45.819924+00:00",
+  "latency_s": 2.828,
+  "parse_attempts": 1,
+  "prompt_tokens": 1620,
+  "output_tokens": 552,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Otherwise, there are good resources online from school is better way to study in home, some peoples student can join to the video conferencing to complete the homework and they can share information about the homework assignment.",
+      "justification": "The text displays partially developed organization with run-on sentences and imprecise transitions between ideas."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Study from home online is good idea instead go to school class, they do not have to ride the bus and walk and it is easier to study to home.",
+      "justification": "The writing relies on basic sentence patterns with frequent structural problems like missing prepositions and fused clauses."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "all the personal staff of the school can assign a homework to the students using the email address and schedule for when they need to complete the class homework as a classmate.",
+      "justification": "Vocabulary range is narrow with awkward word choices and inappropriate phrasing that can distort meaning."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "and can worry for pass the school year, all the personal staff of the school can assign a homework to the students",
+      "justification": "There are many errors in grammar and usage throughout the text, including incorrect prepositions and verb forms."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "written this reasons it is possible that may assists to the school to get remediation classes",
+      "justification": "Grammatical errors are frequent, showing poor control over verb tenses, participles, and agreement."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Finally, all students in general it is consider that they need to sign a sheet for a agreement regarding that they use a trust resource and never cheat on their test...",
+      "justification": "Punctuation and capitalization conventions are developing, with run-on structures and missing punctuation leading to some distraction."
+    }
+  }
+}

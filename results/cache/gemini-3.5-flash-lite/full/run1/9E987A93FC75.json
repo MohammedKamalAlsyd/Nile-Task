@@ -1,0 +1,57 @@
+{
+  "essay_id": "9E987A93FC75",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:29:44.421218+00:00",
+  "latency_s": 2.086,
+  "parse_attempts": 1,
+  "prompt_tokens": 1552,
+  "output_tokens": 500,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "In addition, it teaches us to keep on trying until we succeeded.",
+      "justification": "The writer uses transitional phrases like 'In addition' to connect ideas, though paragraph transitions are occasionally repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For examples, when one person love someone and his been longing to tell her feeling but he finds out that he already have someone, it is hard for him to move on and he knows that he have to let her go.",
+      "justification": "The essay contains a mix of simple, compound, and complex sentences, but longer complex sentences frequently suffer from structural strain and agreement errors."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Failure is like a mistake that some of us had to go through quite sometimes.",
+      "justification": "The vocabulary is adequate to discuss the topic, but word choice is often basic and contains awkward phrasal combinations."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "strive themselves for perfection",
+      "justification": "Phrases like 'strive themselves' demonstrate unnatural collocation and misuse of standard lexical bundles."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Each has a different failures.",
+      "justification": "Frequent grammatical errors such as subject-verb and determiner-noun disagreements are present throughout the text."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "For examples, failing on one or two of your favorite classes,or failing to graduate in highschool.",
+      "justification": "Punctuation and capitalization are generally controlled, though minor spacing errors before commas and spelling issues like 'highschool' occur."
+    }
+  }
+}

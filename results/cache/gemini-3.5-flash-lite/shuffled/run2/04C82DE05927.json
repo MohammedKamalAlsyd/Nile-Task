@@ -1,0 +1,57 @@
+{
+  "essay_id": "04C82DE05927",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:55:40.513915+00:00",
+  "latency_s": 7.032,
+  "parse_attempts": 1,
+  "prompt_tokens": 1428,
+  "output_tokens": 486,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "something i want to accomplished is to graduate at the top of mclass because it will be really special for my family and me.",
+      "justification": "The text relies on basic and repetitive transitional links like 'because' and 'and', showing only partial development in text organization."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "i want go to college but i want to pick a really small carer and easy but at the same time something i want and like.",
+      "justification": "Simple and compound sentences are present, but there are noticeable errors in sentence formation and run-on structures."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "i want to pick a really small carer and easy",
+      "justification": "The vocabulary is basic and limited, with misspelled and inappropriate word choices such as 'carer' instead of career."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "go to have some fun or do something else",
+      "justification": "The essay displays a narrow range of phrasal patterns with repetitive use of basic lexical bundles."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "not all my sisters graduated from high school or didn't go to college.",
+      "justification": "There are frequent grammatical errors and issues with usage throughout the text, including tense shifts and double negatives."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "something i want to accomplished is to graduate at the top of mclass",
+      "justification": "Punctuation and capitalization are almost entirely absent, alongside frequent spelling mistakes."
+    }
+  }
+}

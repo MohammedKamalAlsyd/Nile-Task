@@ -1,0 +1,57 @@
+{
+  "essay_id": "AD7F1F3996C9",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:39:44.254829+00:00",
+  "latency_s": 9.09,
+  "parse_attempts": 1,
+  "prompt_tokens": 714,
+  "output_tokens": 511,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "One, reason why schools should extend the school day it would let students learn more in their classes.",
+      "justification": "The essay uses basic transitional markers to structure the paragraphs, though some transitions are mechanically repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Students with less time in class struggle on test day where they only know the main points in the units and not all the points where an extended days with more class time would have time to teach all the points.",
+      "justification": "The writing contains a mix of simple and complex sentence structures, but occasionally relies on overly long, run-on constructions."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The school would not be behind on teaching they would be ahead on teaching.",
+      "justification": "The vocabulary is generally adequate for conveying the main ideas, but remains somewhat repetitive and basic throughout."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "have more touch on activities in a science class",
+      "justification": "Some collocations and idiomatic expressions sound unnatural or translated directly from thought rather than native usage."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Students could not take it any more with the stress their grades in their classes would drop.",
+      "justification": "Simple grammatical structures are generally controlled, but occasional errors such as run-on sentences and missing prepositions occur."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Second, reason why having an extended school day for four day is a good idea students would have a longer weekend.",
+      "justification": "Punctuation errors, such as missing commas after introductory phrases and comma splices, are noticeable throughout the text."
+    }
+  }
+}

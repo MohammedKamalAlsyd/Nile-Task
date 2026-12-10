@@ -1,0 +1,57 @@
+{
+  "essay_id": "1EA990257725",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:05:47.148273+00:00",
+  "latency_s": 3.47,
+  "parse_attempts": 1,
+  "prompt_tokens": 1099,
+  "output_tokens": 546,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Another reason of why I think that failure could lead us to the best things in life, is because if we dont't try, we won't never know if it could be possible.",
+      "justification": "The essay uses recurring transitional phrases like 'Another reason of why' to structure the arguments, though some links feel repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example, when I started learning how to draw or paint, there were many reasons that almost made me forgot about my dream.",
+      "justification": "The writer successfully handles complex sentences containing subordinate clauses, although there are minor structural errors present."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Failure in life, for me is just another opportunity to try again something but with the same or more enthusiasm.",
+      "justification": "Vocabulary is generally adequate and clear, utilizing appropriate thematic words like enthusiasm and experience, but lacks advanced precision."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "One of the mean reasons was that I didn't have enough materials to make a simple peace of art",
+      "justification": "Several non-idiomatic expressions and lexical confusions appear throughout the text, such as 'mean reasons' instead of 'main reasons'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "And is fine to failure in order to find success, we just have to stand up and try again",
+      "justification": "The text contains frequent grammatical errors, including missing subjects, tense inconsistencies, and incorrect word forms like 'failure' instead of 'fail'."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I know that I still have a lot to learn, i'll keep follow my dream",
+      "justification": "Punctuation and capitalization errors are noticeable, including comma splices, lowercase pronouns, and apostrophe omissions."
+    }
+  }
+}

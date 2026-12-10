@@ -1,0 +1,57 @@
+{
+  "essay_id": "37423449B879",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:21:12.883625+00:00",
+  "latency_s": 9.179,
+  "parse_attempts": 1,
+  "prompt_tokens": 1455,
+  "output_tokens": 550,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Also think about this kids will get more passing grades because they will get less distracted in their classes but that's if we are allowed to use our phones on our free times or in our lunch.",
+      "justification": "The essay uses basic transitional elements and informal conversational markers to connect ideas, but the flow is often repetitive and run-on."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "And I don't think that this could hurt someone or something why cant we have the right to be able to use our phones in our free time we got nothing else to do so we might as well do it on something that we like.",
+      "justification": "There is an attempt at complex sentences, but run-on clauses and fused sentences demonstrate significant structural control issues."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "We should also have the ability to use our iPods or electronics what ever we have as long as it's safe.",
+      "justification": "The vocabulary is basic, repetitive, and informal, relying on general terms rather than precise lexical choices."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Than just teacher taking them away because they are using them in class.",
+      "justification": "The phrasing is conversational and somewhat awkward, featuring misused lexical items like starting a clause with 'Than'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "because ewe are the ones that want to bring and use.",
+      "justification": "Grammatical errors such as missing objects, pronoun confusion, and tense shifts appear frequently throughout the text."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "And if not we you teachers should just take them away and have a parent call school and get it back.",
+      "justification": "Punctuation is largely neglected, resulting in run-on sentences, missing commas, and missing apostrophes."
+    }
+  }
+}

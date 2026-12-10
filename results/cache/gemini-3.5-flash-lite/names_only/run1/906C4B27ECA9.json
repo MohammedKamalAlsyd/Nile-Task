@@ -1,0 +1,57 @@
+{
+  "essay_id": "906C4B27ECA9",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:17:41.564646+00:00",
+  "latency_s": 6.353,
+  "parse_attempts": 1,
+  "prompt_tokens": 585,
+  "output_tokens": 521,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "First, if student can show self control in a learning environment.",
+      "justification": "The text uses basic organizational transitional words like First, Second, and Finally, but cohesion is hindered by fragmented sentences and loose paragraph structures."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "First, if student can show self control in a learning environment. I think to enforce this rule student have to put they cellphones away every time they enter a classroom.",
+      "justification": "Sentence structures are overly simplistic and feature frequent fragmentation where dependent clauses are punctuated as complete sentences."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "To allow cellphone in a learning environment students have to prove them self that they have self control .",
+      "justification": "The vocabulary is repetitive and basic, relying on everyday terms like self control and learning environment with limited academic variation."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "ever once in a wild",
+      "justification": "The writing contains unnatural phrasing and idiom malapropisms such as 'ever once in a wild' instead of 'every once in a while'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I think that if the student can show that they have enough self control, they should be allowed to use there cellphones.",
+      "justification": "Grammatical errors are frequent, particularly regarding pronoun-antecedent agreement and homophone confusion such as 'there' instead of 'their'."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "inconclution, if they school staff can show the students",
+      "justification": "There are numerous mechanical errors including capitalization issues, missing apostrophes, spelling mistakes like 'inconclution', and awkward spacing before punctuation."
+    }
+  }
+}

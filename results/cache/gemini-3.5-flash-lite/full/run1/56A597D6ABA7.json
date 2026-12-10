@@ -1,0 +1,57 @@
+{
+  "essay_id": "56A597D6ABA7",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:41:30.154277+00:00",
+  "latency_s": 9.518,
+  "parse_attempts": 2,
+  "prompt_tokens": 1639,
+  "output_tokens": 534,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Others believe that being inactive is necessary because it is the only way for your body to rest",
+      "justification": "The writer uses transitional phrasing to introduce contrasting viewpoints across paragraphs, though some paragraph connections rely on repetitive sentence structures."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Thomas Jefferson once wrote \"Determine to be idle... It is wonderful how much may be done if we are always doing\", he believed that the more we do the more we achieve...",
+      "justification": "The essay contains a mix of simple, compound, and complex sentences, but also features run-on sentence structures and comma splices in more elaborate formulations."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "People who don't rest enough suffer from things such as; depression, headaches, insomnia, and in extreme cases memory loss.",
+      "justification": "The vocabulary is generally adequate for the topic with relevant terms like 'insomnia' and 'depression', but lacks precision in other parts."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "go through our day to day tasks",
+      "justification": "Common collocations and lexical bundles are present and mostly appropriate, although they show limited variety and some slight awkwardness."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Resting is necessary in our lives because with ought it we wouldn't be able to efficiently go through our day to day tasks...",
+      "justification": "There are noticeable grammatical and usage errors, such as the misspelling 'with ought' and minor tense or agreement slips."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "...things such as; depression, headaches, insomnia...",
+      "justification": "Punctuation conventions are inconsistently applied, including an unnecessary semicolon before a list and several run-on sentences."
+    }
+  }
+}

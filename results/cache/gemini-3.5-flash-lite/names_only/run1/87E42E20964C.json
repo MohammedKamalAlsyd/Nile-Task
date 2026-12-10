@@ -1,0 +1,57 @@
+{
+  "essay_id": "87E42E20964C",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:15:21.617983+00:00",
+  "latency_s": 3.439,
+  "parse_attempts": 1,
+  "prompt_tokens": 447,
+  "output_tokens": 473,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "First important thing for success never loss the enthusiasm",
+      "justification": "Transition words and organizational devices are used, but the flow is occasionally disrupted by run-on structures and missing connectors."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "you failed you can come back to fix those mistakes and become better and more strong to be more successful.",
+      "justification": "The sentence structures frequently rely on comma splices and simple coordination rather than varied subordination."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "without enthusiasm you're loss ,you can't do anything without energy and perseverance",
+      "justification": "The vocabulary is generally basic with some appropriate words like perseverance, though it includes word form errors such as loss instead of lost."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "you can't success in the first try",
+      "justification": "Collocations and lexical chunks are often unnatural, as seen in the phrase 'can't success' instead of 'can't succeed'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "in order to graduated you have to do ESOL tests",
+      "justification": "Frequent grammatical errors, including tense inconsistencies and incorrect verb forms like 'graduated', impede overall control."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "i agree with this quote",
+      "justification": "There are noticeable mechanical errors throughout the text, notably the lack of capitalization for the pronoun 'i' and incorrect punctuation spacing."
+    }
+  }
+}

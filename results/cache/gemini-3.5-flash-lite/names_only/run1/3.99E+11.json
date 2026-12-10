@@ -1,0 +1,57 @@
+{
+  "essay_id": "3.99E+11",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:17:55.615112+00:00",
+  "latency_s": 2.415,
+  "parse_attempts": 2,
+  "prompt_tokens": 536,
+  "output_tokens": 565,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.95,
+      "quote": "Another reason why I'm against student's having to take extracurricular activities unwillingly is that some student's don't enjoy any of the activities that the school has to offer",
+      "justification": "The writer uses clear transitional phrases like Another reason to structure the paragraphs and guide the reader through the argument."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "What would you do is this situation, would you voice your opinion and try to change the situation or would you go along with your principal's decision of making you join a extracurricular activity?",
+      "justification": "The text demonstrates a mix of simple and complex sentence structures, occasionally featuring run-on elements or comma splices."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "This is the case for a lot of student's, which is why I disagree that student's should have to at least be in one extracurricular activity.",
+      "justification": "The vocabulary is generally appropriate for the argument but relies on common, everyday terms and repeats key phrases."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "In conclusion, I disagree strongly with the decision that student should be in at least one extracurricular activity.",
+      "justification": "Phrases are mostly natural and understandable, though some idiomatic expressions and prepositional uses are slightly awkward."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "It should be a choice if the student want's to join activity or not because in this period of time",
+      "justification": "Grammatical errors are frequent, particularly with missing articles and subject-verb agreement issues."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "This is the case for a lot of student's, which is why I disagree that student's should have to at least be in one extracurricular activity.",
+      "justification": "There are consistent mechanical and punctuation errors, notably the persistent misuse of apostrophes for plural nouns."
+    }
+  }
+}

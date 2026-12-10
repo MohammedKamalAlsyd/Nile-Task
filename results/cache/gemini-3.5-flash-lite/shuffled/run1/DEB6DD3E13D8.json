@@ -1,0 +1,57 @@
+{
+  "essay_id": "DEB6DD3E13D8",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:52:17.465336+00:00",
+  "latency_s": 6.839,
+  "parse_attempts": 1,
+  "prompt_tokens": 1419,
+  "output_tokens": 555,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example when I was in fifth grade I had two activates that I did an they were basketball and there was a club named on my road...",
+      "justification": "The text shows general organization and some basic cohesive devices, but sentences tend to run together in long, unpunctuated chains."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If it is good for you if you stay after school to do activities like sports or work on the year book you can also work on your homework if you need help.",
+      "justification": "The writer attempts a mix of sentence structures, but the long run-on complex sentence demonstrates limitations in syntactic control."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Most of the students in the school dont do any thing because they are to lazy or they have to take care of there siblings.",
+      "justification": "Vocabulary is minimally adequate for the topic with basic word choices and some spelling-related word formation issues."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I had a lot of fun when I was doing actives after school because I got to get away from my sisters and my mom...",
+      "justification": "The essay uses common phrases like 'a lot of fun' without much variety or sophistication."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Yes I agree with the principal. I agreed because students need to have at least 30 minuets out side.",
+      "justification": "There are noticeable errors in tense consistency ('agree' to 'agreed') and basic usage throughout."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Students should also be a part of an activity in there school because it is very fun.",
+      "justification": "Frequent mechanical errors, such as homophone confusion ('there' instead of 'their' and 'minuets' instead of 'minutes'), distract from the reading."
+    }
+  }
+}

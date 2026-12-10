@@ -1,0 +1,57 @@
+{
+  "essay_id": "3C05F5FC558A",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:11:46.250597+00:00",
+  "latency_s": 10.875,
+  "parse_attempts": 1,
+  "prompt_tokens": 1579,
+  "output_tokens": 513,
+  "scores": {
+    "cohesion": {
+      "score": 4.0,
+      "raw_score": 4.0,
+      "confidence": 0.9,
+      "quote": "That is why I feel it'd be better to have 4 years of school and take things nice and easy.",
+      "justification": "The essay uses appropriate transitional phrases and logical linking to maintain clear connections between ideas across paragraphs."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "If you take 3 years of school you might have to take classes during summer, may not be able to take elective classes, or might even have more school hours.",
+      "justification": "The writer employs a mix of simple and complex sentences, though some clauses are somewhat repetitive in structural pattern."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I believe that 4 years of high school would be a lot better because by then you'd have an idea of what you'd want your career to be.",
+      "justification": "The vocabulary range is minimally adequate for the topic, relying on common words rather than precise or sophisticated lexical choices."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.85,
+      "quote": "it's better to take your time and think things through",
+      "justification": "The writer uses recognizable phrases and collocations, but they are relatively basic and somewhat repetitive."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Your going to have to take all your required classes first meaning you won't have many electives.",
+      "justification": "There are noticeable grammatical errors, specifically homophone confusion like 'Your going' instead of 'You are going'."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "So Finally, you might be thinking",
+      "justification": "The text shows developing use of conventions with occasional capitalization and punctuation issues that mildly distract the reader."
+    }
+  }
+}

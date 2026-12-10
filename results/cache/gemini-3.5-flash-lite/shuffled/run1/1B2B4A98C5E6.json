@@ -1,0 +1,57 @@
+{
+  "essay_id": "1B2B4A98C5E6",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:01:58.240711+00:00",
+  "latency_s": 18.87,
+  "parse_attempts": 1,
+  "prompt_tokens": 1147,
+  "output_tokens": 454,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "I like this own because if students is in class room in take a test someone cal for him",
+      "justification": "The text lacks clear transitions and organization, relying on run-on structures with minimal and faulty cohesion."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "if students is in class room in take a test someone cal for him and he is forget what hi is steady about",
+      "justification": "Pervasive errors in sentence structure and basic word order cause significant confusion throughout the text."
+    },
+    "vocabulary": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "he is forget what hi is steady about",
+      "justification": "The vocabulary is extremely limited and includes inappropriate word forms and misspellings like steady for studying."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "I thing it is own big problem",
+      "justification": "Errors in grammar and usage appear throughout the passage, such as non-standard phrasing and subject-verb disagreements."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "students is in class room in take a test",
+      "justification": "Grammatical errors involving verb tenses, agreement, and prepositions are frequent and heavily impact readability."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "not allot phone and hi pot.",
+      "justification": "Spelling, punctuation, and capitalization errors are pervasive and significantly distract from the intended meaning."
+    }
+  }
+}

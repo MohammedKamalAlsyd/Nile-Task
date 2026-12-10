@@ -1,0 +1,57 @@
+{
+  "essay_id": "C62D1D39D2D9",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:48:54.264095+00:00",
+  "latency_s": 7.653,
+  "parse_attempts": 1,
+  "prompt_tokens": 756,
+  "output_tokens": 482,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "My first reason is on why a good attitude is the key to life is, everyday is a new day...",
+      "justification": "The writer uses transition phrases to introduce paragraphs, but frequent run-on sentences disrupt the overall logical flow."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "I will be giving my three examples I think, gives me a positive attitude in my every day life, and hopefully after reading it,it may help you find the positivity in you.",
+      "justification": "The sentence structures are overly repetitive and frequently feature comma splices and missing clause markers."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "...show sum positivity for them.",
+      "justification": "The word choice is generally basic and occasionally informal or misspelled, limiting precise expression."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "If I don't some character of appreciation then it's unfair to them...",
+      "justification": "The text contains non-idiomatic phrasing and awkward collocations like 'some character of appreciation' that sound unnatural."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "...because they feel like there doing something wrong...",
+      "justification": "There are noticeable grammatical errors including homophone confusion ('there' instead of 'they're') and subject-verb agreement issues."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "...reading it,it may help...",
+      "justification": "The essay displays frequent punctuation errors, such as missing spaces after commas and erratic capitalization."
+    }
+  }
+}

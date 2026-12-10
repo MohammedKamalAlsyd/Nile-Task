@@ -1,0 +1,57 @@
+{
+  "essay_id": "A0CC57255EF3",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:32:24.474317+00:00",
+  "latency_s": 2.121,
+  "parse_attempts": 1,
+  "prompt_tokens": 918,
+  "output_tokens": 536,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "When you dont show who you really are, you do things randomly and you don't do things for love just for doing it.",
+      "justification": "The essay uses basic transitional phrases and repetitive linking structures to connect ideas across paragraphs."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "If you trying to be like someone does not help because if the person who you want to be want want do die, you will gonna said the same thing that you want to die too and that does not demonstrate who you are.",
+      "justification": "Sentence structures frequently exhibit confusion and run-on tendencies with complex clause embeddings."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "My dad and my mom talk to her by telling her that she can listen her songs and love her but being like her is to much, you have to be yourself.",
+      "justification": "Word choice is simple and sometimes imprecise, relying on basic functional vocabulary to express concepts."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "I'm agree that our character is formed by influences beyond our control...",
+      "justification": "Non-idiomatic collocations and lexical errors like 'I'm agree' and 'graph the cigarette' appear throughout the text."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "he take out a cigarette of marijuana, he asked to smoke and I said no.",
+      "justification": "Frequent grammatical errors include tense shifts, missing auxiliary verbs, and subject-verb agreement issues."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "o one better than someone everyone are equal and everyone had the ability to learn.",
+      "justification": "Frequent punctuation and capitalization errors, such as missing capitalization at the start of sentences and misuse of apostrophes, are present."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "D4AAE80052F0",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:51:48.852299+00:00",
+  "latency_s": 7.17,
+  "parse_attempts": 1,
+  "prompt_tokens": 1620,
+  "output_tokens": 490,
+  "scores": {
+    "cohesion": {
+      "score": 4.0,
+      "raw_score": 4.0,
+      "confidence": 0.9,
+      "quote": "One example is about the time I had to choose between two camps, a cooking camp and a basketball camp.",
+      "justification": "Text organization is generally well controlled with appropriate transitions connecting ideas across sentences and paragraphs."
+    },
+    "syntax": {
+      "score": 4.0,
+      "raw_score": 4.0,
+      "confidence": 0.9,
+      "quote": "My dad was a babysitter when he was younger, so he gave me tips on how to please the family and how to find interest of their kids.",
+      "justification": "The writer demonstrates an appropriate use of simple, compound, and complex sentence structures with minor punctuation issues."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "His stories about each camp aided me in choosing the right camp.",
+      "justification": "The vocabulary is minimally adequate for the topic with some appropriate topic-related terms and occasional repetition."
+    },
+    "phraseology": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "When your about to go on a similar path as someone did they can give you tips...",
+      "justification": "Grammar and usage are mostly adequate, though there are minor mechanical errors like using 'your' instead of 'you're'."
+    },
+    "grammar": {
+      "score": 4.0,
+      "raw_score": 4.0,
+      "confidence": 0.9,
+      "quote": "After he told me that story I never let go of the handles and I didn't crash.",
+      "justification": "There is a good command of grammar and usage with minimal errors throughout the essay."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "People's experiences can boost your odds and give you advantages.",
+      "justification": "The writer uses recognizable collocations and lexical phrases, though sometimes repetitively without great variety."
+    }
+  }
+}

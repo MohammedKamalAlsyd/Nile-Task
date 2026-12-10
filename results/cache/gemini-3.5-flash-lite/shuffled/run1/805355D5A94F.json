@@ -1,0 +1,57 @@
+{
+  "essay_id": "805355D5A94F",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:13:47.187482+00:00",
+  "latency_s": 6.87,
+  "parse_attempts": 1,
+  "prompt_tokens": 1640,
+  "output_tokens": 490,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Initially, it is a terrible idea for students commit a career at a young age because students can be confuse.",
+      "justification": "The text uses transitional phrases to organize paragraphs, but the connections and references can be repetitive and occasionally faulty."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If students do not commit a career at a young age, themselves will be benefit.",
+      "justification": "While simple and some complex structures are attempted, there are persistent structural errors and awkward clause formations."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If someone commit a career, they need to start paying college and do extra time in school.",
+      "justification": "The vocabulary is limited with frequent inappropriate word choices and non-standard collocations like 'commit a career'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "he does not really know something about the career and he just go to made fun",
+      "justification": "The essay displays a narrow range of phrases with frequent misuses and unidiomatic expressions throughout."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Generic_Name was studying a Science career but, he decide to study other career because he does not understand science",
+      "justification": "There are frequent errors in verb tenses, subject-verb agreement, and basic grammatical usage."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Additionally,it is a terrible idea for students commit a career",
+      "justification": "Punctuation errors, such as missing spaces after commas, and spelling issues are developing and occasionally distracting."
+    }
+  }
+}

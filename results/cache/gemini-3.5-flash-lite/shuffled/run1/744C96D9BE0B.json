@@ -1,0 +1,57 @@
+{
+  "essay_id": "744C96D9BE0B",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T19:02:39.240741+00:00",
+  "latency_s": 9.771,
+  "parse_attempts": 1,
+  "prompt_tokens": 1746,
+  "output_tokens": 514,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "First reason you accomplish more being active is, when you want a goal in life you will try to reach it and find ways to accomplish your goal.",
+      "justification": "The essay uses standard transitional phrases to organize paragraphs, though some links feel slightly repetitive or mechanical."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "If a person is being active and doing something all the time you are most likely to accomplish a activity or job.",
+      "justification": "The text demonstrates a mix of simple, compound, and complex sentences with occasional awkward phrasing in complex structures."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Everyone in this world has to work hard and put effort to get our tasks done.",
+      "justification": "The vocabulary is minimally adequate for the topic with mostly common words and limited precision regarding subtle meanings."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Or if someone propose their self a goal to lose weight...",
+      "justification": "Phrases are mostly functional, but there are noticeable collocated errors like 'propose their self a goal'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People who are inactive most likely don't get that far in life and all they are doing is running away from responsibilites and build up tasks that will never go away.",
+      "justification": "There are some grammatical errors and tense/form inconsistencies present throughout the writing."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Life is all about diffcult task we run into but, we just have to defeat these tasks.",
+      "justification": "Conventions like capitalization and basic punctuation are mostly controlled, though minor spelling slips and comma misplacements occur."
+    }
+  }
+}

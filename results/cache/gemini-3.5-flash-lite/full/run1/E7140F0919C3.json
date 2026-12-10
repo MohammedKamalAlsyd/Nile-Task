@@ -1,0 +1,57 @@
+{
+  "essay_id": "E7140F0919C3",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:52:23.611139+00:00",
+  "latency_s": 1.945,
+  "parse_attempts": 1,
+  "prompt_tokens": 1727,
+  "output_tokens": 512,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "If day allowed the students not to be in classes they want students to take online classes it will be a problem",
+      "justification": "The text suffers from poor organization and run-on sentences that make the logical sequencing of ideas difficult to follow."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "They students need to take a test be for they Allowed you to do online classes date will help the students",
+      "justification": "Pervasive sentence structure errors and fused clauses dominate the writing, showing very limited command of syntax."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "some part in the world need this type of Education then students will learning different thing",
+      "justification": "The vocabulary is narrow and basic, heavily relying on repetitive word choices with frequent word form errors."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "some of the students will home to play video game at home",
+      "justification": "The phraseology is heavily misused and unidiomatic, resulting in expressions that obscure the intended meaning."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Some family are very poor because it will not work for the poor people to have the type of Education in they home date way the need some of the students in classes",
+      "justification": "Grammatical errors involving agreement, tense, pronouns, and preposition usage occur throughout the text."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "They students need to take a test be for they Allowed you to do online classes date will help the students",
+      "justification": "Frequent errors in spelling, capitalization, and punctuation appear throughout the essay, often making it difficult to determine sentence boundaries."
+    }
+  }
+}

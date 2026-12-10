@@ -1,0 +1,57 @@
+{
+  "essay_id": "3875FD41B005",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:11:24.550877+00:00",
+  "latency_s": 1.658,
+  "parse_attempts": 1,
+  "prompt_tokens": 1043,
+  "output_tokens": 482,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Everyone have to learn something of this life cause, they have to be somethig on the world like every one have to learn haw to live with they self and support they family and do inportan things",
+      "justification": "The text relies on extremely long run-on sentences connected by repetitive conjunctions with minimal structured paragraph transitions."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "because if you take out the school, Im goin to get better job.",
+      "justification": "Syntax is severely restricted to basic, repetitive clauses with frequent structural errors."
+    },
+    "vocabulary": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "the life is not deficult but you have to know how to live and how support you and how to get money",
+      "justification": "Vocabulary is elementary, highly repetitive, and lacks precision or academic range."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "take out the school",
+      "justification": "Collocations and idiomatic expressions are heavily influenced by native-language translation errors rather than natural English usage."
+    },
+    "grammar": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "IM agree with the things tha emerson want to do with me to be inportant in this world",
+      "justification": "Grammatical errors are pervasive throughout, including subject-verb agreement, tense usage, and prepositional errors."
+    },
+    "conventions": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "inportant",
+      "justification": "Mechanics, spelling, and punctuation show constant deviations from standard conventions, including missing periods and incorrect capitalization."
+    }
+  }
+}

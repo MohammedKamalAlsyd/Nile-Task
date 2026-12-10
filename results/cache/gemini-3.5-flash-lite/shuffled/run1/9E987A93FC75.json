@@ -1,0 +1,57 @@
+{
+  "essay_id": "9E987A93FC75",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:29:57.418518+00:00",
+  "latency_s": 1.871,
+  "parse_attempts": 1,
+  "prompt_tokens": 1552,
+  "output_tokens": 508,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "In addition, it teaches us to keep on trying until we succeeded.",
+      "justification": "The text is generally well controlled with appropriate transitional phrases connecting ideas across sentences."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For examples, failing on one or two of your favorite classes,or failing to graduate in highschool.",
+      "justification": "The writer employs a minimally adequate range of vocabulary with occasional awkward word forms and informal expressions."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Because, just like climbing a mango tree, is like working hard and finding out the way how someone would get the achievement they have wanted the most.",
+      "justification": "Simple, compound, and complex sentences are present, but more complex constructions often exhibit structural and phrasing errors."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Failures can be hard to take for something we worked so hard for or something that we needed or we wanted the most.",
+      "justification": "There are noticeable errors in grammar and usage throughout the essay, particularly involving subject-verb agreement and preposition choice."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Because, just like climbing a mango tree, is like working hard and finding out the way how someone would get the achievement they have wanted the most.",
+      "justification": "Phrases like 'climbing a mango tree' are evident, but they suffer from awkward repetitions and slight misuses."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Failure plays an important role to our success.",
+      "justification": "Spelling, capitalization, and punctuation are generally consistent with only minor errors that do not distract significantly."
+    }
+  }
+}

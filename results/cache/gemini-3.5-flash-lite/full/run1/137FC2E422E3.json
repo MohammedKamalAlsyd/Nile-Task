@@ -1,0 +1,57 @@
+{
+  "essay_id": "137FC2E422E3",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:54:44.381318+00:00",
+  "latency_s": 1.824,
+  "parse_attempts": 1,
+  "prompt_tokens": 1817,
+  "output_tokens": 500,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If you never failure you will never learn from it, life is not always perfect it has up and downs.",
+      "justification": "The essay uses basic transitional devices and conditional structures to connect ideas, but run-on sentences disrupt overall flow."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Every single people in the world is different from the way they talk to the way they think.",
+      "justification": "While some complex sentences are attempted, there are persistent structural errors and comma splices throughout."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If you want to be success you don't have to give up at anytime",
+      "justification": "The vocabulary is minimally adequate with frequent word form errors such as using 'success' instead of 'successful'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.85,
+      "quote": "you have to pass for a lot of unexpected things.",
+      "justification": "The text contains frequent awkward phrasing and preposition misuse, such as 'pass for' instead of 'go through'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "People has dreams and no matter what happen in your life you have to keep going until you achievement your goal.",
+      "justification": "Grammatical errors involving subject-verb agreement, verb forms, and tense are pervasive throughout the essay."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I am strong agree with churchill's statement because failure plays a important role in the pursuit of success.",
+      "justification": "Errors in capitalization of proper nouns like 'churchill', missing articles ('an important'), and punctuation issues are distracting."
+    }
+  }
+}

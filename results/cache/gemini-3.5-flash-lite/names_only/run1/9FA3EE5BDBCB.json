@@ -1,0 +1,57 @@
+{
+  "essay_id": "9FA3EE5BDBCB",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:30:57.516679+00:00",
+  "latency_s": 6.096,
+  "parse_attempts": 1,
+  "prompt_tokens": 590,
+  "output_tokens": 482,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "If a student takes it out during class the student won't concentrate on there school work.",
+      "justification": "The text relies heavily on repetitive sentence structures and limited cohesive ties to connect ideas."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "What i think the principal should do, allow students to bring there phones but they must be off and students can use there phones before school and after school.",
+      "justification": "The sentence structures are overly dependent on run-on clauses and basic coordination."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Some students can't live without there phones because they always use it to text or call people.",
+      "justification": "The vocabulary is simple, repetitive, and lacks academic or precise lexical variety."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Students start getting there phones like in 6th or 7th grade.",
+      "justification": "The writing exhibits unnatural phrasing and conversational idioms inappropriate for formal correspondence."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "If its on and it ringers during class the teacher will say turn it off.",
+      "justification": "Frequent grammatical errors, including incorrect verb forms ('ringers') and missing apostrophes ('its'), disrupt comprehension."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "What i think the principal should do,",
+      "justification": "The essay contains multiple mechanical errors, notably lowercase 'i' and pervasive homophone confusion ('there' instead of 'their')."
+    }
+  }
+}

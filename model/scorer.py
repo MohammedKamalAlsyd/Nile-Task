@@ -159,7 +159,7 @@ def score_essay(
             if attempt == max_retries:
                 raise
             wait_s = min(60.0, 10.0 * (2 ** (attempt - 1)))
-            print(f"[retry {attempt}/{max_retries}] {essay_id}/{condition}: {type(exc).__name__} -> {wait_s:.0f}s")
+            print(f"[retry {attempt}/{max_retries}] {essay_id}/{condition}: {type(exc).__name__} -> {wait_s:.0f}s", flush=True)
             time.sleep(wait_s)
 
     raise RuntimeError("Unreachable retry state")

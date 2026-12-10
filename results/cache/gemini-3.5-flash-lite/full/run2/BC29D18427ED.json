@@ -1,0 +1,57 @@
+{
+  "essay_id": "BC29D18427ED",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:16:10.497070+00:00",
+  "latency_s": 2.452,
+  "parse_attempts": 1,
+  "prompt_tokens": 1415,
+  "output_tokens": 430,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Those are just the many thing that I love.",
+      "justification": "The text relies on basic and somewhat repetitive transitional phrases to connect ideas, limiting the overall flow."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "That are all my examples why and how.",
+      "justification": "There are pervasive sentence structure problems, including run-on sentences joined by commas and non-standard clause formations."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "leaning how to speech french",
+      "justification": "Vocabulary usage is very basic with noticeable errors in word forms and choice, such as 'speech' instead of 'speak'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.85,
+      "quote": "a good different",
+      "justification": "The phrasing is frequently unnatural and relies on basic collocations with repetitions and misuses."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "their was this one movie it is called Generic_Name",
+      "justification": "Numerous grammatical errors, such as subject-verb agreement issues and incorrect verb tenses, occur throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "food ,culture ,fashion ,and art.",
+      "justification": "Punctuation conventions are handled poorly, notably with spaces placed before commas repeatedly."
+    }
+  }
+}

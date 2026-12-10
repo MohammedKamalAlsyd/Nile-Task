@@ -1,0 +1,57 @@
+{
+  "essay_id": "2FC4AFBC19C5",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:17:14.163794+00:00",
+  "latency_s": 3.766,
+  "parse_attempts": 1,
+  "prompt_tokens": 1595,
+  "output_tokens": 547,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, at this moment we are living in a world where horrible things happens, for example some teenagers have had decide to do shooters in some school and they have killed many students that they were the future of the nation.",
+      "justification": "The text uses basic transitional devices like First and for example, but cohesion is limited and sometimes repetitive across sentences and paragraphs."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Many teenagers getting in trouble with drugs, they decide to do drugs because they thing that it's something fun.",
+      "justification": "The essay displays basic sentence structures with notable errors such as missing main verbs and run-on constructions like comma splices."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "They decide to do drugs because they thing that it's something fun.",
+      "justification": "The vocabulary is elementary and repetitive, featuring misspellings like thing for think and awkward word choices such as do shooters."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "We must have to put more attention to the kids because we don't know with who they are been friend in the school",
+      "justification": "The text shows frequent awkward phrasing, non-standard collocations, and unnatural collocations like put more attention."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Some teenagers have had decide to do shooters in some school and they have killed many students that they were the future of the nation.",
+      "justification": "There are persistent errors in verb tenses, subject-verb agreement, and modal usage throughout the essay."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "we must have to care for a good education fot our kid so he won't do anything bad.",
+      "justification": "Punctuation and capitalization are frequently neglected, including lowercase sentence beginnings and spelling errors like fot."
+    }
+  }
+}

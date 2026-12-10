@@ -1,0 +1,57 @@
+{
+  "essay_id": "11952FBA5AE5",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:54:01.642581+00:00",
+  "latency_s": 14.027,
+  "parse_attempts": 1,
+  "prompt_tokens": 1456,
+  "output_tokens": 563,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Another reason why student's should not rush it is and not get that extra push to a big decision at a young age is because they need time to relax and slowly find what interests the student's to do;",
+      "justification": "The text demonstrates a developing control of organizational features, though some sentences rely on run-on structures and repetitive transitional phrasing."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Many believe that student's in some societies are expected to identify there career as soon as they enter high school, but others tend to think differently, that student's should not have that type of pressure on them and they should have all the time they need to make such a big important decision that will decide there future; the courses they will be put in high school will automatically guide them to a specific career.",
+      "justification": "Simple, compound, and complex syntactic structures are present, but the essay relies heavily on long, sprawling sentences with occasional formation errors."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "small part time jobs don't help much because of the low salaries.",
+      "justification": "The vocabulary range is minimally adequate for the topic with mostly basic word choices and limited use of precise or less common terms."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "make such a big important decision",
+      "justification": "Phrases are used to convey meaning without much variety, accompanied by noticeable repetitions and some awkward phrasal combinations."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "decide there career",
+      "justification": "There are many errors in grammar and usage throughout the essay, notably recurring homophone confusion such as 'there' instead of 'their'."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "student's in some societies",
+      "justification": "Frequent errors in punctuation, particularly the misuse of apostrophes for plural forms, are noticeable and distracting."
+    }
+  }
+}

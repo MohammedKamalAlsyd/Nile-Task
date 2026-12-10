@@ -1,0 +1,57 @@
+{
+  "essay_id": "7279A1627F4F",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:59:08.832182+00:00",
+  "latency_s": 8.925,
+  "parse_attempts": 1,
+  "prompt_tokens": 1273,
+  "output_tokens": 488,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "What would I do once I get to France you ask, well there are so many ideas going around my head, but I would love to try their foods, I love to try new food.",
+      "justification": "Ideas are connected throughout the text, but the transitions rely heavily on conversational filler and run-on structures."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "One place in the world. I would love to visit, would be France because it would be my first ever ever time going on a long trip.",
+      "justification": "Simple and complex structures are attempted, but there are noticeable sentence boundary errors such as fragmenting the introductory phrase."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "and all of thet would conclude all the activities I would do in France.",
+      "justification": "Vocabulary is adequate for the topic, but it relies on basic words and exhibits occasional word choice issues."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "there are so many ideas going around my head",
+      "justification": "Familiar collocations and phrases are used, though they show limited variety and some repetition."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "i've heard so many storys from friends and teachers",
+      "justification": "Several grammatical and morphological errors are present, including incorrect pluralization of storys."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "visit the Iffel tower, i've heard",
+      "justification": "Frequent mechanical errors include lowercase pronoun usage and spelling mistakes like Iffel."
+    }
+  }
+}

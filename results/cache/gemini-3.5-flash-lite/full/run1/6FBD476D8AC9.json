@@ -1,0 +1,57 @@
+{
+  "essay_id": "6FBD476D8AC9",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:56:52.932303+00:00",
+  "latency_s": 3.946,
+  "parse_attempts": 1,
+  "prompt_tokens": 1650,
+  "output_tokens": 584,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If in the city i live there is a debating between the adoption of a 10 P.M weekday curfew and a midnight weekend curfew for teenagers, my opinion would be that it will better if nobody adopts it.",
+      "justification": "The text relies on repetitive transitions and circular restatements rather than a smooth, sophisticated flow of ideas."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The reason why i am desagree with this curfew law is because, not all teenagers that are on the street during weekdays and weekends are wasting their time, they are working hard to have a better future.",
+      "justification": "While complex sentences are attempted, they often contain structural awkwardness and comma splices."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "This is a hard debating between be desagree or agree with this curfew.",
+      "justification": "The vocabulary is elementary and marked by word-form errors such as using 'debating' as a noun and 'desagree'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Teenagers are owners of their onw lives, some people may think that adopting the curfew is one of the best ways to keep teenagers safe.",
+      "justification": "Phrases are somewhat repetitive and occasionally unnatural, reflecting a narrow range of collocations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Curfews can't keep teenagers out of trouble, teenagers are as same as adults, they can chose their own decision about what they want to do during any day of the week, they are only unfairly interfere in young people's lives!!!!.",
+      "justification": "Frequent grammatical errors, including comma splices, tense inconsistencies, and word form errors, are present throughout."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "after school i have to go work during 4 P.M to 11 P.M.",
+      "justification": "Punctuation errors, lack of capitalization for the pronoun 'i', and excessive exclamation marks detract from the conventions."
+    }
+  }
+}

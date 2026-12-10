@@ -1,0 +1,57 @@
+{
+  "essay_id": "91D667A03FB6",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:18:25.638638+00:00",
+  "latency_s": 9.316,
+  "parse_attempts": 1,
+  "prompt_tokens": 1268,
+  "output_tokens": 517,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Now for the other part it is very different and some people dont like showing emotion or share their feeling",
+      "justification": "The essay relies heavily on run-on sentences and basic transition words like 'Now for the other part' with weak overall structural cohesion."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "I agree and disagree because every impressions is meaning full for every word to describe your character and it can also show a lot of things when someone is trying to show you something or give you something it is very important because you dont know how much time that person spent doing that or planing that.",
+      "justification": "The writing is characterized by massive run-on sentences containing multiple clauses strung together with coordinating conjunctions rather than controlled complex syntax."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "every impressions is meaning full for every word to describe your character",
+      "justification": "The vocabulary is very basic and contains lexical errors such as splitting 'meaningful' into 'meaning full'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "good old day",
+      "justification": "The text shows a very narrow range of natural phrases, occasionally misusing standard collocations."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "every impressions is meaning full",
+      "justification": "There are pervasive grammatical errors involving agreement, such as pairing a singular quantifier with a plural noun."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "dont know how much time that person spent doing that or planing that.",
+      "justification": "The writer completely omits apostrophes in contractions like 'dont' and makes spelling errors such as 'planing' and 'fegurout'."
+    }
+  }
+}

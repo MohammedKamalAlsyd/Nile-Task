@@ -1,0 +1,57 @@
+{
+  "essay_id": "898DB8CA7CD8",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:16:02.717192+00:00",
+  "latency_s": 2.014,
+  "parse_attempts": 1,
+  "prompt_tokens": 1658,
+  "output_tokens": 531,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, to pursue something in life like a career you have to like it or at least be interested in, students could think about what they really like to do and this is a good way for them to really decide what they want to do in the future.",
+      "justification": "Organization is generally controlled, but the text relies on basic transitional words and suffers from run-on sentence structures."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some studetns might like to cook, they could start to learn about the things of what a chef does.",
+      "justification": "Simple and compound structures are present, but there are noticeable comma splices and errors in complex sentence formation."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Students think about what they really like to do and they can relate that with an occupation.",
+      "justification": "Vocabulary range is minimally adequate for the topic, using words like occupation and internships with occasional inaccuracy."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "They also learn more about other occupations than just the one they are interested to,",
+      "justification": "There is evident use of common phrases, but noticeable misuses such as 'interested to' instead of 'interested in'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "what they going to do in the future.",
+      "justification": "Frequent grammatical errors in verb forms, such as missing auxiliary verbs, indicate below-average grammatical control."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some studetns might like to cook, they could start to learn about the things of what a chef does.",
+      "justification": "There are spelling errors like 'studetns', missing apostrophes in contractions like 'dont', and punctuation issues throughout the text."
+    }
+  }
+}

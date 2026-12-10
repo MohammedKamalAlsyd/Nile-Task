@@ -1,0 +1,57 @@
+{
+  "essay_id": "1044E1AAD86E",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:51:40.836073+00:00",
+  "latency_s": 3.198,
+  "parse_attempts": 1,
+  "prompt_tokens": 393,
+  "output_tokens": 469,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Ralph can earn money by getting a job just so he live in the house, make lunch or dinner, pay bills, and use mobile devices.",
+      "justification": "The text relies on basic coordinating conjunctions and listing, resulting in a somewhat disjointed flow between ideas."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Ralph may be married or single if and only if he wants to have a wife and children.",
+      "justification": "Sentence structures are predominantly simple or repetitive with limited complex subordination."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Emerson can accomplish a goal for getting an award for working really hard and making the manager super-duper proud.",
+      "justification": "Word choice mixes standard vocabulary with informal or colloquial descriptors like super-duper."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "all he ever want to do is do good things have good experience on adultry.",
+      "justification": "Phrasing often sounds unnatural and features semantic misuse, such as adultry in this context."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "all he ever want to do is do good things have good experience on adultry.",
+      "justification": "Frequent grammatical errors include subject-verb agreement issues and missing verb forms."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "They actually could be gazillionare.",
+      "justification": "Minor mechanical errors such as missing pluralization are present alongside mostly correct basic punctuation."
+    }
+  }
+}

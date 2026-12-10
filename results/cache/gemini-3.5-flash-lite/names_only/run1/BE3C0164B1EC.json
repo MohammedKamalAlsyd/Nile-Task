@@ -1,0 +1,57 @@
+{
+  "essay_id": "BE3C0164B1EC",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:46:07.077513+00:00",
+  "latency_s": 8.875,
+  "parse_attempts": 1,
+  "prompt_tokens": 813,
+  "output_tokens": 502,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Over the years I have struggled a lot in my eduaction",
+      "justification": "The writer uses basic transitional devices and chronological markers to connect ideas throughout the narrative."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I ended up failing my freshamn year, It made really behind and I struggle to keep my movation high.",
+      "justification": "Sentences are often simple or feature run-on structures with comma splices rather than varied complex clauses."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "There was a point I almost did becuase I kept failing and doing not well in my classes.",
+      "justification": "Lexical choice is repetitive and basic, relying on simple phrases like 'doing not well' instead of precise academic terms."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Hard work comes a long way",
+      "justification": "The text contains non-standard collocations and slight phrasal misuses, such as 'comes a long way' instead of 'goes a long way'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "How do you reach you'r goal of success without learning form mistakes?",
+      "justification": "Frequent grammatical errors include pronoun-antecedent confusion, missing auxiliary verbs, and misuse of determiners."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "In conculsion, Hard work comes a long way and learned that I gotta work hard to get to where I wanna go.",
+      "justification": "Numerous spelling errors ('conculsion', 'beacause', 'soultion') and punctuation issues appear throughout the text."
+    }
+  }
+}

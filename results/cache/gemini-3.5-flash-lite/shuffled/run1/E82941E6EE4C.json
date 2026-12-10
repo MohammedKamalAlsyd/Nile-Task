@@ -1,0 +1,57 @@
+{
+  "essay_id": "E82941E6EE4C",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:53:25.237887+00:00",
+  "latency_s": 6.893,
+  "parse_attempts": 1,
+  "prompt_tokens": 2017,
+  "output_tokens": 542,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Organization generally controlled; cohesive devices used but limited in type; Some repetitive, mechanical, or faulty use of cohesion use within and/or between sentences and paragraphs.",
+      "justification": "The text displays a developing use of conventions with repetitive phrasing and minor punctuation issues."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Simple, compound, and complex syntactic structures present although the range may be limited; some apparent errors in sentence formation, especially in more complex sentences.",
+      "justification": "The essay uses varied sentence types, but complex structures often contain run-on issues and comma splices."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Minimally adequate range of vocabulary for the topic; no precise use of subtle word meanings; topic related terms only used occasionally; attempts to use less common vocabulary but with some inaccuracy",
+      "justification": "Vocabulary is mostly basic with repeated terms like 'feature' instead of 'future' and 'peruse' instead of 'pursue'."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Evident use of phrases such as idioms, collocations, and lexical bundles but without much variety; some noticeable repetitions and misuses.",
+      "justification": "Common phrases are used, but lexical choices like 'getting their selves into' show noticeable misuse."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some errors in grammar and usage.",
+      "justification": "Grammar and usage errors, such as pronoun-antecedent disagreements and incorrect homophones, appear frequently throughout."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Organization generally well controlled; a range of cohesive devices used appropriately such as reference and transitional words and phrases to connect ideas; generally appropriate overlap of ideas",
+      "justification": "The organizational structure is present with transitions, although some ideas are repetitively cycled through."
+    }
+  }
+}

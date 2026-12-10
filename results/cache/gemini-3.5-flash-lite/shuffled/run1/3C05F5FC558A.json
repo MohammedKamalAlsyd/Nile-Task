@@ -1,0 +1,57 @@
+{
+  "essay_id": "3C05F5FC558A",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:28:54.805425+00:00",
+  "latency_s": 1.999,
+  "parse_attempts": 1,
+  "prompt_tokens": 1579,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "That is why I feel it'd be better to have 4 years of school and take things nice and easy.",
+      "justification": "The essay uses standard transitional phrases and cohesive devices to connect ideas, though they are somewhat repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If you take 3 years of school you might have to take classes during summer, may not be able to take elective classes, or might even have more school hours.",
+      "justification": "A mix of simple and complex sentences is present, but sentence formation occasionally becomes slightly convoluted or run-on."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Your going to have to take all your required classes first meaning you won't have many electives.",
+      "justification": "The vocabulary is adequate for the topic and conveys basic meaning, but lacks precision and sophisticated lexical items."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "take things nice and easy",
+      "justification": "Common phrases and lexical bundles are used appropriately, though without much variety or sophistication."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Your going to have to take all your required classes first meaning you won't have many electives.",
+      "justification": "Grammar and usage are generally understandable, but contain noticeable errors such as pronoun confusion ('Your going' instead of 'You're going')."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "So Finally, you might be thinking...",
+      "justification": "Punctuation, capitalization, and spelling are mostly controlled with minor issues like unnecessary capitalization after commas."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "03E6BECDC070",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:32:50.545343+00:00",
+  "latency_s": 2.229,
+  "parse_attempts": 2,
+  "prompt_tokens": 1480,
+  "output_tokens": 485,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "To begin with,school is where we get to make our friends and can have experiences with new opportunities.",
+      "justification": "The text organization is generally controlled with basic transitional phrases, though spacing and punctuation around transitions need improvement."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Although, students can save their time by attending online classes nevertheless,students might use their notes on the test without their teacher's consent and students can become unsocial because they will not get to meet new people or will not able to hangout with their friends.",
+      "justification": "Complex sentences are attempted with subordinate and coordinate clauses, but run-on structures and incorrect punctuation reduce syntactic control."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Technology is a big part of our everyday life.",
+      "justification": "The vocabulary range is minimally adequate for the topic, relying on simple and repetitive words with limited precision."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "doing goods",
+      "justification": "There is evident use of basic phrases, but some collocations and lexical bundles are awkward or misused."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People uses technology to make their life more comfortable.",
+      "justification": "Several grammatical errors in subject-verb agreement and missing articles are present throughout the essay."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Furthermore,online classes are not worth it for students.",
+      "justification": "Punctuation and spacing errors, such as missing spaces after commas and periods, are frequent and distracting."
+    }
+  }
+}

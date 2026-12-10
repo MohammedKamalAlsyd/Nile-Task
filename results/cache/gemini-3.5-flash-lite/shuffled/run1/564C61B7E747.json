@@ -1,0 +1,57 @@
+{
+  "essay_id": "564C61B7E747",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:40:27.324030+00:00",
+  "latency_s": 8.269,
+  "parse_attempts": 2,
+  "prompt_tokens": 1472,
+  "output_tokens": 557,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "1st first,you can always master anything you put your minds to be up for the game be prepared always try to put yourself first with anything you do always be careful, be aware, always be comfortable with a confident vibes its always work never let people think you can mastered thinks you always mastered be your own boss in whatever you plan try to it a different way to master it you always master it once so u master it again.",
+      "justification": "The text lacks clear paragraph organization and run-on sentences obscure the logical sequencing of ideas."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "with my thesis you will always grow no matter whatever you master beyond and over the moons you will always always mastered something and grow, prefect become great in every ways, However being chanellege is always fun to do.",
+      "justification": "The writer struggles with complex sentence formation, resulting in massive run-on structures and comma splices."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "no matter whats the outcome if you fail to master it just help you to be a better person",
+      "justification": "The vocabulary is very limited and repetitive, with basic word choices and some inaccurate word forms."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "situationship its just help you and guard you to do better",
+      "justification": "Collocations and lexical bundles are misused and applied unnaturally, showing very little command of phrasal variety."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "I strong disagree with, what Author Ralph Waldo wrote",
+      "justification": "There are pervasive errors in verb tenses, word forms, and agreement throughout the essay."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "That why i disagree with Author Ralph waldo Emerson wrote",
+      "justification": "Punctuation, capitalization, and spelling errors are frequent and highly distracting."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "96F77EF710CD",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:12:41.870748+00:00",
+  "latency_s": 6.914,
+  "parse_attempts": 1,
+  "prompt_tokens": 1477,
+  "output_tokens": 554,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, I think that is a good phrase because is true, we always needs to try to do something beyond what you already have...",
+      "justification": "The essay uses basic transitional markers like First and Second, but the overall organization shows repetitive structures and mechanical connections."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, I think that is a good phrase because is true, we always needs to try to do something beyond what you already have, we always needs to improve oneself, for example if you want to be a good singer and you know about music but you don't try to demostrate your talent, you never can do something like a singer and you never will be in big escenaries...",
+      "justification": "Simple, compound, and complex structures are present, but run-on sentences and formation errors appear frequently in more complex clauses."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "do all the posible to be a better in your carrier, school, college, etc.",
+      "justification": "The vocabulary range is relatively narrow and includes noticeable word choice and spelling errors such as carrier instead of career."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "makes that they became in the best of the class",
+      "justification": "There are many errors in grammar and usage, including faulty verb patterns and prepositions."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I writing you today because I want to tell you about what I think...",
+      "justification": "Basic grammatical errors such as missing auxiliary verbs occur throughout the text."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Unless you try to do somenthing beyond what you have already mastered, you will never grow",
+      "justification": "Conventions of spelling and punctuation are generally developing, with a few noticeable typos like somenthing while capitalization and paragraphing are mostly appropriate."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "259BC6C5BCB6",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:00:34.374331+00:00",
+  "latency_s": 2.763,
+  "parse_attempts": 2,
+  "prompt_tokens": 515,
+  "output_tokens": 532,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "One thing many people are frightened of is failing or the thought of not knowing what will happen if they attempt to reach their goal or try something new.",
+      "justification": "The text employs basic transitional phrases and logical links to connect ideas, though some paragraphs run on with multiple clauses."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Many people believe that once they have achieved and mastered their goal, that their done, decide to play it safe and choose not try to push themselves any further.",
+      "justification": "The writer attempts complex sentences, but they often suffer from structural confusion and run-on constructions."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "There will be many circumstance where people will encounter a situation and give up, doing so will prevent them from growing and achieving their goals.",
+      "justification": "The vocabulary is generally adequate for conveying the main ideas, though largely standard and repetitive without advanced lexical choices."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "and feel god that they can accomplish something.",
+      "justification": "The writing includes awkward word combinations and usage errors such as 'feel god' instead of 'feel good'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "that their done, decide to play it safe and choose not try to push themselves any further.",
+      "justification": "Frequent grammatical errors, such as pronoun and homophone confusion ('their' for 'they're') and missing infinitives ('not try to'), detract from clarity."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "My aunt, for example, i believe has grown a lot because she had a job at a grocery store",
+      "justification": "There are notable mechanical errors including lowercase capitalization for the pronoun 'i' and comma splices."
+    }
+  }
+}

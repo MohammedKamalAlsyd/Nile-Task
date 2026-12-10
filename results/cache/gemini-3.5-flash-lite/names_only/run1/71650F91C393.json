@@ -1,0 +1,57 @@
+{
+  "essay_id": "71650F91C393",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:58:20.733293+00:00",
+  "latency_s": 3.116,
+  "parse_attempts": 1,
+  "prompt_tokens": 604,
+  "output_tokens": 495,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Well they can just look up on their phones how to start a research paper and the type of information they need.",
+      "justification": "The text relies on basic transitions and repetitive linking phrases to connect ideas across paragraphs."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Cellphones are a great way to use in class helps you with your homework, and a project,also a research paper.",
+      "justification": "Sentence structures are simple, often repetitive, and occasionally prone to run-on or fragmented phrasing."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Student's are really having trouble how to begin a research paper.",
+      "justification": "Word choice is elementary and heavily overuses common descriptors like really and helpfull."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "Cellphones has a great way to show students how to begin a research paper.",
+      "justification": "The writing contains frequent awkward collocations and unnatural lexical chunks such as cellphones has a great way."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "Student's's are always showing student's any app that's really helpfull for a student's homework.",
+      "justification": "Frequent grammatical errors occur regarding plurals, possessives, pronoun agreement, and subject-verb alignment."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "Every student really loves doing their on phones its much easier for them to look up information.",
+      "justification": "Numerous errors in punctuation, missing apostrophes in contractions, and spelling mistakes permeate the text."
+    }
+  }
+}

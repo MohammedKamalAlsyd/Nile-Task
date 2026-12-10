@@ -1,0 +1,57 @@
+{
+  "essay_id": "2CFE8E711946",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:13:31.944747+00:00",
+  "latency_s": 1.918,
+  "parse_attempts": 1,
+  "prompt_tokens": 2259,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Organization generally controlled; cohesive devices used but limited in type; Some repetitive, mechanical, or faulty use of cohesion use within and/or between sentences and paragraphs.",
+      "justification": "Text organization is generally controlled using transition words and referencing, though some connections feel slightly repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "We all make mistakes which would probably become into a problem, But there's problems in which you cannot resolve.",
+      "justification": "Simple, compound, and complex sentences are present, but there are noticeable errors in sentence formation and clause structure."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Duke Ellington did not only become famous because his talents, He worked hard for what he wanted...",
+      "justification": "The vocabulary is minimally adequate for the topic with occasional imprecise word choices and missing prepositions."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Money doesn't solve problems in life.",
+      "justification": "Familiar collocations and phrases are used, but without much variety and with some repetitive patterns."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Find the people you rely and trust the most or ask a elderly family member...",
+      "justification": "There are several errors in grammar and usage throughout the essay, such as missing prepositions and article misuse."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "We all make mistakes which would probably become into a problem, But there's problems in which you cannot resolve.",
+      "justification": "Developing use of conventions is shown by comma splices and capitalization errors that can be mildly distracting."
+    }
+  }
+}

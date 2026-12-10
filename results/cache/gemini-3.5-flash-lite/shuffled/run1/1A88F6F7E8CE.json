@@ -1,0 +1,57 @@
+{
+  "essay_id": "1A88F6F7E8CE",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:00:36.750245+00:00",
+  "latency_s": 1.671,
+  "parse_attempts": 1,
+  "prompt_tokens": 1436,
+  "output_tokens": 471,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "saving time it's good idea for everyone all of us some time we need extra time to do somthing but we dont have it.",
+      "justification": "The organization is only partially developed, featuring run-on ideas and basic transitional use with frequent awkwardness."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "so they most of them will be tierd and not going to focs in their college",
+      "justification": "The writer demonstrates a narrow range of vocabulary with frequent errors in word formation, spelling, and precision."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The benfet of it ,saving time,money.",
+      "justification": "Sentence structures are severely limited with many structural problems and fragmented expressions."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "go stritets to college",
+      "justification": "Grammar and usage errors are prevalent throughout the text, significantly impeding clarity."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "It is really great idea to graduate in three years instead of the traditional four years.",
+      "justification": "The text displays a narrow range of phrasal patterns with many repetitions and misuses."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "saving time,money. Also you do not have to go stritets to college you can take a break for a litel bed",
+      "justification": "Spelling, punctuation, and capitalization errors are frequent and distracting throughout the response."
+    }
+  }
+}

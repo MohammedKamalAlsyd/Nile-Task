@@ -1,0 +1,57 @@
+{
+  "essay_id": "2DB5BE8AC7FB",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:14:22.652377+00:00",
+  "latency_s": 5.548,
+  "parse_attempts": 1,
+  "prompt_tokens": 814,
+  "output_tokens": 573,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "This programs offer the best reason for live the school early because you can take classes in summer time and this help you to take the poinst than you need for graduate to high school.",
+      "justification": "The essay relies heavily on run-on sentences and repetitive transitional phrases like 'because' rather than structured organizational devices."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "Is not bad to stay in school 4 years but this plan offer a better option to live before 4 years the plan is very well, some student stay in school 4 years and other take this program to live early...",
+      "justification": "Sentence structures are severely limited by comma splices, missing subjects, and a lack of complex subordination."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "After this program some student's take a military help or military program this program is a good option...",
+      "justification": "The vocabulary is repetitive and basic, relying on general terms like 'good option', 'thing', and 'help'."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "take the poinst than you need for graduate to high school",
+      "justification": "The text contains frequent non-idiomatic expressions and lexical errors such as 'live the school' instead of 'leave school'."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "Is a good idea for students graduate before 4 years high school because the students can take this year for take a military help",
+      "justification": "Grammatical errors are pervasive, including missing subjects, incorrect infinitive/gerund usage, and subject-verb agreement issues."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "The program make more easey your high school yaers and more early your high school life...",
+      "justification": "There are widespread mechanical errors, such as spelling mistakes, missing capitalization at the beginning of sentences, and a complete absence of periods in lengthy run-on paragraphs."
+    }
+  }
+}

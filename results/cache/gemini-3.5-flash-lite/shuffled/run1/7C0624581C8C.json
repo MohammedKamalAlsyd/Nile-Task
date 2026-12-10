@@ -1,0 +1,57 @@
+{
+  "essay_id": "7C0624581C8C",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:10:40.453164+00:00",
+  "latency_s": 8.305,
+  "parse_attempts": 1,
+  "prompt_tokens": 1373,
+  "output_tokens": 525,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The first reasons why I agree with the statement is becuase you can accomplish your goals individualy as long as you work hard on your goal",
+      "justification": "The text demonstrates a developing and repetitive use of basic cohesive devices with some faulty connections between ideas."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I disagree with Emerson's statement about individuality because you can be yourself without people constantly making you something else instead of what you want to make your self as the greatest accomplishment.",
+      "justification": "The essay relies heavily on extremely long, run-on sentence structures that cause confusion and demonstrate limited control over syntax."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "You might not like the opportuntits that you get because you didn't want to do that",
+      "justification": "The vocabulary is narrow and repetitive, with basic word choices and spelling errors on common words."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "so they tell other people to do it cause they never had the change to complete their goals.",
+      "justification": "Frequent errors in grammar and usage, including misused idioms and confused terms like change instead of chance, appear throughout the text."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The first reasons why I agree with the statement is becuase...",
+      "justification": "There are many grammatical errors, such as subject-verb agreement issues and non-standard verb forms."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "In concoulsn, i disagree instead of making people make you something your not",
+      "justification": "Frequent spelling errors, capitalization issues, and incorrect homophone usage like your instead of you're make the conventions quite distracting."
+    }
+  }
+}

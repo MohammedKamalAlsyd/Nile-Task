@@ -1,0 +1,57 @@
+{
+  "essay_id": "0905D5A094A8",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:36:42.241078+00:00",
+  "latency_s": 1.903,
+  "parse_attempts": 2,
+  "prompt_tokens": 1571,
+  "output_tokens": 495,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Because for many people is their first job and they don't have experience in none type of job.",
+      "justification": "The text relies on repetitive transitions and basic sentence connectors like 'Because' and 'So' to link ideas."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "So how they can have experience, if they never work.",
+      "justification": "The essay displays persistent issues with word order in questions and complex clauses, limiting sentence variety."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The majority people want to work, but most of then can't, because they don't have experience.",
+      "justification": "Vocabulary range is narrow and repetitive, relying on basic terms with noticeable word choice errors like 'majority people'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "look someone who has experience",
+      "justification": "Frequent awkward collocations and phrasal misuses, such as missing prepositions, appear throughout the essay."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I think the employers can evaluated to the employee during a couple of time and see is he/she is a good worker.",
+      "justification": "Frequent grammatical errors, including incorrect verb forms and misused pronouns, impede clarity."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I think the employers should have to giving to them a opportunity to those person how don't have experience",
+      "justification": "While basic punctuation and capitalization are present, persistent misuse of homophones ('how' for 'who', 'then' for 'them') impacts readability."
+    }
+  }
+}

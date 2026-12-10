@@ -1,0 +1,57 @@
+{
+  "essay_id": "1598CF951277",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:57:02.697841+00:00",
+  "latency_s": 6.09,
+  "parse_attempts": 1,
+  "prompt_tokens": 1626,
+  "output_tokens": 522,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I think the best benefits of working with a group if becasuse we help doing work in project also working on group help to know new friends",
+      "justification": "The text suffers from a lack of proper punctuation and run-on structure, leading to weakly controlled transitions between ideas."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "also to leraned new things together in groups we want to know more about different cultures of others country or to know others laguages",
+      "justification": "Sentence structures are predominantly strung together with conjunctions in run-on sequences with significant errors in formation."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "some polpe don't like be friendship with others person because they looks different or are differet regligion",
+      "justification": "The vocabulary is very limited and basic, with frequent word-choice and word-form errors distorting intended meanings."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "we help doing work in project also working on group help to know new friends",
+      "justification": "Phrasal patterns are heavily misused and lack natural collocation, reflecting elementary second-language formulation."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "I remember my first yars in the school I feel like alone because I don't have friends",
+      "justification": "Pervasive errors in verb tense, subject-verb agreement, and basic grammatical rules occur throughout the text."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Because when we come front different counry and we don't no speak inglish is very difficult",
+      "justification": "Spelling mistakes and complete disregard for standard sentence capitalization and punctuation are frequent and highly distracting."
+    }
+  }
+}

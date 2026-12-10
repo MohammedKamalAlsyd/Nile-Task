@@ -1,0 +1,57 @@
+{
+  "essay_id": "2F6EC00096F3",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:16:33.058472+00:00",
+  "latency_s": 10.056,
+  "parse_attempts": 1,
+  "prompt_tokens": 1438,
+  "output_tokens": 490,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Well my opinion for this cuestion is was you need to do frist have in one aponment.",
+      "justification": "The text organization shows very poor control with a lack of logical sequencing and heavily confused transitional flow."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "When you take a adoption you really take a hours because the boy is not to really to see the another people",
+      "justification": "Pervasive and basic errors in sentence structure and word order cause significant confusion throughout the essay."
+    },
+    "vocabulary": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "this person is a childre you need to have take a breaking he need to distrar or he want to have a friends",
+      "justification": "There is a very limited range of vocabulary with frequent inappropriate usage and distorted word forms."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "When you take a adoption you really take a hours",
+      "justification": "The text displays heavily misused phrasal patterns and a lack of appropriate collocations or lexical bundles."
+    },
+    "grammar": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "I with I with like to help person I that because when you need something to help they are help to you",
+      "justification": "Grammar and usage errors are pervasive throughout the entire text, severely impeding comprehension."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Well my opinion for this cuestion is was you need to do frist have in one aponment.",
+      "justification": "Spelling, capitalization, and punctuation errors are frequent and highly distracting."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "99CB649E10A5",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:25:41.090264+00:00",
+  "latency_s": 6.058,
+  "parse_attempts": 1,
+  "prompt_tokens": 1034,
+  "output_tokens": 596,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Starting high school with a perspective of what you want to study could be good because yo can gain some experience, however from my point of view i really think that is a bad idea.",
+      "justification": "The essay uses basic transitional devices like however, but the overall organizational structure is heavily repetitive due to pasted prompt sections and redundant paragraphs."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "One quick example could be when i am in the cafeteria is really hard to chose what i want to eat because when i am in the classroom i said that i am going to eat something like a burger, but when i am in the classroom i said that i am going to eat something like a burger...",
+      "justification": "The writer attempts complex sentences using dependent clauses, but they frequently lead to run-on structures and awkward phrasing."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Student might change their mentality, also you can think more mature while you are in high school...",
+      "justification": "Vocabulary is simple and repetitive, relying on everyday words with occasional imprecise word choices like mentality for mindset."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "they are older enough to see how a work is and what is basically about.",
+      "justification": "The essay contains several unnatural collocations and awkward phrasal constructions such as older enough and a work instead of the workplace."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "As a student i also change my mentality of what i want to work for the rest of my life because right now i work a part time after school as a bust boy...",
+      "justification": "There are frequent grammatical errors including incorrect verb tense shifts, missing articles, and misused prepositions."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "i am 11 grade and i feel the mature enough to chose what i want to be in my future, but as a student i feel afraid to chose the wrong career.",
+      "justification": "Frequent capitalization errors are present, specifically with the lowercase pronoun i, alongside spelling mistakes like chose instead of choose."
+    }
+  }
+}

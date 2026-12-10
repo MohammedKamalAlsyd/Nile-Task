@@ -1,0 +1,57 @@
+{
+  "essay_id": "662E92CD6A6E",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:52:28.297394+00:00",
+  "latency_s": 4.012,
+  "parse_attempts": 1,
+  "prompt_tokens": 1590,
+  "output_tokens": 557,
+  "scores": {
+    "cohesion": {
+      "score": 4.0,
+      "raw_score": 4.0,
+      "confidence": 0.9,
+      "quote": "To begin with, if teenagers have a curfew they would think that they don't have enough time to go out with their friends ,or play outside the house.",
+      "justification": "The text is generally well organized with appropriate transitional phrases like To begin with to sequence ideas."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "On the other hand teenagers don't like to be told what to do, they want to be free and adventurous, meanwhile, they don't pay attention to their parents.",
+      "justification": "A variety of syntactic structures are used, though this sentence exhibits a comma splice."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "If they are seen out of their houses after that time, there will be consequences for transgressing the law.",
+      "justification": "The vocabulary is adequate for the topic with some less common lexical items like transgressing used appropriately."
+    },
+    "phraseology": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "parents only want the best for their childrens, and don't want anything bad to happen to them.",
+      "justification": "Common collocations and phrases are evident, though minor lexical errors occur."
+    },
+    "grammar": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "A curfew will make teenagers feel that they dont have control over themselves, and like they don't have the right to decide when to go out and when to stay at home.",
+      "justification": "There are some minor grammatical and punctuation errors, such as the missing apostrophe in dont."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "To conclude, if the city assembly is thinking about implementing a 10 p. m. curfew during weekdays ,and a midnight curfew on the weekdays, they have to consider that: teenagers need enough time to go out with their friends...",
+      "justification": "Conventions are generally used, though there is a spacing error with the comma before and."
+    }
+  }
+}

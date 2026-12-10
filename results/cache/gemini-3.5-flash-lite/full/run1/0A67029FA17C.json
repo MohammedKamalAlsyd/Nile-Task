@@ -1,0 +1,57 @@
+{
+  "essay_id": "0A67029FA17C",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:37:30.099589+00:00",
+  "latency_s": 3.688,
+  "parse_attempts": 2,
+  "prompt_tokens": 1834,
+  "output_tokens": 442,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "So like I already said, I disagree with Generic_Name's choice.",
+      "justification": "The writer uses basic transitional phrases and repetitive linking to connect ideas throughout the essay."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "When will the students get time to do the homework they have from their original class,s.",
+      "justification": "A mix of simple and complex sentences is present, though some sentence formation and punctuation errors occur."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "He should have a pole or a survey.",
+      "justification": "Vocabulary is generally basic and repetitive, featuring incorrect word choices like pole instead of poll."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "He should of made the students vote first.",
+      "justification": "Colloquial and inaccurate phrasal patterns such as should of are present in the writing."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "are principal Generic_Name, decided that all the students must participate",
+      "justification": "Frequent errors in basic grammar and usage, including pronoun and subject-verb agreement issues, are evident."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Weather if they want to do that or not.",
+      "justification": "Frequent spelling, punctuation, and capitalization errors are distracting and disrupt the flow."
+    }
+  }
+}

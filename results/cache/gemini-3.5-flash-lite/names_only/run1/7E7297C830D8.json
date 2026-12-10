@@ -1,0 +1,57 @@
+{
+  "essay_id": "7E7297C830D8",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:12:21.842839+00:00",
+  "latency_s": 3.063,
+  "parse_attempts": 1,
+  "prompt_tokens": 485,
+  "output_tokens": 552,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "This is one more act of kindness because in 2020 I was helping my dad and mom get the groceries to the car and then when we get out of the car I help my mom and dad get groceries out of the trunk",
+      "justification": "The text relies heavily on repetitive conjunctions like 'and then' to link clauses, resulting in run-on sentences that lack effective structural flow."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "once i was helping my mom do the laundry at home that is called a small act of kindness because it can help people finish all of the things that need to be finished with.",
+      "justification": "The sentence structure is exceptionally lengthy and poorly controlled, consisting of multiple clauses fused together without proper subordination or terminal punctuation."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "the last of act of kindness is that one day I was helping my brother with his math homework",
+      "justification": "The vocabulary is very basic, repetitive, and restricted to simple everyday terms without precise or varied lexical choices."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "finish all of the things that need to be finished with.",
+      "justification": "The collocation 'finished with' is awkward and unnatural in this context."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "he was stuck on how to add three digt number in math and subtract three digt numbers",
+      "justification": "Grammatical errors include missing pluralization on nouns like 'digt number' and inconsistent tense switching throughout the narrative."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "the ancient Greek storyteller Aesop said that no act of kindness",
+      "justification": "The writing demonstrates a clear lack of control over standard conventions, notably the complete absence of capital letters at the beginning of sentences and proper nouns."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "059FB5798AD7",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:34:19.530514+00:00",
+  "latency_s": 2.073,
+  "parse_attempts": 1,
+  "prompt_tokens": 2355,
+  "output_tokens": 512,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "for example if i find a job and they pay me seven dollar per hour and i have to pay a lot thing like rent, bills, help my family",
+      "justification": "The essay relies on long run-on sentences with minimal effective paragraph breaks or transitional markers, leading to an only partially developed organization."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "how we can learn everything in two, hours an then we have test everybody is gonna get zero",
+      "justification": "Pervasive run-on sentences and comma splices demonstrate severe limitations in sentence formation and clause subordination."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "we don't have papers like to go a good college an make our dream like me i wanna be police",
+      "justification": "The vocabulary is narrow and relies heavily on elementary terms with frequent imprecise word choices."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "i always think in my family when i get my pay check",
+      "justification": "Phraseology is limited and occasionally awkward with repetitive phrasing and misuse of standard collocations like 'think in' instead of 'think of'."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "The school don't have to follow the this model by two hours that not gonna work",
+      "justification": "Frequent grammatical errors such as subject-verb agreement issues and missing articles occur throughout the text."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "i wanna be police but i don't have paper",
+      "justification": "There is a widespread lack of capitalization for the personal pronoun 'i' and continuous punctuation errors like comma splices."
+    }
+  }
+}

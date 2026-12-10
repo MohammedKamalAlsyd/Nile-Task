@@ -1,0 +1,57 @@
+{
+  "essay_id": "D3B7CFC1E4B8",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:51:15.187073+00:00",
+  "latency_s": 6.281,
+  "parse_attempts": 1,
+  "prompt_tokens": 1880,
+  "output_tokens": 470,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First of all, when people around you gives you compliments and positive feedback about your work it gives you confidence.",
+      "justification": "Organization is generally controlled with some basic transition words, but mechanics contain noticeable punctuation and spelling issues."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "So when the student starts to come up to see your project and they start giving you positive feedback, compliments, and they praise your work you felt better and you felt confident.",
+      "justification": "A variety of simple, compound, and complex sentences are present, though some run-ons and structural awkwardness occur."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Even if the work is not the student's best effort.",
+      "justification": "The range of vocabulary is minimally adequate for the topic with occasional imprecise word choices and repetitive phrasing."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "make you think outside the box",
+      "justification": "Common phrases and idioms are used, but with noticeable repetition and occasional slight misuse."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "when people around you gives you compliments",
+      "justification": "There are frequent errors in grammar and usage, particularly regarding subject-verb agreement and tense consistency."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "And if you didnt put that much effort in your work its fine",
+      "justification": "Developing use of conventions with missing apostrophes and punctuation errors that cause some distraction."
+    }
+  }
+}

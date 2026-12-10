@@ -1,0 +1,57 @@
+{
+  "essay_id": "4D24CE1CD162",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:35:36.901527+00:00",
+  "latency_s": 3.618,
+  "parse_attempts": 1,
+  "prompt_tokens": 605,
+  "output_tokens": 481,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "Thats why every one should have a good attitude in his life every time",
+      "justification": "The writer uses basic transitional phrases like Thats why to connect ideas, though paragraph transitions are repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "In the school if you have good attitude if you work hard and if you keep going with the good attitude in our life with friends, family and teachers we going to obtain our goals.",
+      "justification": "Sentence structures are predominantly simple or run-on with chained conditional clauses and limited complex subordination."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "the good attitude make us be better person, good attitude help us to obtain our goals",
+      "justification": "Word choice is repetitive and basic, relying heavily on common terms like good attitude and success."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Attitude is a tools that can help us to make friends",
+      "justification": "The text contains frequent awkward phrasing and collocational errors such as is a tools and the key of success."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "the good attitude make us be better person",
+      "justification": "Frequent grammatical errors include missing articles, subject-verb agreement issues, and tense inconsistencies."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "of couse it is the key.",
+      "justification": "There are numerous mechanical errors including spelling mistakes like couse, missing capitalization at the start of sentences, and punctuation flaws."
+    }
+  }
+}

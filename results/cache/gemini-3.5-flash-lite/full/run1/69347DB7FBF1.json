@@ -1,0 +1,57 @@
+{
+  "essay_id": "69347DB7FBF1",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:54:34.206683+00:00",
+  "latency_s": 9.166,
+  "parse_attempts": 2,
+  "prompt_tokens": 1284,
+  "output_tokens": 444,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Another reason why I agree is because there is one thing I notice about having a positive attitude, the attitude people give out reflects back to you",
+      "justification": "The writer uses transitional phrases to link ideas, but runs several clauses together in run-on sentences."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I think that a positive attitude is the key to success in life, why do I agree?.",
+      "justification": "The text contains comma splices and problematic punctuation separating independent clauses."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "the job is expected for you to have a positive attitude towards the customer",
+      "justification": "Vocabulary is adequate for the topic but lacks precision and relies on basic everyday words."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "determines on who you are",
+      "justification": "The text shows awkward prepositional collocations and repetitive phrasing."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "everyone will just be successful in there lives",
+      "justification": "Grammatical errors include non-standard preposition usage and homophone confusion."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "success in life, why do I agree?.",
+      "justification": "Punctuation conventions are frequently mishandled with missing periods, comma splices, and redundant punctuation marks."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "A60739AB2B4F",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:35:28.341169+00:00",
+  "latency_s": 5.672,
+  "parse_attempts": 1,
+  "prompt_tokens": 1481,
+  "output_tokens": 438,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "For example it could make you try new things.",
+      "justification": "This sentence demonstrates generally controlled organization with basic transitional usage, though cohesion is somewhat repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "It could also make you try something new that you've never done before.",
+      "justification": "Simple, compound, and complex sentences are present, but the overall syntactic range remains somewhat limited."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some people have had crazy experience in their lives.",
+      "justification": "The vocabulary used is minimally adequate for the topic, lacking more precise or less common word choices."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Other peoples experiences can help you know what do if happens to you.",
+      "justification": "Grammar and usage contain noticeable errors, such as missing words and awkward phrasal constructions."
+    },
+    "grammar": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "You should always stay save where ever you are.",
+      "justification": "While mostly comprehensible, there are some grammar and usage errors like the spelling of save instead of safe."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Dont be scare to try new things",
+      "justification": "The text shows developing use of conventions with occasional punctuation and spelling errors that slightly distract."
+    }
+  }
+}

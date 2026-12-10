@@ -1,0 +1,57 @@
+{
+  "essay_id": "226B6C9C665D",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:08:04.623816+00:00",
+  "latency_s": 4.485,
+  "parse_attempts": 2,
+  "prompt_tokens": 821,
+  "output_tokens": 484,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "First: Whe my friend it was a failure he was trying to buy a car",
+      "justification": "Basic transitional markers are used, but the overall textual flow is frequently disrupted by run-on sentences and confusing paragraph structures."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "T he next day he said yo i lear to not give up and also i learn that if we donot give up we can don want we want even if is hard.",
+      "justification": "The sentence structures are overly simplistic, fragmented, or severely tangled with multiple clauses improperly joined together."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "bad the good thing about the bad things that happen to him is that those things make hime stronger",
+      "justification": "The lexical resource is basic and repetitive, relying heavily on simple words like 'bad' and 'good' with limited precision."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "do not give a F about anyone",
+      "justification": "The writing contains awkward collocations, inappropriate stylistic shifts, and unnatural phrasing throughout."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "he pass through many bad experience",
+      "justification": "The essay is saturated with fundamental grammatical errors including tense inconsistencies, missing plural markers, and incorrect subject-verb agreement."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "banck acount",
+      "justification": "There are frequent spelling errors, capitalization issues, and a lack of standard punctuation across the entire text."
+    }
+  }
+}

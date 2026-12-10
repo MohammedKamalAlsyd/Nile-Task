@@ -1,0 +1,57 @@
+{
+  "essay_id": "311DB2B36941",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:19:19.963413+00:00",
+  "latency_s": 1.99,
+  "parse_attempts": 1,
+  "prompt_tokens": 540,
+  "output_tokens": 577,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.95,
+      "quote": "Another reason why people should seek for help is because an expert can lead them in the correct path that they want to follow.",
+      "justification": "Transition phrases and paragraph structures effectively link ideas, though some transitional phrasing is repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "However, seeking guidance from experts can be helpful because they would know more about the situation, they can help guide them to a right path, and they can also talk to them about their experince about following their own insticts.",
+      "justification": "The writer utilizes complex sentences with multiple clauses, although punctuation misuse such as comma splices affects the structural control."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "Some people think self-reliance is the need of following their own insticts and ideas because it could be easier for them on life's important matter.",
+      "justification": "Word choice is generally appropriate for the topic, but remains fairly standard and basic throughout."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "seeking guidance from experts can be helpful because they would know more about the situation",
+      "justification": "Collocations are mostly natural, though occasional awkward phrasing like 'seek for help' appears."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "An expert can let them know if what they're doing is either right or wrong.",
+      "justification": "Grammatical errors such as spelling issues ('experince', 'insticts'), subject-verb agreement slips, and homophone confusion ('their' instead of 'they're') lower the score."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "People who seek guidance from an expert can know more about the situation because they would be talking to someone who's more experience and would know what their doing.",
+      "justification": "Frequent mechanical errors, including spelling mistakes and misuse of contractions ('their' for 'they're' and 'experience' for 'experienced'), detract from the writing."
+    }
+  }
+}

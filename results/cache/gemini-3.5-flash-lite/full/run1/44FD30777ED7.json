@@ -1,0 +1,57 @@
+{
+  "essay_id": "44FD30777ED7",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:29:30.068159+00:00",
+  "latency_s": 1.819,
+  "parse_attempts": 2,
+  "prompt_tokens": 1878,
+  "output_tokens": 510,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "In addition, having an absorbing behavior can help others trust you.",
+      "justification": "The writer uses transitional phrases like 'In addition' and 'In conclusion' to connect paragraphs, though some internal transitions feel slightly repetitive."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "The fascinating way to inspire someone is setting a better example by your own behavior because you are not changing yourself physically in order to be inspiring, you are just behaving with a compelling attitude and feelings.",
+      "justification": "The essay demonstrates a mix of simple, compound, and complex sentences, though some run-on structures appear."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "It does not costs you anything to change an aggressive attitude to an absorbing attitude.",
+      "justification": "The vocabulary is adequate for the topic with some attempts at less common words, but word choices like 'absorbing attitude' are sometimes unnatural."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "As a inspired person to others, you are in a position of trust...",
+      "justification": "Common collocations and phrases are evident, but there are noticeable misuses such as 'as a inspired person'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Everyone have their own kind of way to influence others.",
+      "justification": "There are several grammatical errors regarding subject-verb agreement and preposition usage throughout the text."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "As Albert Schweitzer said, \"Example is not the main thing in influencing others; it is the only thing.\"",
+      "justification": "Paragraphing, capitalization, and quotation marks are handled correctly, although minor mechanical issues are present."
+    }
+  }
+}

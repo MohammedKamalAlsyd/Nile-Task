@@ -1,0 +1,57 @@
+{
+  "essay_id": "9B6CD977EC75",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:26:42.852035+00:00",
+  "latency_s": 3.375,
+  "parse_attempts": 1,
+  "prompt_tokens": 1655,
+  "output_tokens": 586,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The reason I've choose come here and applied is because; it's not a complicated job, I can learn from experience and make my parent's proud.",
+      "justification": "The text relies on basic transitional links and run-on structures, resulting in a somewhat fragmented flow of ideas."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "All i want is a opportunity to show you i'm worth it,i know a lot of people say that but the difference is i'll do it...",
+      "justification": "The writing relies heavily on comma splices and run-on sentences to link independent clauses rather than proper subordination or coordination."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The job's i used to work were Footlocker and Forever 21 both jobs put me in a position were i had to help people find what their looking for.",
+      "justification": "The vocabulary is minimally adequate to convey the basic meaning, featuring appropriate retail terms like the store names but lacking precision."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "to be honest it's more of a dream then a reality.",
+      "justification": "The writer uses basic common phrases like 'to be honest' alongside lexical errors such as 'then' instead of 'than'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "They're are amazing companies that i would dream to work for...",
+      "justification": "Frequent grammatical errors, including subject-verb agreement issues and homophone confusion (They're for There), are present throughout."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "All i want is a opportunity to show you i'm worth it,i know a lot of people say that but the difference is i'll do it, I know a lot about shoes i have my own collection so i would be a great fit in your store...",
+      "justification": "Punctuation conventions are frequently violated with lowercase 'i', missing apostrophes in contractions, and persistent comma splices."
+    }
+  }
+}

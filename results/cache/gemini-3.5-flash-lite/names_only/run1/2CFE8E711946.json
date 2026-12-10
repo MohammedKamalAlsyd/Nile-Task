@@ -1,0 +1,57 @@
+{
+  "essay_id": "2CFE8E711946",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:13:25.825346+00:00",
+  "latency_s": 2.017,
+  "parse_attempts": 2,
+  "prompt_tokens": 1402,
+  "output_tokens": 521,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Mistakes often show you what you did wrong and that you shouldn't do it again because what is the point of doing it again, You'll only get into more problems and it is a waste of time.",
+      "justification": "The text uses basic conjunctive elements and repetitive transitional phrases to link ideas together across longer run-on sentences."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "There is always going to be problems in life no matter what, You may or may not avoid it.",
+      "justification": "The essay relies heavily on simple sentence structures and comma splices rather than utilizing a wide variety of complex subordinate clauses."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "We aren't angels, We do bad things sometimes, Good people always have a bad side along with bad people who can have a good sides.",
+      "justification": "Word choice is generally simple and conversational with some repetition of basic concepts like problems and mistakes."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Money doesn't solve problems in life.",
+      "justification": "Collocations are mostly natural and understandable, though they occasionally lean on colloquial or slightly awkward phrasing."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Duke Ellington did not only become famous because his talents, He worked hard for what he wanted...",
+      "justification": "Frequent grammatical errors such as subject-verb agreement issues ('there is problems') and missing prepositions are present."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "That is why i believe you should make choices wisely then than rush them...",
+      "justification": "There are consistent mechanical issues including lowercase 'i', numerous comma splices, and faulty capitalization within sentences."
+    }
+  }
+}

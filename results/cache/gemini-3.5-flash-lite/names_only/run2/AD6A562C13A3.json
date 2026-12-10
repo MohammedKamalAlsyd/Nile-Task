@@ -1,0 +1,57 @@
+{
+  "essay_id": "AD6A562C13A3",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:14:29.735213+00:00",
+  "latency_s": 2.281,
+  "parse_attempts": 1,
+  "prompt_tokens": 490,
+  "output_tokens": 468,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example lets say that a person had 3 goals for the year.",
+      "justification": "Transition phrases like for example are used to connect ideas, though overall organizational flow is somewhat repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Those goals were that that person was going to lose weight, become manager of your, and visit your family.",
+      "justification": "Sentence structures are generally simple and repetitive, occasionally featuring awkward clause embedding and run-on tendencies."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "A few things a person can accomplish by working is work, goals, and, even dreams.",
+      "justification": "Word choice is basic and repetitive, lacking precise or advanced terminology to express complex ideas."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "In order for that person to achieve their dreams they must work and hard.",
+      "justification": "Non-idiomatic expressions and awkward lexical combinations such as work and hard detract from fluency."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If people don't do anything then there just going to be lazy",
+      "justification": "Frequent grammatical and mechanical errors, including homophone confusion with there instead of they're, are present."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "dream's don't come true",
+      "justification": "Punctuation errors such as unnecessary apostrophes in plurals and erratic paragraph formatting reduce control over conventions."
+    }
+  }
+}

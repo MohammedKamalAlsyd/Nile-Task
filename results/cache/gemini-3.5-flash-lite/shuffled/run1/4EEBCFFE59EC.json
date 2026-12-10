@@ -1,0 +1,57 @@
+{
+  "essay_id": "4EEBCFFE59EC",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:36:55.091449+00:00",
+  "latency_s": 8.157,
+  "parse_attempts": 2,
+  "prompt_tokens": 1253,
+  "output_tokens": 516,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I disagree because a lot of kids want to play sports, but just they don't have a b average.",
+      "justification": "The text displays basic cohesive links like 'because' and 'but', though overall organization is informal and conversational."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Like for example i want to play football but i cant because i have low grades, I'm excellent at football i should be able to play so the team could win the SUPER BOWL !!!",
+      "justification": "Run-on sentence structures and comma splices demonstrate limited control over complex syntactic coordination and subordination."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I'm excellent at football i should be able to play so the team could win the SUPER BOWL",
+      "justification": "Vocabulary is minimally adequate for the topic with everyday words and simple topic-related terms like football and grades."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "bring it back up to a c- or higher",
+      "justification": "Phrasal usage is colloquial and heavily conversational, lacking academic range or varied lexical bundles."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If u don't fallow this little here paragraph kids would be sad and u wont want that would you",
+      "justification": "Grammatical errors including spelling variants like 'u', incorrect verb tense usage, and missing punctuation permeate the text."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Like for example i want to play football but i cant",
+      "justification": "Conventions of punctuation and capitalization are frequently ignored, such as missing capitalization for the pronoun 'i' and apostrophes in contractions."
+    }
+  }
+}

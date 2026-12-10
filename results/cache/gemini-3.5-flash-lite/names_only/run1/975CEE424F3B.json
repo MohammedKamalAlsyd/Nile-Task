@@ -1,0 +1,57 @@
+{
+  "essay_id": "975CEE424F3B",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:22:59.573309+00:00",
+  "latency_s": 7.782,
+  "parse_attempts": 1,
+  "prompt_tokens": 610,
+  "output_tokens": 560,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Although I am a student in high school , I will be responsible and learn how to manage my time with homework, after school activities and my job , I will learn how to properly manage my time.",
+      "justification": "The text relies on repetitive transitions and clauses that create a somewhat circular and disjointed organizational flow."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "As a future employee, I would be a responsible when things don't go as planned as scheduled and would take care if anything were to go out of control if there is no manager around.",
+      "justification": "The essay uses basic sentence structures combined with some moderately complex conditional clauses that occasionally become overly convoluted."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Setting a good work ethic for others will make me look good and the company look professional.",
+      "justification": "The lexical resource is basic and repetitive, utilizing standard terms like responsible, job, and work ethic without much variety."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "As an future employee this will be my first job and even though I am in high school I have extra time and want to get a job.",
+      "justification": "Phrasing includes some awkward native-like collocations and repetitive expressions such as 'want to get a job' and 'future employee'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I well set good examples for others or my coworkers.",
+      "justification": "There are noticeable grammatical errors throughout the text, including modal/future tense confusion ('I well set') and misused articles ('an future employee')."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "As a future employee I am still in high school and have to learn how to manage my time with homework, after school activities and work.",
+      "justification": "Punctuation errors are present, particularly with missing commas before introductory clauses and incorrect spacing around commas."
+    }
+  }
+}

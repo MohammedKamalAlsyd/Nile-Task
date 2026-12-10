@@ -1,0 +1,57 @@
+{
+  "essay_id": "AD7F1F3996C9",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:39:30.962582+00:00",
+  "latency_s": 6.76,
+  "parse_attempts": 1,
+  "prompt_tokens": 1571,
+  "output_tokens": 517,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "One, reason why schools should extend the school day it would let students learn more in their classes.",
+      "justification": "The essay uses basic transitional devices to structure paragraphs, though punctuation misuse and mechanical phrasing limit smoother flow."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Students with less time in class struggle on test day where they only know the main points in the units and not all the points where an extended days with more class time would have time to teach all the points.",
+      "justification": "The writer attempts complex sentences, but run-on structures and awkward phrasing reflect limitations in syntactic control."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Students would have longer class time to have more touch on activities in a science class.",
+      "justification": "Vocabulary is generally adequate to convey basic ideas, though some word choices like 'more touch on' are awkward or imprecise."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Students could not take it any more with the stress their grades in their classes would drop.",
+      "justification": "Phrases are mostly functional and understandable, but include some colloquial phrasing and noticeable repetition."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I agreed having a longer school day and a longer weekend would help students learn more in their classes",
+      "justification": "There are several grammatical errors involving verb tense consistency and preposition usage throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Second, reason why having an extended school day for four day is a good idea students would have a longer weekend.",
+      "justification": "Frequent comma splices, missing capitalization at the start of sentences, and awkward punctuation detract significantly from the conventions."
+    }
+  }
+}

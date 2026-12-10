@@ -1,0 +1,57 @@
+{
+  "essay_id": "1A88F6F7E8CE",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:59:31.150702+00:00",
+  "latency_s": 2.023,
+  "parse_attempts": 1,
+  "prompt_tokens": 1436,
+  "output_tokens": 435,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The benfet of it ,saving time,money.",
+      "justification": "The organization is partially developed with weak logical connections and repetitive transitional use."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "saving time it's good idea for everyone all of us some time we need extra time to do somthing but we dont have it.",
+      "justification": "There are pervasive run-on sentences and basic errors in sentence formation."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "a lot of pepole strageal with that when high school students graduate in four years.",
+      "justification": "Vocabulary range is narrow with frequent spelling errors and inappropriate word choices distorting meaning."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "go stritets to college",
+      "justification": "Phrases show narrow range and heavy misuse such as non-standard collocations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "work and study in the same time",
+      "justification": "There are many errors in grammar and usage throughout the text, such as incorrect prepositions and verb forms."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "benfet of it ,saving time,money.",
+      "justification": "Errors in spelling, punctuation, and capitalization are frequent and distracting."
+    }
+  }
+}

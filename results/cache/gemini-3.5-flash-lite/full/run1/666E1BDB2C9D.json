@@ -1,0 +1,57 @@
+{
+  "essay_id": "666E1BDB2C9D",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:53:05.906954+00:00",
+  "latency_s": 6.003,
+  "parse_attempts": 1,
+  "prompt_tokens": 1370,
+  "output_tokens": 495,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Also pepole now can read books online In my opinion I agree with that and I see it as useing technology in these days is had positive effects on peoples lives.",
+      "justification": "The text shows partial organization with repetitive ideas and basic transitional devices like 'Also' that are used awkwardly to connect paragraphs."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Also I may shop online will help me",
+      "justification": "There are major sentence structure problems, including run-on clauses and fragmented constructions that cause confusion."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I believe that the technology became a big tasks without having any contac with others.",
+      "justification": "The vocabulary range is narrow and relies on basic terms with noticeable errors in word choice like 'big tasks'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I just go throw online to the Amizon and order what I need",
+      "justification": "The phraseology is basic and awkward, displaying misuse of common phrasal patterns such as 'go throw online'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "so i was not allow me to go to the mall to shop",
+      "justification": "The essay contains many grammatical errors, particularly regarding verb tenses, voice, and subject-verb agreement throughout."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": ".In fact last week I was very busy with my jop",
+      "justification": "Punctuation and spelling errors, such as misplaced periods before sentences and misspelled words like 'jop', are frequent and distracting."
+    }
+  }
+}

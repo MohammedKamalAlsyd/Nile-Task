@@ -1,0 +1,57 @@
+{
+  "essay_id": "6FC7381FFF7E",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:57:35.233242+00:00",
+  "latency_s": 11.104,
+  "parse_attempts": 1,
+  "prompt_tokens": 1449,
+  "output_tokens": 440,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Business have most likey began to adopt four days work weeks, as well has extended the amount of working hours within those days.",
+      "justification": "The text suffers from abrupt transitions and a weak logical flow between sentences and paragraphs."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "school environment doing the same approach school boards with positive result?",
+      "justification": "There are pervasive sentence structure problems, including fragments and missing verbs or subjects."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Student start wasting sleep each night causes them to feel stress out and puts them in a low spot.",
+      "justification": "The vocabulary is basic and sometimes imprecise, though it conveys a rudimentary topic-related meaning."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "fall be hide on work",
+      "justification": "Phrasal patterns show frequent misuse and awkward collocations, such as spelling errors masking standard phrases."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Americans life changes more evident everyday more as an adult.",
+      "justification": "Numerous errors in grammar, subject-verb agreement, and verb forms appear throughout the writing."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "the education does not seem so balanced",
+      "justification": "Errors in capitalization, punctuation, and spelling are frequent and distracting."
+    }
+  }
+}

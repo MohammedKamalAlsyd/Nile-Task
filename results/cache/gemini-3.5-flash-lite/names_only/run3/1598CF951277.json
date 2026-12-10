@@ -1,0 +1,57 @@
+{
+  "essay_id": "1598CF951277",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:04:10.602857+00:00",
+  "latency_s": 2.935,
+  "parse_attempts": 1,
+  "prompt_tokens": 769,
+  "output_tokens": 502,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "I think the best benefits of working with a group if becasuse we help doing work in project also working on group help to know new friends",
+      "justification": "The essay lacks clear paragraph breaks and relies on run-on sentences with weak transitional links, making the overall organization difficult to follow."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "that why some people said I don't like this group then they ask if they can move for different group that why sometime is not good work in group",
+      "justification": "Sentence structures are predominantly repetitive run-ons connected by comma splices rather than controlled clauses."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "we want to know more about different cultures of others country or to know others laguages",
+      "justification": "Word choice is very basic, repetitive, and limited to everyday terms with frequent lexical errors."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "help doing work in project",
+      "justification": "The text contains numerous unidiomatic collocations and unnatural lexical phrasing."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "we don't no speak inglish is very difficult I remember my first yars in the school",
+      "justification": "Frequent, severe grammatical errors involving verb tenses, subject-verb agreement, and negation impede comprehension."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "if he or she do not enythig we has to help hen",
+      "justification": "The writing suffers from severe spelling errors, capitalization issues, and a nearly complete absence of correct punctuation."
+    }
+  }
+}

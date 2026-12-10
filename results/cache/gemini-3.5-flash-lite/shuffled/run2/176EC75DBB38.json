@@ -1,0 +1,57 @@
+{
+  "essay_id": "176EC75DBB38",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:57:55.505847+00:00",
+  "latency_s": 5.77,
+  "parse_attempts": 1,
+  "prompt_tokens": 1712,
+  "output_tokens": 532,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The advantages of finishing high school early are you do not have to go to school the fourth year, students can do either take a break for an year or they can do some work or you can start filling applications for the college.",
+      "justification": "The essay displays basic text organization and repetition of cohesive devices like 'safe a year', but transitions are somewhat mechanical and run-on."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If the student start college one year early, so the student have so many advantage to graduate from the college one year early...",
+      "justification": "Simple, compound, and complex structures are attempted, but complex sentences frequently exhibit awkward formatting and structural errors."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The disadvantage or finishing high schools early is that you would not have enough time to work on something else...",
+      "justification": "The vocabulary range is minimally adequate for discussing the topic, but lacks precision and features some repetitive word choices."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "safe an year",
+      "justification": "There are frequent non-standard collocations and phrasal misuses, such as spelling 'save' as 'safe' and using 'safe an year'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Mostly students who have completed high school in three years instead of four years they suggest that it can safe a lot of time.",
+      "justification": "Numerous errors in grammar and usage occur throughout the text, including subject-verb agreement issues and redundant pronoun use."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "why do they graduate early?",
+      "justification": "Punctuation and capitalization errors, such as lowercase sentence beginnings and misplaced commas, are noticeable and detract from the writing."
+    }
+  }
+}

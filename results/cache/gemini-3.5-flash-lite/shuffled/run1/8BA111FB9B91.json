@@ -1,0 +1,57 @@
+{
+  "essay_id": "8BA111FB9B91",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:16:46.971779+00:00",
+  "latency_s": 7.333,
+  "parse_attempts": 1,
+  "prompt_tokens": 1590,
+  "output_tokens": 495,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The first reason- The person has to work in something Then he could accomodation to the work area",
+      "justification": "The text displays only partially developed organization with repetitive and inaccurate use of basic cohesive patterns."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The people should be focus on the most important for their life because their should put determent on their work and practice thought thier life.",
+      "justification": "Simple and compound sentences are present, but complex structures contain noticeable syntactic errors and poor formation."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Many people do something then successful on their works.",
+      "justification": "The vocabulary is quite narrow, featuring word choice errors and incorrect word forms that distort intended meanings."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "he want go to college then he will have a change on his life.",
+      "justification": "There is a narrow range of phrasal usage with frequent misuses and unnatural collocations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "After, week has pass he start to get idea how the program work and he was get better on the technology.",
+      "justification": "Numerous persistent errors in verb tenses, subject-verb agreement, and articles appear throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Example Generic_Name was a kid that work during summer break,but he was work in the company of technology.",
+      "justification": "Punctuation and capitalization errors, such as missing spaces after commas and uncapitalized sentence beginnings, are somewhat distracting."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "56B38A0DDAAC",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:42:12.163600+00:00",
+  "latency_s": 4.093,
+  "parse_attempts": 1,
+  "prompt_tokens": 421,
+  "output_tokens": 465,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Both groups will get the help they need and grades.",
+      "justification": "The text relies on repetitive phrasings and limited logical connectors, resulting in weak cohesive flow."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "I think it will help both the older and younger students it will help because the older students will be helping younger students with work they they need help on.",
+      "justification": "The sentence structures are frequently fragmented, run-on, or awkwardly structured with redundant clauses."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Older students have more expirients then the younger students.",
+      "justification": "The lexicon is very basic and repetitive with noticeable spelling errors like 'expirients'."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Thier grades will go p beacuse the younger students are getting lots of help from the older student.",
+      "justification": "Expressions are unnatural and heavily impacted by spelling and grammatical infelicities."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "The both groups help with the each other with different things they dont know.",
+      "justification": "Frequent grammatical errors include improper article usage, misapplied prepositions, and pronoun confusion."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "That why i think the program would help the older and that younger students with thier grades",
+      "justification": "The writing contains pervasive errors in capitalization, punctuation, and spelling throughout."
+    }
+  }
+}

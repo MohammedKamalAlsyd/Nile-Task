@@ -1,0 +1,57 @@
+{
+  "essay_id": "906C4B27ECA9",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:17:52.823688+00:00",
+  "latency_s": 7.057,
+  "parse_attempts": 1,
+  "prompt_tokens": 1442,
+  "output_tokens": 480,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, if student can show self control in a learning environment.",
+      "justification": "The text is generally controlled with some use of transitional devices, but fragments and repetitive cohesive links lower the overall score."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I think that if the student can show that they have enough self control, they should be allowed to use there cellphones.",
+      "justification": "Simple, compound, and complex sentences are present, though limited in variety and affected by occasional errors in sentence formation."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "some students can't forces unless their lessening to music.",
+      "justification": "Vocabulary is mostly basic, and misuse of words such as 'forces' instead of 'focus' distorts intended meanings."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "every once in a wild",
+      "justification": "There is a narrow and often misused range of phrases, including common lexical mix-ups like 'wild' instead of 'while'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "To allow cellphone in a learning environment students have to prove them self",
+      "justification": "Numerous errors in grammar and usage, such as missing plural markers and incorrect pronoun forms, are present throughout."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "inconclution, if they school staff",
+      "justification": "Frequent mechanical errors in spelling ('inconclution', 'there' for 'their') and capitalization are noticeable and distracting."
+    }
+  }
+}

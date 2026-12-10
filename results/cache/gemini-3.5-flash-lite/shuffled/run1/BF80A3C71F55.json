@@ -1,0 +1,57 @@
+{
+  "essay_id": "BF80A3C71F55",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:46:46.629604+00:00",
+  "latency_s": 8.084,
+  "parse_attempts": 1,
+  "prompt_tokens": 1451,
+  "output_tokens": 547,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Many people have partnership with local companies and organization however people like working hard at work but on the other hand some people dont like working.",
+      "justification": "The text shows only partial organization with run-on ideas and basic transitional phrases used inaccurately."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "When I grow up I would like to be a loryol becaues I wanna help people,what they going throw and also make there life more better.",
+      "justification": "The writer relies on a narrow range of vocabulary with frequent misspellings and inappropriate word choices that distort meaning."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "My first reason I wanna be a loryol is becaues I wanna help people and I dont like seen people sad or see someone mad.",
+      "justification": "Simple and some complex structures are attempted, but there are pervasive errors in sentence formation and clause integration."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The seacon reason is what are people going throw because some people are so mean that they dont even know what they doing.",
+      "justification": "There are numerous errors in grammar, tense usage, and structural phrasing throughout the text."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "For example I had a girl bestfriend and people will always talk about her how she look like or where she came from.",
+      "justification": "Grammar and usage contain many errors, including missing articles, incorrect pronouns, and flawed verb forms."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The last reason I wanna be a loyol is becaues I wanna make there lifes better not feel like they are somewhere bad...",
+      "justification": "Spelling errors like loryol, becaues, seacon, and loyol are frequent and noticeably distracting."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "909C7B5CBE2F",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:18:12.121575+00:00",
+  "latency_s": 1.835,
+  "parse_attempts": 1,
+  "prompt_tokens": 1400,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Another reasons why I think technology had a positive effects on people's lives because our lives change in good way with technology .",
+      "justification": "The text displays partially developed organization and relies on repetitive transitional phrases and basic cohesive devices."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Students who are works during schools time they would be able to take tire class Online anytime in the day by using tire technology .",
+      "justification": "There are many sentence structure problems and intrusive errors in sentence formation throughout the essay."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "For example , me as in a student I used technology for school work and free access to Merriam-Webster's Online Dictionary,games,Medical Dictionary and Word of the Day.",
+      "justification": "The vocabulary range is limited and elementary, though a few topic-related terms are attempted."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Technology now be changing people's lives .",
+      "justification": "There are numerous errors in grammar and usage, such as nonstandard verb forms and tense discrepancies."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "They are so many reasons technology are a positive effects on our live's .",
+      "justification": "Frequent grammatical inaccuracies, including subject-verb agreement and pluralization errors, are present."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "For example , me as in a student I used technology for school work",
+      "justification": "Punctuation and spacing errors (e.g., spaces before commas) occur frequently and distract from the conventions."
+    }
+  }
+}

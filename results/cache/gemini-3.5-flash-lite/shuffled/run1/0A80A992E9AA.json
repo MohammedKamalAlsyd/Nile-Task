@@ -1,0 +1,57 @@
+{
+  "essay_id": "0A80A992E9AA",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:38:13.896735+00:00",
+  "latency_s": 6.823,
+  "parse_attempts": 1,
+  "prompt_tokens": 1897,
+  "output_tokens": 520,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "First, students can be doing something better in their fourth high school year out of school.",
+      "justification": "The essay is generally well-organized with standard transitional markers, though some ideas and phrases are heavily repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Students with their credits and all the things that they need in order to graduate, I think they should graduate in three years.",
+      "justification": "Simple, compound, and complex sentences are present, but there are noticeable structural awkwardness and fragments in more complex constructions."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Students with important goals in life should considered finishing high school in three years.",
+      "justification": "The vocabulary is adequate for the topic and includes appropriate terms like 'elective courses' and 'successful', though precise word forms are sometimes missing."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some people might not agree with this statement because they think students are too young to be acting as an adult and have adults responsibilities.",
+      "justification": "Phrases are generally understandable, but some collocations and lexical chunks are misused or heavily repeated throughout the text."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some people might argue whether if it is a good idea or not.",
+      "justification": "There are several recurring grammatical errors involving redundancy, tense usage, and agreement, such as 'whether if' and 'since they getting out'."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "However, If students would graduate early, I think they would be way more responsible than they are.",
+      "justification": "Punctuation conventions show some developing control, highlighted by unnecessary capitalization after commas and occasional distracting errors."
+    }
+  }
+}

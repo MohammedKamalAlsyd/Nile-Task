@@ -1,0 +1,57 @@
+{
+  "essay_id": "716DA1B919CD",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:09:23.232289+00:00",
+  "latency_s": 1.743,
+  "parse_attempts": 1,
+  "prompt_tokens": 481,
+  "output_tokens": 503,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "For example bullies, mean teachers, mean students, racist people, Group projects etc.",
+      "justification": "The text uses basic transitions like 'For example' and 'Not only that' to link ideas, but overall organization is somewhat repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If we have 3-4 weeks breaks in the summer, then we can't enjoy our days and times, we can't play our games and we can't go anywhere.",
+      "justification": "The writer relies on simple and compound sentences with coordinate clauses joined by commas or conjunctions, showing limited syntactic variety."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "We work really hard for school.",
+      "justification": "The vocabulary is simple and everyday, utilizing basic terms like 'hard', 'bad thing', and 'tired' without advanced lexical range."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "So no this does not sound good idea at all",
+      "justification": "Phrasing is colloquial and occasionally missing functional words such as the article before 'good idea'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "so they get a very little time to do their homework and preparing for test or projects.",
+      "justification": "Grammatical errors include incorrect article usage ('a very little time') and a lack of parallelism ('to do... and preparing')."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "No i don't think this is a good idea",
+      "justification": "There are consistent mechanical issues with lowercase capitalization for the pronoun 'i' and missing punctuation in contractions."
+    }
+  }
+}

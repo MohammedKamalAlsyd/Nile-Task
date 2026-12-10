@@ -1,0 +1,57 @@
+{
+  "essay_id": "388F31A9A1A1",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:25:37.138668+00:00",
+  "latency_s": 7.896,
+  "parse_attempts": 1,
+  "prompt_tokens": 1363,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "and i have a other example of my friend that he work during the day",
+      "justification": "The text relies heavily on repetitive conjunctions like 'and' and simple transitional links with limited organizational control."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "if the school offer a distance learning as an option or for example some student can't not concentrate in their classes when students are araund them",
+      "justification": "The writing demonstrates a narrow vocabulary range with basic word choices and spelling issues that occasionally distort clarity."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "thats why une of my friend is taking online classes too because his parent finds out.",
+      "justification": "Sentence structures are predominantly run-on and loose, featuring numerous errors in sentence boundary formation and clause connection."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "so he is taking online classes during the night from 6:30pm to 9:00pm.",
+      "justification": "There are frequent errors in grammar, verb forms, and preposition usage throughout the text."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Well I think it can be a good idea to attend classes from home.",
+      "justification": "Mechanics and orthographic conventions show recurring issues such as lowercase letters at the beginning of sentences and run-on structures."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "that is une of the benefits to take classes online",
+      "justification": "The range of phrasal units is narrow, relying on basic repetitive patterns and common collocations with occasional misuses."
+    }
+  }
+}

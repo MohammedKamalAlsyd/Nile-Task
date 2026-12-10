@@ -1,0 +1,57 @@
+{
+  "essay_id": "104DC38A503B",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:52:30.890082+00:00",
+  "latency_s": 7.978,
+  "parse_attempts": 3,
+  "prompt_tokens": 1473,
+  "output_tokens": 479,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Also, attitude can vary on how far you are willing to go.",
+      "justification": "The writer uses transitional words like Also and Finally to connect paragraphs, though some links between sentences feel slightly repetitive."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "If you do not chase your dreams, keep a positive attitude, and attempt new things you will never grow.",
+      "justification": "The essay demonstrates a mix of simple and complex sentence structures, but occasionally exhibits minor awkwardness in sentence formation."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Growing what you have already mastered is a beautiful feeling.",
+      "justification": "The vocabulary is minimally adequate for the topic, using mostly common words with occasional topic-related terms like accomplishments and goals."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.85,
+      "quote": "at the end of the day it is just you",
+      "justification": "The text contains some standard collocations and familiar phrases, but lacks a wide variety of idiomatic or advanced lexical bundles."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "one of the most important thing to keep in mind",
+      "justification": "Grammatical errors such as missing pluralization after 'one of the most' indicate some recurring usage issues."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.95,
+      "quote": "Not just to you,but also to your family members and friends.",
+      "justification": "Punctuation errors, such as a missing space after a comma, are present alongside generally understandable capitalization and spelling."
+    }
+  }
+}

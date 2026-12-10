@@ -1,0 +1,57 @@
+{
+  "essay_id": "37423449B879",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:21:52.300295+00:00",
+  "latency_s": 1.815,
+  "parse_attempts": 3,
+  "prompt_tokens": 598,
+  "output_tokens": 462,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Also think about this kids will get more passing grades",
+      "justification": "The text relies on repetitive transitions and basic sentence linking rather than advanced cohesive devices."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "And I don't think that this could hurt someone or something why cant we have the right to be able to use our phones in our free time we got nothing else to do so we might as well do it on something that we like.",
+      "justification": "The essay displays run-on sentences and a lack of varied syntactic structures."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "what ever we have as long as it's safe",
+      "justification": "The vocabulary is simple, repetitive, and lacks precise or advanced word choices."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "get us less in trouble",
+      "justification": "Phrasing is often unnatural and conversational, demonstrating limited control over native-like collocations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "because ewe are the ones that want to bring and use.",
+      "justification": "Frequent grammatical errors, such as missing objects and incorrect verb forms, impede clear communication."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "Than just teacher taking them away",
+      "justification": "There are numerous punctuation errors, missing commas, and homophone confusion (than instead of then)."
+    }
+  }
+}

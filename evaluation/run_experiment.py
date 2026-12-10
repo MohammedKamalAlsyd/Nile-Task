@@ -179,6 +179,10 @@ def build_task_queue(
     return tasks
 
 
+def _cache_path(model: str, task: dict) -> Path:
+    return DEFAULT_CACHE_DIR / model / task["condition"] / f"run{task['run_id']}" / f"{task['essay_id']}.json"
+
+
 def run_llm_batch(
     test_sub: pd.DataFrame,
     stab_sub: pd.DataFrame,
@@ -191,20 +195,16 @@ def run_llm_batch(
     client = get_client()
     tasks = build_task_queue(test_sub, stab_sub)
 
-    cached_count = 0
+    pending = [t for t in tasks if not _cache_path(model, t).exists()]
+    cached_count = len(tasks) - len(pending)
+    print(f"Queue status: {cached_count}/{len(tasks)} already cached | {len(pending)} remaining | cap={max_calls}", flush=True)
+
     live_sent = 0
+    consecutive_transient = 0
     t_start = time.monotonic()
 
-    for idx, task in enumerate(tasks, start=1):
-        cpath = DEFAULT_CACHE_DIR / model / task["condition"] / f"run{task['run_id']}" / f"{task['essay_id']}.json"
-        if cpath.exists():
-            cached_count += 1
-            continue
-
-        if live_sent >= max_calls:
-            print(f"\nReached --max-calls={max_calls} cleanly. Re-run tomorrow after quota reset to continue.")
-            break
-
+    while pending and live_sent < max_calls:
+        task = pending.pop(0)
         try:
             res = score_essay(
                 client=client,
@@ -219,6 +219,7 @@ def run_llm_batch(
                 delay_s=delay_s,
             )
             live_sent += 1
+            consecutive_transient = 0
             done_total = cached_count + live_sent
             if live_sent == 1 or live_sent % 15 == 0 or done_total == len(tasks):
                 elapsed_m = (time.monotonic() - t_start) / 60.0
@@ -233,6 +234,25 @@ def run_llm_batch(
                 print(f"\nStopped cleanly on daily quota limit after {live_sent} live calls ({cached_count + live_sent}/{len(tasks)} total cached).")
                 return
             raise
+        except Exception as exc:  # noqa: BLE001
+            msg = str(exc).lower()
+            if any(k in msg for k in ("503", "500", "504", "unavailable", "overloaded", "deadline", "timed out")):
+                consecutive_transient += 1
+                pending.insert(0, task)  # Keep task at front so primary queue finishes contiguously
+                if consecutive_transient >= 4:
+                    print(f"\nStopped cleanly after {consecutive_transient} consecutive transient server spikes; progress saved.")
+                    break
+                print(
+                    f"[cooldown {consecutive_transient}/4] {task['essay_id']}/{task['condition']}: "
+                    f"{type(exc).__name__} -> waiting 90s then continuing...",
+                    flush=True,
+                )
+                time.sleep(90.0)
+                continue
+            raise
+
+    if live_sent >= max_calls and pending:
+        print(f"\nReached --max-calls={max_calls} cleanly. Re-run after quota reset to continue.")
 
     total_done = cached_count + live_sent
     print(f"\nBatch summary: cached_before={cached_count} | live_sent={live_sent} | total_done={total_done}/{len(tasks)}")

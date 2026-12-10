@@ -1,0 +1,57 @@
+{
+  "essay_id": "44FD30777ED7",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:29:52.543830+00:00",
+  "latency_s": 1.89,
+  "parse_attempts": 2,
+  "prompt_tokens": 1878,
+  "output_tokens": 505,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some by their competitive actions and some by their superb behaviors, but not all of these influences can be effective.",
+      "justification": "The essay is generally controlled with some use of transitional devices, though cohesion feels slightly repetitive and mechanical at times."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Everyone have their own kind of way to influence others.",
+      "justification": "The text shows a mix of simple, compound, and complex sentences, but exhibits noticeable agreement and structural errors in more complex parts."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "It does not costs you anything to change an aggressive attitude to an absorbing attitude.",
+      "justification": "Vocabulary is minimally adequate for the topic, but word choices like 'absorbing attitude' are somewhat awkward and imprecise."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Behaving good can make your days stimulating like by just saying 'Good morning' to your classmates in school you will be able to find friends.",
+      "justification": "There is a narrow range of natural phrases with noticeable awkwardness and misuse, such as 'behaving good'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "It does not depends of how you look, it is just the way you behave.",
+      "justification": "Grammatical errors involving subject-verb agreement and preposition usage are frequent throughout the text."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "As Albert Schweitzer said, \"Example is not the main thing in influencing others; it is the only thing.\"",
+      "justification": "Capitalization and punctuation are generally handled well, including the proper use of quotation marks and commas."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "1B2B4A98C5E6",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:01:22.659423+00:00",
+  "latency_s": 11.11,
+  "parse_attempts": 1,
+  "prompt_tokens": 1147,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Policy 2: Do not allow students to have phones at all. I like this own because if students is in class room in take a test someone cal for him",
+      "justification": "The text demonstrates a lack of clear logical sequencing and basic, highly repetitive use of connectors within the sentences."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "I like this own because if students is in class room in take a test someone cal for him and he is forget what hi is steady about his test",
+      "justification": "Pervasive errors in sentence structure and clause connection lead to significant confusion and run-on phrasing."
+    },
+    "vocabulary": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "and hi pot.",
+      "justification": "The vocabulary is extremely limited and includes inappropriate word forms and incomprehensible terms that severely distort meaning."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "in take a test",
+      "justification": "The text shows misuse of standard phrasal patterns and collocations with heavy repetition of basic structures."
+    },
+    "grammar": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "if students is in class room in take a test someone cal for him and he is forget what hi is steady about his test",
+      "justification": "Errors in grammar and usage occur continuously throughout the writing, including subject-verb agreement, verb tenses, and pronoun case."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Policy 2: Do not allow students to have phones at all.",
+      "justification": "While basic end punctuation is used, errors in word spelling and general mechanical conventions are frequent and distracting."
+    }
+  }
+}

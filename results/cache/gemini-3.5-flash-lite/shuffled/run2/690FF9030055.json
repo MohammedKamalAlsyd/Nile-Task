@@ -1,0 +1,57 @@
+{
+  "essay_id": "690FF9030055",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:09:04.613601+00:00",
+  "latency_s": 3.533,
+  "parse_attempts": 1,
+  "prompt_tokens": 1504,
+  "output_tokens": 543,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The good reason why student should commit to a career at younger age because their are some good advantage and some are that you can be remember by doing something that change the world .The bad idea about is that I have heard in the news about a student shooting a school in Florida couples of years ago.",
+      "justification": "The text shows general organization and some basic transitions, but features faulty cohesive links and abrupt topic shifts."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "When I graduate high school I want to go to NOVA and get my certificate.",
+      "justification": "Simple, compound, and complex structures are present, but there is limited variety and noticeable errors in more complex constructions."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I think it a good idea and bad idea for student to stayed committed to a career at a younger age.",
+      "justification": "The vocabulary is minimally adequate for the topic, lacking precision and featuring repeated basic words."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "follow my dad step",
+      "justification": "There is evident use of basic phrases, but they often lack variety and contain noticeable errors like missing pluralization."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Some student don't have plan what they wanna be when they grow up and that bad in my opinon because, I think they should have i career plan ahead...",
+      "justification": "Frequent errors in grammar and usage are present throughout the essay, including missing articles and subject-verb agreement issues."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Im in 11th grade and when i'm older I want to be a certified mechanic...",
+      "justification": "There are frequent and distracting errors in punctuation, capitalization, and spelling, such as missing apostrophes and lowercase pronouns."
+    }
+  }
+}

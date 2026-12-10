@@ -1,0 +1,57 @@
+{
+  "essay_id": "99CB649E10A5",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:13:00.943009+00:00",
+  "latency_s": 2.42,
+  "parse_attempts": 1,
+  "prompt_tokens": 1891,
+  "output_tokens": 572,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Is it a good idea that students that enter to high school are expected to know what career they want to study and receive classes just for that career?; In my opinion is not a good idea because:",
+      "justification": "The essay excessively repeats the exact same thesis question and introductory framing throughout multiple sections, reflecting a repetitive use of organizational devices."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Starting high school with a perspective of what you want to study could be good because yo can gain some experience, however from my point of view i really think that is a bad idea.",
+      "justification": "Simple, compound, and complex sentences are attempted, but run-on structures and comma splices are present in the more complex sentences."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Student might change their mentality, also you can think more mature while you are in high school...",
+      "justification": "The vocabulary range is minimally adequate for discussing the topic, but lacks precision with word forms such as using 'mature' instead of 'maturely'."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "One quick example could be when i am in the cafeteria is really hard to chose what i want to eat...",
+      "justification": "There is a narrow and somewhat repetitive range of phrasal patterns with colloquial positioning and misuses like 'bust boy' instead of 'busboy'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "...i feel the mature enough to chose what i want to be in my future, but as a student i feel afraid to chose the wrong career.",
+      "justification": "Frequent errors in grammar and usage occur, including article misuse and spelling errors in verb forms like 'chose' instead of 'choose'."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "...i change my mentality almost every day.",
+      "justification": "The text contains frequent mechanical errors in capitalization, specifically the failure to capitalize the first-person pronoun 'i'."
+    }
+  }
+}

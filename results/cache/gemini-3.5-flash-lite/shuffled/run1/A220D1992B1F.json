@@ -1,0 +1,57 @@
+{
+  "essay_id": "A220D1992B1F",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:33:38.167222+00:00",
+  "latency_s": 4.479,
+  "parse_attempts": 2,
+  "prompt_tokens": 1447,
+  "output_tokens": 488,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, Spain has one of the biggest tropical rain forest in the world and some amazing animals to be seen.",
+      "justification": "The writer uses basic transitional words like First and Next to structure the essay, but the organizational control remains somewhat repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "There's millions of beautiful places to visit in the world.",
+      "justification": "The text contains a mix of simple and complex sentences, but shows apparent errors in sentence formation and agreement."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Spain Tropical Rain Forest is a really beautiful place to visit animals homeland in Spain.",
+      "justification": "The vocabulary is minimally adequate with basic descriptors and some inaccuracies such as misuse of word forms."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Spiders uses their sticky web as their was to catch pray and hides in it's own web waiting for it victim to come.",
+      "justification": "There are frequent errors in grammar, subject-verb agreement, and possessive pronouns throughout the essay."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example, riding on a sip line around it's tropical areas.",
+      "justification": "The writing demonstrates a developing use of punctuation and capitalization with errors that can occasionally distract the reader."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Snakes and other animals plays hide and seek with their awesome talent way to hide.",
+      "justification": "The phraseology is somewhat awkward and repetitive, relying on basic collocations with noticeable misuses."
+    }
+  }
+}

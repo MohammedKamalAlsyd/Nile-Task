@@ -1,0 +1,57 @@
+{
+  "essay_id": "62A77EDBF3AB",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:07:38.258048+00:00",
+  "latency_s": 8.324,
+  "parse_attempts": 1,
+  "prompt_tokens": 526,
+  "output_tokens": 480,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "In conclusion, I agree people should always be them self's, and don't care what others think",
+      "justification": "The essay uses basic transitional markers like 'For example' and 'In conclusion' to link ideas, but overall paragraph flow is repetitive."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Pretend to be someone we not make us look bad because other people think we don't have a life.",
+      "justification": "Sentence structures are overly simplistic and feature frequent structural errors such as missing auxiliary verbs and infinitives."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Some people like to pretend to be someone their not because they feel unwanted so they act different",
+      "justification": "Word choice is very basic, repetitive, and restricted to everyday vocabulary with limited precision."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "because we always have to be our self's.",
+      "justification": "The writing contains awkward, non-idiomatic collocations and persistent lexical errors such as 'our self's'."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "people is constantly are trying to make people be someone they not.",
+      "justification": "There are frequent and severe grammatical errors, including subject-verb agreement and missing verbs."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The lats but most important reason",
+      "justification": "Numerous spelling errors (e.g., 'lats'), punctuation mistakes, and capitalization issues detract from readability."
+    }
+  }
+}

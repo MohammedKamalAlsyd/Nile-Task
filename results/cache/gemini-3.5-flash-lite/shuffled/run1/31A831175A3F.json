@@ -1,0 +1,57 @@
+{
+  "essay_id": "31A831175A3F",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:20:04.134243+00:00",
+  "latency_s": 2.164,
+  "parse_attempts": 1,
+  "prompt_tokens": 1578,
+  "output_tokens": 459,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Some of the people give right guidance about the thing.",
+      "justification": "Organization is only partially developed with repetitive phrasing and weak transitional links between paragraphs."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Then for the help i will go to my brother because he been working and living here for 25 years.",
+      "justification": "There are pervasive basic errors in sentence structure, including missing auxiliaries and fragments that impede clarity."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "so they can give the race.",
+      "justification": "The vocabulary range is narrow with frequent word choice errors, such as using 'race' instead of 'raise'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "they spouse to know about everything",
+      "justification": "The text shows a narrow range of phrases with frequent misuses of common collocations and lexical bundles."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Most likely the people make there ideas to invent or make something that will be use in the future.",
+      "justification": "There are many errors in grammar and usage throughout the text, including tense issues and word form confusion."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "self reliance own efforts and abilities about there ideas and there own instincts.",
+      "justification": "Spelling, capitalization, and punctuation errors are frequent and distracting, such as lowercase sentence beginnings and homophone confusion."
+    }
+  }
+}

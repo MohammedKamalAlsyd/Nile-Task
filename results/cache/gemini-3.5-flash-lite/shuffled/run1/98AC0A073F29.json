@@ -1,0 +1,57 @@
+{
+  "essay_id": "98AC0A073F29",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:25:12.501293+00:00",
+  "latency_s": 2.484,
+  "parse_attempts": 1,
+  "prompt_tokens": 1269,
+  "output_tokens": 522,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Also teachers would like there wages to go up, and kids would like to have a brake every other class.",
+      "justification": "The text shows basic cohesive devices like transitional words such as 'Also', but they are repetitively used and lack advanced organizational control."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "So if they were to add thirty minutes of more schoool. the kids would be exhausted and the teachers would be tired of teaching more than one hundred kids every school day.",
+      "justification": "Simple and some complex structures are attempted, but there are noticeable sentence boundary errors such as sentence fragments."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "the kids would be exhausted and the teachers would be tired of teaching more than one hundred kids every school day.",
+      "justification": "The vocabulary is fairly basic and limited to everyday terms with no precise use of subtle word meanings or less common lexical items."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "everyone would be tired or just in a bad mood.",
+      "justification": "The writer uses basic phrasal patterns and common collocations without much variety or sophistication."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Then if this were to happen u wouldnt be able to do anything because everyone would be tired or just in a bad mood.",
+      "justification": "There are frequent grammatical errors and informal non-standard usages present throughout the text."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "i strongly disagree because more than half of the school hates school.",
+      "justification": "There are frequent mechanical errors regarding capitalization (lowercase 'i') and spelling mistakes ('schoool', 'brake', 'there' instead of 'their')."
+    }
+  }
+}

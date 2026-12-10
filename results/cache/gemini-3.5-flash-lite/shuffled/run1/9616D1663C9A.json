@@ -1,0 +1,57 @@
+{
+  "essay_id": "9616D1663C9A",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:21:10.374971+00:00",
+  "latency_s": 6.21,
+  "parse_attempts": 1,
+  "prompt_tokens": 2276,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First the limitation of human contact due to the use of technology had a negative impact in people.",
+      "justification": "The text demonstrates a developing control of organization with basic transitional devices used to structure paragraphs."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Today scientific had developed amazing new technology that is very helpful, just like phones, planes, apps for phones, and lots more of technology.",
+      "justification": "The writer displays a narrow range of syntactic structures with frequent errors in complex sentence formation and clause subordination."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "And as consequence making their bodies week and taking the risk of getting seek.",
+      "justification": "Vocabulary usage is basic with noticeable spelling errors and misused terms like 'week' instead of 'weak'."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "And this is true, some of them even made illegal stuff because of that thinking.",
+      "justification": "The essay relies heavily on informal, repetitive phrasal patterns and awkward collocations such as 'made illegal stuff'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The technology are new devices that the scientists develop by new discovers.",
+      "justification": "Frequent errors in subject-verb agreement and word forms appear throughout the text, notably in basic grammatical structures."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "for example: a little kid could ask his father to help him whit his homework while his father is watching the television.",
+      "justification": "Punctuation and capitalization conventions show frequent distraction, including lowercase beginnings after colons and spelling mistakes like 'whit'."
+    }
+  }
+}

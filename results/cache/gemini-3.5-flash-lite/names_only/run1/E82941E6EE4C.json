@@ -1,0 +1,57 @@
+{
+  "essay_id": "E82941E6EE4C",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:53:14.142922+00:00",
+  "latency_s": 6.243,
+  "parse_attempts": 2,
+  "prompt_tokens": 1160,
+  "output_tokens": 570,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Although some say that students should commit to career at a young age because students know what they might want and they aren't hesitant,actually committing to a career at a young age allows students to be less committed to a career they want",
+      "justification": "The essay uses repetition of certain transitional phrases, but overall flow is hindered by run-on sentences and repetitive arguments."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "If students are rushed they might have no idea as to what they might want to do after,It can be confusing for some people as to why others might rush into things,but knowing what you want is always important and preparing yourself is important.",
+      "justification": "Sentence structures rely heavily on comma splices and repetitive coordinate clauses rather than varied complex syntactic forms."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Most students in society think that they might know what their feature career is by just observing the career, and think that it is fun or easy",
+      "justification": "Word choice is generally basic and features persistent spelling errors such as writing 'feature' instead of 'future'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "knowing what their getting their selves into",
+      "justification": "The text contains non-standard phrasal expressions and word forms like 'their selves' instead of 'themselves'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "For example if a students decides to take a class in biology during high school because they might want to peruse a career",
+      "justification": "Grammatical errors are frequent, including subject-verb agreement issues ('a students decides') and pronoun-antecedent mismatches."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "In conclusion,I believe students shouldn't be rushed into things and should be given time",
+      "justification": "There are recurring punctuation errors throughout the text, notably missing spaces after commas and uncapitalized pronouns like 'i'."
+    }
+  }
+}

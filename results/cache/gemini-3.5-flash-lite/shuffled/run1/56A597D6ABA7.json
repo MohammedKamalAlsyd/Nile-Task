@@ -1,0 +1,57 @@
+{
+  "essay_id": "56A597D6ABA7",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:41:51.074281+00:00",
+  "latency_s": 8.899,
+  "parse_attempts": 1,
+  "prompt_tokens": 1639,
+  "output_tokens": 552,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Others believe that being inactive is necessary because it is the only way for your body to rest",
+      "justification": "The essay uses basic transitional phrases and logical links between paragraphs, though some connections feel repetitive or mechanical."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Freshman and Sophomore year at Generic_school were one of the easiest for me, because I didn't do much in my classes and I was okay with getting a D as a grade, now that I am a Junior, I realized that bad grades affect my GPA...",
+      "justification": "The writer employs a mix of simple, compound, and complex sentences, though some sentences run on and show minor structural control issues."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "People who don't rest enough suffer from things such as; depression, headaches, insomnia, and in extreme cases memory loss.",
+      "justification": "The vocabulary is adequate for discussing the topic with occasional precise terms like insomnia, but lacks a wider range of sophisticated lexical items."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "in a way where at the end of the day you can accomplish more from your day to day life",
+      "justification": "Phrases are mostly standard and understandable, but show some awkwardness and redundancy in phrasing."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Resting is necessary in our lives because with ought it we wouldn't be able to efficiently go through our day to day tasks",
+      "justification": "There are noticeable errors in grammar and usage, including spelling and punctuation issues within complex sentence structures."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People who don't rest enough suffer from things such as; depression, headaches, insomnia",
+      "justification": "Conventions such as punctuation show developing control, evidenced by the inappropriate semicolon placement before a list."
+    }
+  }
+}

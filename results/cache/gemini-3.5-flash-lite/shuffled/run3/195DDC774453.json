@@ -1,0 +1,57 @@
+{
+  "essay_id": "195DDC774453",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:07:07.000634+00:00",
+  "latency_s": 6.09,
+  "parse_attempts": 1,
+  "prompt_tokens": 1549,
+  "output_tokens": 451,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Firstly, working together in a group helps to share ideas.",
+      "justification": "The text uses basic transitional markers to organize paragraphs, though overall flow is sometimes repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Although, working alone helps to concentrate without any distraction, but it doesnt have much benefits.",
+      "justification": "A mix of simple and complex sentences is present, but structural errors occur, particularly with redundant conjunctions."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Different kinds of ideas and opinion are brought together to make a perfect decisions and choices.",
+      "justification": "The writer uses an adequate vocabulary for the topic, but with some lack of precision and lexical collocation issues."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "There is a say that ''Two ideas are better than one''.",
+      "justification": "Phrases and idioms are attempted, but often modified inaccurately, reflecting limited formulaic mastery."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Majority of the students feels shy to ask questons in class.",
+      "justification": "There are frequent grammatical errors involving subject-verb agreement and singular-plural mismatches."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "student doesnt know the answers to the question",
+      "justification": "Several punctuation and capitalization lapses are present, including missing apostrophes in contractions."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "7369CA8ED901",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T19:01:40.454674+00:00",
+  "latency_s": 4.725,
+  "parse_attempts": 4,
+  "prompt_tokens": 957,
+  "output_tokens": 500,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "actually student should build self-esteem in what the're doing",
+      "justification": "The essay uses basic transitional words like 'actually' and 'also', but transitions between ideas are generally abrupt and lack smooth logical flow."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "some people say that life is not easy to be confident and it's true life is never going to be easy to be confident, that's why the the people should try hard thing so when they are in hard time they now how to be confident and how be prepare to deal with it.",
+      "justification": "Sentences are often run-on with repetitive structures and struggle to properly subordinate complex thoughts."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "student sometimes don't want to be succeed in life",
+      "justification": "Vocabulary is restricted and repetitive, with frequent word-choice and word-form errors such as 'be succeed'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "put enough effort on it",
+      "justification": "Phrasing frequently sounds unnatural due to non-standard prepositions and collocation errors."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "if they don't achievement they won't learn how to master they self-esteem.",
+      "justification": "The text contains persistent grammatical errors including verb tense confusion, subject-verb agreement issues, and incorrect pronoun forms."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "actually student should build self-esteem",
+      "justification": "There are widespread mechanical errors including missing capitalization at the beginning of sentences and missing punctuation."
+    }
+  }
+}

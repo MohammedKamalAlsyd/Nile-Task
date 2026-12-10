@@ -1,0 +1,57 @@
+{
+  "essay_id": "38F66216B09A",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:27:34.628020+00:00",
+  "latency_s": 4.869,
+  "parse_attempts": 1,
+  "prompt_tokens": 1308,
+  "output_tokens": 435,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "First, workin in a group is better, because, we can help the others students",
+      "justification": "The text relies on repetitive transitions and basic sequencing with limited overall paragraph cohesion."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "working in a group is better, because, we have the benefits of help the others students, share more ideas and send more fast the work.",
+      "justification": "The essay displays basic sentence structures with noticeable structural problems and run-on tendencies."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "send more fast the work",
+      "justification": "Vocabulary is elementary and restricted, featuring unnatural word choices and awkward phrasing."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "benefits of help the others students",
+      "justification": "Phrase choice is narrow and shows repetitive misuse of grammatical patterns instead of natural collocations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "we can had more concentration",
+      "justification": "Frequent errors in verb forms and grammatical usage appear throughout the response."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "working in a group is better,because, we can send fast the work",
+      "justification": "Punctuation errors, such as missing spaces after commas, occur multiple times throughout the text."
+    }
+  }
+}

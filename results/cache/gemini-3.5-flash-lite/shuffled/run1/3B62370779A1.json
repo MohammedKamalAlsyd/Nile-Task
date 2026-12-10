@@ -1,0 +1,57 @@
+{
+  "essay_id": "3B62370779A1",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:28:25.129012+00:00",
+  "latency_s": 12.25,
+  "parse_attempts": 1,
+  "prompt_tokens": 1754,
+  "output_tokens": 464,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The first reason is that the student could only learn and talk to the teacher.",
+      "justification": "The text is generally controlled with basic transitional phrases like first and second, but some repetition and mechanical cohesion limit higher fluency."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The student might not be able to know want the teacher is talking about.",
+      "justification": "Sentence structures show some variety including complex forms, but frequent errors in sentence formation and word choice are present."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Teacher could be rude and disrespectful and might teach to fast or to slow.",
+      "justification": "The vocabulary range is limited, utilizing basic words with occasional spelling and usage errors such as 'to' instead of 'too'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "the school wouldnt have a clue if it was true or false",
+      "justification": "The range of phrases is narrow with noticeable repetitions and occasional awkward collocations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "that one benefit you will lose in online school",
+      "justification": "There are numerous grammatical errors involving missing articles, incorrect verb forms, and subject-verb agreement issues throughout the text."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "home work,quiz's,exams and test.",
+      "justification": "Frequent errors in punctuation, capitalization, and spelling are present and somewhat distracting to the reader."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "B38B9288E93D",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:42:44.077343+00:00",
+  "latency_s": 8.432,
+  "parse_attempts": 1,
+  "prompt_tokens": 1583,
+  "output_tokens": 494,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "According on taking online classes students would be able to go to a peaceful and quiet place to work on thier school assignments.",
+      "justification": "The text shows developing use of cohesive devices and organization with some repetitive phrasing and mechanical transitions."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "They don't got to deal with noises of others, becuase they will be in a spot where they can focus...",
+      "justification": "The writer attempts complex and compound sentences, but sentence formation errors and run-on structures are common."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "All thier stuffs will can be save in one place instead having lots and lots of paper all over the place...",
+      "justification": "The vocabulary range is limited and basic, relying heavily on informal words like 'stuffs' rather than precise terms."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "According on taking online classes students would be able to go to a peaceful and quiet place...",
+      "justification": "There are frequent non-standard collocations and phrasal misuses throughout the response."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Students has all the time they want to work on a topic.",
+      "justification": "Frequent errors in subject-verb agreement and verb forms detract from the overall grammatical control."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Disatance learning is a great option for students to attend school from home.",
+      "justification": "Spelling errors like 'Disatance' and 'thier' are frequent and occasionally distracting."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "9B6CD977EC75",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:26:57.157853+00:00",
+  "latency_s": 2.915,
+  "parse_attempts": 1,
+  "prompt_tokens": 1655,
+  "output_tokens": 571,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The reason I've choose come here and applied is because; it's not a complicated job, I can learn from experience and make my parent's proud.",
+      "justification": "The writer uses basic cohesive links and transitional patterns, but punctuation misuse disrupts the flow between clauses."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "I'm available from Monday through Thursday, right after i get off of school, four to nine would be great for my schedule or five to eleven...",
+      "justification": "The essay contains a mix of simple and somewhat complex compound sentences, though run-on structures frequently appear."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The job's i used to work were Footlocker and Forever 21 both jobs put me in a position were i had to help people find what their looking for.",
+      "justification": "Vocabulary usage is generally basic and serves the communicative purpose, but lacks precision and features persistent homophone confusion."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "having no respect is one thing i can't tolerate and if the disrespect is towards me that's when their's a problem.",
+      "justification": "Phrases are mostly functional and understandable, though they suffer from conversational monotony and occasional awkward collocations."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "They're are amazing companies that i would dream to work for but to be honest it's more of a dream then a reality.",
+      "justification": "Frequent grammatical errors such as incorrect contractions, pronoun-antecedent mismatches, and tense confusions appear throughout."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "All i want is a opportunity to show you i'm worth it,i know a lot of people say that but the difference is i'll do it...",
+      "justification": "The text demonstrates a lack of capitalization for the personal pronoun 'i' and continuous comma splices throughout."
+    }
+  }
+}

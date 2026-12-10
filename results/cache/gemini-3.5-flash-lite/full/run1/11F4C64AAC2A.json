@@ -1,0 +1,57 @@
+{
+  "essay_id": "11F4C64AAC2A",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:54:09.352999+00:00",
+  "latency_s": 3.509,
+  "parse_attempts": 1,
+  "prompt_tokens": 1423,
+  "output_tokens": 429,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "To begin with, when people want to do something for their own benefit they do.",
+      "justification": "Cohesive devices and transitional phrases are attempted but often used awkwardly or with limited logical connection."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Without the opinions of others is more easy to work.",
+      "justification": "The text contains frequent sentence structure problems, such as missing subjects and malformed clauses."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "many people are independent about life's matters.",
+      "justification": "The vocabulary range is relatively narrow with some awkward word choices and forms."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Some people believe in their self.",
+      "justification": "Phrasal patterns show repetition and misuse, such as 'believe in their self' instead of 'believe in themselves'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "they do not need nobody for help.",
+      "justification": "Numerous grammatical errors are present, including double negatives and incorrect verb forms."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Therefore, many people love be alone and they don't care...",
+      "justification": "Basic punctuation and sentence boundaries are generally present, though missing words and minor convention slips occur."
+    }
+  }
+}

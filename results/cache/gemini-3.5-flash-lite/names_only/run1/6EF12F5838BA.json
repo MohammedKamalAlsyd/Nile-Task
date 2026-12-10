@@ -1,0 +1,57 @@
+{
+  "essay_id": "6EF12F5838BA",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:56:34.265992+00:00",
+  "latency_s": 2.867,
+  "parse_attempts": 1,
+  "prompt_tokens": 693,
+  "output_tokens": 527,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "In conclusion staying afterschool in a homework club will give you really big advantages in life...",
+      "justification": "The text relies on basic transitional markers like 'In conclusion' and repetitive sentence structures to link ideas together."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Students can ask the teacher about stuff they dont know like asking her about how to do the home work, how to solve an ecuation, how to solve fractions, and many other stuff they might not know.",
+      "justification": "The writer constructs long, run-on sentences with repetitive relative clauses and coordinate conjunctions rather than varied syntactic patterns."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "...it will be really helpful for kids who's grades are really down...",
+      "justification": "The vocabulary is simple, repetitive, and informal, using basic descriptive terms like 'really good' and 'really down'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "...and many other stuff they might not know.",
+      "justification": "The writer uses unnatural collocations and colloquial phrasing such as 'many other stuff' and 'grades are really down'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "...kids who's grades are really down and they dont know what to do about it.",
+      "justification": "Grammatical errors are present, including misuse of the possessive pronoun 'who's' instead of 'whose' and missing apostrophes in contractions like 'dont'."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Students grades might go down and they'll fail the class and thats not good at all.",
+      "justification": "There are frequent punctuation omissions, such as missing apostrophes in possessives ('Students grades') and contractions ('thats')."
+    }
+  }
+}

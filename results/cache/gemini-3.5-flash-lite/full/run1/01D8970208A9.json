@@ -1,0 +1,57 @@
+{
+  "essay_id": "01D8970208A9",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:28:40.922784+00:00",
+  "latency_s": 2.769,
+  "parse_attempts": 4,
+  "prompt_tokens": 1589,
+  "output_tokens": 438,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, technology helps us to get task done in many ways.",
+      "justification": "Transitional devices like First and Next are used to sequence points, but the overarching paragraph connections are repetitive and mechanical."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Instead of hand writing one book and tryhing to make more copies all by hand.",
+      "justification": "The text features sentence fragments and structural issues when attempting more complex clauses."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "One can do everything at the confort of home.",
+      "justification": "Vocabulary range is minimally adequate with spelling errors like confort and repetitive phrasing throughout."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "get the stuff you wanted",
+      "justification": "The essay relies heavily on simple phrasal patterns and colloquial expressions with noticeable repetitions like get done and get the fiid."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "many task without having contact",
+      "justification": "Frequent grammatical errors such as singular-plural agreement mismatches and awkward verb infinitives appear across the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "In conclustion, there is so many ways",
+      "justification": "Spelling errors like conclustion, taht, and fiid alongside punctuation misuse distract from readability."
+    }
+  }
+}

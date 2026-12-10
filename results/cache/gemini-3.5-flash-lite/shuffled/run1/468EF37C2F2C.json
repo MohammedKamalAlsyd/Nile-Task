@@ -1,0 +1,57 @@
+{
+  "essay_id": "468EF37C2F2C",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:32:08.840074+00:00",
+  "latency_s": 12.291,
+  "parse_attempts": 2,
+  "prompt_tokens": 1883,
+  "output_tokens": 544,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, if the students are sick day never can missed a class day.",
+      "justification": "The essay uses basic transitional markers like First and Second, but overall cohesion is limited by repetitive structures and somewhat disjointed paragraph flow."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Because, if the students are sick or have an appointment they never can missed a class day, the students can have a job and take the classes at the same time, and the students who get suspension they can have the classes online.",
+      "justification": "The writer attempts complex and compound sentences, but they often suffer from run-on structures and severe grammatical errors in formation."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Some students who come to regularly classes they just have a part-time, but they want get a job all day.",
+      "justification": "The vocabulary is elementary and frequently misused, relying on basic terms with noticeable word form errors throughout."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I'm agree that some students would benefit from being able to attend classes from home.",
+      "justification": "There are many non-idiomatic expressions and phrase misuse such as I'm agree instead of I agree."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "If the students come tired from them job they can be relax in them bed and can do them homework in online.",
+      "justification": "Grammar and usage contain frequent errors including pronoun confusion, tense issues, and missing auxiliary verbs."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Once I was sick for two week and I missed the classes for those days, but the schools offer me to attend classes from home.",
+      "justification": "Punctuation and capitalization are generally attempted, but errors like missing plural markers and minor mechanics are sometimes distracting."
+    }
+  }
+}

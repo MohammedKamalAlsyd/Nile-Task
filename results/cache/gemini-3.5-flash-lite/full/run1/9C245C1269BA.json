@@ -1,0 +1,57 @@
+{
+  "essay_id": "9C245C1269BA",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:27:45.925376+00:00",
+  "latency_s": 4.459,
+  "parse_attempts": 2,
+  "prompt_tokens": 1581,
+  "output_tokens": 528,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "One of the main reason why students have bad grades in school is the distraction.",
+      "justification": "The writer uses basic transitional devices and paragraph breaks to structure ideas, though some connections feel mechanical."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "In all my classes there is a group of students that doesn't care about learning in class, they will always be talking loud and distracting everyone in the classroom for example when I'm in my science class I would always be get distracted by a group of students who are talking loud and distracting other people.",
+      "justification": "The essay contains several run-on sentences and structural errors when attempting complex thoughts."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "This could be a big benift for those students because I know how hard is to not be available to walk or do something else.",
+      "justification": "The vocabulary range is limited and relies on basic terms with occasional awkward word choices."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "he has to do all the work that he miss when he wasn't there",
+      "justification": "Phrasal patterns are somewhat repetitive and feature noticeable misuses like missing inflectional endings."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Some many people are voting for students to not attend to school,but instead they should be getting a video conference online",
+      "justification": "Frequent grammatical errors in verb tense consistency, prepositions, and agreement are present throughout."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "anything,so we don't really learn anything.",
+      "justification": "Punctuation errors, such as missing spaces after commas, and spelling mistakes like 'benift' and 'warry' are noticeable."
+    }
+  }
+}

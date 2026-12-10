@@ -1,0 +1,57 @@
+{
+  "essay_id": "4545C3BA65E7",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:30:04.899588+00:00",
+  "latency_s": 8.154,
+  "parse_attempts": 1,
+  "prompt_tokens": 1592,
+  "output_tokens": 508,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, new careers, I think that as the people grow up...",
+      "justification": "The writer uses basic transitional markers like 'First' and 'Second', but the overall paragraph organization relies on repetitive and run-on structures."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "...for example if the person wants to be a scientist, but after he saw how engineer work now he decide to change career, now he wants to be a engineer and not scientist, just like that a person can change opinions towards something.",
+      "justification": "The text contains major run-on sentences and comma splices that reflect limited control over complex syntactic coordination."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Students should not commit to a career without having any acknowledge...",
+      "justification": "The vocabulary range is basic, and there are direct lexical errors like using 'acknowledge' instead of 'acknowledgment' or 'knowledge'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "...you also decide to you choosed it...",
+      "justification": "The phrasing is heavily awkward and repetitive, featuring incorrect collocations and unidiomatic word combinations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "...what career they wants in their future?",
+      "justification": "Frequent grammatical errors, such as subject-verb agreement issues ('they wants') and tense inconsistencies, appear throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "To conclued, in the future...",
+      "justification": "There are noticeable spelling errors ('conclued', 'descovering', 'aventures') and punctuation deficiencies like pervasive run-on structures linked only by commas."
+    }
+  }
+}

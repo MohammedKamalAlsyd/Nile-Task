@@ -1,0 +1,57 @@
+{
+  "essay_id": "B3B472695BE1",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:43:09.180575+00:00",
+  "latency_s": 8.46,
+  "parse_attempts": 1,
+  "prompt_tokens": 922,
+  "output_tokens": 538,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example one day you might come across a challenge on a project that you will certainly find hard",
+      "justification": "The writer uses transitional phrases like 'For example' to connect ideas, though some paragraphs rely on repetitive phrasing rather than advanced organizational devices."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "You will have a certain point in life where you face a challenge and have to try again over a thousand times because that's a time in life when you need to see where you are going with yourself and how you want those mistakes that you have done go in life therefore, that's how you learn from your mistakes.",
+      "justification": "Sentences tend to be overly long and run-on, containing multiple clauses linked by coordinating conjunctions without sufficient punctuation control."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "You can also observe and look through what others around you have done before.",
+      "justification": "The vocabulary is generally functional and clear, utilizing everyday terms related to learning and challenges without much precision or variety."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "build up a good relationship with that project",
+      "justification": "The essay contains some awkward collocations and non-standard phrasing, such as building a relationship with a project."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "someone that has already went through a problem",
+      "justification": "Basic sentence structures are usually accurate, but minor grammatical errors occur, such as using the past tense 'went' instead of the past participle 'gone'."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If, you had a relationship with someone and you made a mistake",
+      "justification": "Punctuation errors are present, such as unnecessary commas separating subjects from verbs, alongside generally acceptable spelling."
+    }
+  }
+}

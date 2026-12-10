@@ -1,0 +1,57 @@
+{
+  "essay_id": "0836140D6A63",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:36:04.559116+00:00",
+  "latency_s": 4.48,
+  "parse_attempts": 4,
+  "prompt_tokens": 1744,
+  "output_tokens": 494,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I think I can be a good candidate for this job because I have the skills required to succeed on this job.",
+      "justification": "The essay uses repetitive transitional phrases and redundant sentences throughout the paragraphs."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "By volunteering I've developed ways to persuate people to buy products and and to try newdifferent things that can help them.",
+      "justification": "A mix of simple and complex sentences is present, but some structures are overly repetitive or convoluted."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "My communication skills , creativity and innovation skills are useful tools that help me succeed when performing a task.",
+      "justification": "The vocabulary is minimally adequate for the topic with frequent reuse of basic terms like 'skills', 'job', and 'good'."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.85,
+      "quote": "I take my work very serious and I know how to focus when performing a task.",
+      "justification": "Some standard collocations are used, but they are often repeated or marred by minor usage errors like 'very serious'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Communication skills is one of the tools that helps me succeed when a situation comes.",
+      "justification": "There are noticeable grammatical errors such as subject-verb agreement issues (e.g., 'skills is')."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "My communication skills , creativity and innovation skills are useful tools...",
+      "justification": "Punctuation errors such as spacing before commas and occasional spelling mistakes are present and somewhat distracting."
+    }
+  }
+}

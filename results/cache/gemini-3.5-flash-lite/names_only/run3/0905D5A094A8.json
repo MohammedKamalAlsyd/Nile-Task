@@ -1,0 +1,57 @@
+{
+  "essay_id": "0905D5A094A8",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:03:25.332987+00:00",
+  "latency_s": 1.747,
+  "parse_attempts": 1,
+  "prompt_tokens": 714,
+  "output_tokens": 513,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Because for many people is their first job and they don't have experience in none type of job.",
+      "justification": "The text uses basic transitional words like 'Because' and 'So', but overall paragraph organization and linking between ideas remain repetitive and somewhat disjointed."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "So how they can have experience, if they never work.",
+      "justification": "Sentence structures are predominantly simple or attempted complex structures with incorrect word order and missing auxiliary inversions in dependent clauses."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The companies or employers have to look firstly for someone how wants to work",
+      "justification": "The lexical resource is basic and repetitive, relying on common words like 'work', 'job', 'people', and 'experience' with limited precise terminology."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "looking employ person",
+      "justification": "Frequent awkward collocations, missing prepositions, and non-idiomatic phrasing such as 'look someone' or 'give to then the opportunity' disrupt the natural flow."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I think the employers can evaluated to the employee during a couple of time and see is he/she is a good worker.",
+      "justification": "There are persistent grammatical errors throughout the text, including incorrect verb forms ('evaluated' instead of evaluate), subject-verb agreement issues, and misused pronouns."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I",
+      "justification": "The essay contains punctuation errors, a stray dangling fragment at the end of a paragraph, and confusion between homophones like 'how' and 'who'."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "1451C7C0FE44",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:55:12.312578+00:00",
+  "latency_s": 2.767,
+  "parse_attempts": 1,
+  "prompt_tokens": 780,
+  "output_tokens": 729,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "I totality disagree if the school board add one and a half hour to the school each day because i think that the students can use the one and a half hour to do another things, I think that when all the classes end the students wants to relax or maybe they want to play with they friends or go home, I think that one and a half hour will take a lot of time from them and they will not feel good for being more time working.",
+      "justification": "The essay relies heavily on run-on sentences and repetitive use of coordinating conjunctions with minimal paragraph transitions."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Adding that one and a half hour will affect the teachers and the school principal too because he have to make a new schedule for the bus drivers so the they know at what time they have to came to school and pickup the students and take them home, and the teachers have to gave the students the new schedule so they can know at what time they bus will be there to pick them up all this things can affect the students they can get confuse maybe they don't go to they buses on time and the bus leave them and they have to walk or call they parents",
+      "justification": "The sentence structures are excessively long, sprawling, and lack proper subordination or segmentation."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Maybe the parents will be disappointed if the school board add one and a half hour to the school because they already know at what time they children have to be at home and if the school add extra time to be at school the parents will be worry because they children have to be outside the house very late",
+      "justification": "Word choice is very basic and repetitive, frequently reusing terms like 'time', 'school', and 'parents' without variety."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I totality disagree if the school board add one and a half hour to the school each day",
+      "justification": "Non-idiomatic expressions and lexical errors such as 'totality disagree' and 'add one and a half hour to the school' permeate the text."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "the students wants to relax or maybe they want to play with they friends or go home",
+      "justification": "Frequent grammatical errors occur, including subject-verb agreement mismatches ('students wants') and pronoun confusions ('they friends', 'they houses')."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "because i think that the students can use the one and a half hour to do another things",
+      "justification": "The text contains frequent mechanical issues such as lower-case 'i' pronouns and comma splices throughout multiple paragraphs."
+    }
+  }
+}

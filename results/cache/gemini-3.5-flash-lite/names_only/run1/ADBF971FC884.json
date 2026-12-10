@@ -1,0 +1,57 @@
+{
+  "essay_id": "ADBF971FC884",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:41:08.887178+00:00",
+  "latency_s": 2.688,
+  "parse_attempts": 1,
+  "prompt_tokens": 525,
+  "output_tokens": 478,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The benefits of working in group is more beneficial than working alone.",
+      "justification": "The text relies on repetitive transitions and basic connectors with limited organizational flow between paragraphs."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "working in a group that make their job more faster and it depends of the personality of each person and how to take it working in a group is more beneficiary because the number of person in the group",
+      "justification": "Sentences are severely run-on, rambling, and lack proper subordination or structural control."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "some of the person are socialist and they are making a new friend so faster",
+      "justification": "Word choices are imprecise and awkward, such as using 'socialist' to mean sociable and 'so faster' for more quickly."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "make their job more faster",
+      "justification": "The essay displays frequent non-idiomatic expressions and incorrect collocations like 'more faster' and 'each integrate'."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "The benefits of working in group is more beneficial",
+      "justification": "Widespread grammatical errors include subject-verb agreement failures, missing articles, and incorrect pluralization."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "working in a group is more easily",
+      "justification": "There are frequent capitalization lapses, run-on sentences with missing punctuation, and basic spelling or word form errors."
+    }
+  }
+}

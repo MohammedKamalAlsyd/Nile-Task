@@ -1,0 +1,57 @@
+{
+  "essay_id": "3.99E+11",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:11:05.644556+00:00",
+  "latency_s": 9.885,
+  "parse_attempts": 1,
+  "prompt_tokens": 536,
+  "output_tokens": 580,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Another reason why I'm against student's having to take extracurricular activities unwillingly is that some student's don't enjoy any of the activities that the school has to offer",
+      "justification": "The writer uses transitional phrases like Another reason to structure the argument clearly, though overall flow is slightly repetitive."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "What would you do is this situation, would you voice your opinion and try to change the situation or would you go along with your principal's decision of making you join a extracurricular activity?",
+      "justification": "The writer demonstrates control over complex and compound-complex sentence structures, despite a slight typographical error."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "In conclusion, I disagree strongly with the decision that student should be in at least one extracurricular activity.",
+      "justification": "The vocabulary is generally appropriate for the topic with words like extracurricular and decision, but relies on common everyday phrasing."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "have a lot of thing's going on in our life's at the moment",
+      "justification": "Phrases are mostly natural and understandable, but awkward possessive apostrophes detract from idiomatic fluency."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "This is the case for a lot of student's, which is why I disagree that student's should have to at least be in one extracurricular activity.",
+      "justification": "Frequent misuse of apostrophes for plural nouns (student's) rather than possessives shows noticeable grammatical errors."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "A reason why I disagree that with extracurricular activities being forced is that we have a lot of homework to get done because we're beginning to take the SOL's and, we're preparing for high school next year.",
+      "justification": "Punctuation errors, such as unnecessary commas before conjunctions, and spelling slips like actives and life's affect the overall conventions."
+    }
+  }
+}

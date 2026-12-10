@@ -1,0 +1,57 @@
+{
+  "essay_id": "400B644C071E",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:29:12.822595+00:00",
+  "latency_s": 1.84,
+  "parse_attempts": 1,
+  "prompt_tokens": 1751,
+  "output_tokens": 457,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "To begin with, I agree with the school board.",
+      "justification": "The text employs basic transitional phrases to organize paragraphs, though some transitions feel repetitive and mechanical."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Playing video games can hurt you brain and can even make you lose some of your vision; it can lead up to getting glasses or contacts.",
+      "justification": "Simple, compound, and complex structures are present, but there are noticeable structural and formulation errors within them."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Playing video games can hurt you brain and can even make you lose some of your vision",
+      "justification": "The vocabulary is minimally adequate for the topic, containing some topic-related terms alongside basic word choice errors."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "get there grade up",
+      "justification": "Phrases and collocations are evident, but they feature noticeable misuses like homophone errors and slight awkwardness."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "family members that live in Virginia or that lives in another state.",
+      "justification": "There are several recurring grammatical errors involving subject-verb agreement and pronoun usage throughout the essay."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Another reason i agree",
+      "justification": "Standard orthographic conventions are developing, highlighted by recurrent capitalization errors with the pronoun 'i'."
+    }
+  }
+}

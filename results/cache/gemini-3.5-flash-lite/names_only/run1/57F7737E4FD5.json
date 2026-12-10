@@ -1,0 +1,57 @@
+{
+  "essay_id": "57F7737E4FD5",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:42:30.288687+00:00",
+  "latency_s": 1.851,
+  "parse_attempts": 1,
+  "prompt_tokens": 829,
+  "output_tokens": 477,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "First, I like to use my cell phone in classroom because I can research for information.",
+      "justification": "The writer uses basic transitional markers like First, Second, and Lastly to structure the essay, though paragraph connections remain somewhat repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Searching on Internet it helps me to gather great information.",
+      "justification": "The sentence structure features redundant subjects and demonstrates limited control over complex clauses, relying mostly on simple and coordinated sentences."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Using a cell phone in school can be helpful for students.",
+      "justification": "The vocabulary is simple and repetitive, frequently reusing basic words like helpful, great, and make without much variety."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "make students life easier",
+      "justification": "The essay contains several unnatural collocations and awkward phrasings, such as missing possessive markers and non-standard preposition usage."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "My English teacher some times she gets mad when we use our cell phones in class",
+      "justification": "The text suffers from frequent grammatical errors, including double subject pronouns and inconsistent subject-verb agreement."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "In my country--EL Salvador--we were not allowed",
+      "justification": "Punctuation and capitalization are generally manageable for readability, though there are occasional lapses like hyphenation issues and lowercase letters on proper nouns."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "7369CA8ED901",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T19:01:58.539353+00:00",
+  "latency_s": 2.525,
+  "parse_attempts": 2,
+  "prompt_tokens": 1814,
+  "output_tokens": 544,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "actually student should build self-esteem in what the're doing because student must be self confident in order to learn.",
+      "justification": "The organization is only partially developed with basic cohesive devices used repeatedly and sometimes inaccurately."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "student sometimes don't want to be succeed in life, so they don't try things that are good for their life they just thing that it's not important to have confident in things that we are not good at.",
+      "justification": "There are pervasive run-on sentences and basic errors in sentence structure throughout the text."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "because if they don't achievement they won't learn how to master they self-esteem.",
+      "justification": "The vocabulary range is narrow with frequent word formation and word choice errors distorting parts of the meaning."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "an example of a hard time of life is that when you try to look for a job and you dont fine it because you dont have the experience or you are not confident about the job.",
+      "justification": "There are many errors in grammar and usage, including persistent subject-verb agreement and prepositional issues."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "we should put more effort on it, student can be a professional and master their self-esteem.",
+      "justification": "Text organization shows some control of ideas related to the topic, but transitions are mechanical and basic."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "student should have the opportunity to control they're fear to be confident in order to build self-esteem.",
+      "justification": "Errors in spelling, capitalization, and punctuation such as misuse of homophones and missing apostrophes are frequent and distracting."
+    }
+  }
+}

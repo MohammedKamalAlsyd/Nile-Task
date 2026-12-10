@@ -1,0 +1,57 @@
+{
+  "essay_id": "137FC2E422E3",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:54:53.147684+00:00",
+  "latency_s": 4.565,
+  "parse_attempts": 1,
+  "prompt_tokens": 960,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If you never failure you will never learn from it, life is not always perfect it has up and downs.",
+      "justification": "The text uses basic conjunctive links and repetitive sentence structures to connect ideas throughout the paragraphs."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "If you want to be success you don't have to give up at anytime, even if you feel that you can not keep going anymore.",
+      "justification": "The essay relies heavily on simple and repetitive conditional structures with frequent structural and word-form errors."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Failure give you experiences and teach you a lesson that help you understand what life really is.",
+      "justification": "The lexical range is limited and elementary, often using incorrect parts of speech such as 'failure' instead of 'fail'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "pass for a lot of unexpected things",
+      "justification": "The writing contains numerous unnatural collocations and misused idioms, such as 'pass for' instead of 'go through'."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "Every single people in the world is different from the way they talk to the way they think.",
+      "justification": "Frequent grammatical errors include subject-verb agreement issues, tense inconsistencies, and incorrect modal or particle usage."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I am strong agree with churchill's statement because failure plays a important role in the pursuit of success.",
+      "justification": "The essay exhibits noticeable mechanical issues, including capitalization errors with proper nouns and missing articles."
+    }
+  }
+}

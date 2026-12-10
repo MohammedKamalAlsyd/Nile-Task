@@ -1,0 +1,57 @@
+{
+  "essay_id": "0FA0B0078686",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:39:43.561041+00:00",
+  "latency_s": 5.367,
+  "parse_attempts": 1,
+  "prompt_tokens": 1469,
+  "output_tokens": 539,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "In conclution is more beneficial work as a group because more students argument and gives examples,more creativity is maded and also is more easy to the teacher to grade it.",
+      "justification": "The text shows basic organizational control with repetitive use of simple transitional structures and occasional faulty links."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "In groups is more easy to argument more about the topic because each student on the group gives a different opinion and also diferent prespectives of the topic",
+      "justification": "The essay relies on run-on sentences and basic clause structures with pervasive sentence formation problems."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "more creativity is maded and also is more easy to the teacher to grade it",
+      "justification": "The vocabulary is narrow and elementary, featuring several inappropriate word choices and non-standard word forms."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "makes the group more efficient and also the response is going to be more efficient",
+      "justification": "The text demonstrates a narrow range of phrasal patterns with frequent repetitions and awkward lexical collocations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "for the student that pick make the work by himself takes more time for he that the time that the other groups of students take",
+      "justification": "Grammar and usage errors are frequent throughout the text, including issues with subject-verb agreement, pronoun cases, and tense selection."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "sevent wonders of the world, and the teacher makes groups of sevent students",
+      "justification": "There are frequent spelling errors (e.g., 'sevent' for seven, 'diferent', 'prespectives', 'conclution') and missing spaces that distract the reader."
+    }
+  }
+}

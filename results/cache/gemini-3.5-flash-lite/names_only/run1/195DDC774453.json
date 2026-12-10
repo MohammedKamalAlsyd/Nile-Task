@@ -1,0 +1,57 @@
+{
+  "essay_id": "195DDC774453",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:58:40.167366+00:00",
+  "latency_s": 1.849,
+  "parse_attempts": 2,
+  "prompt_tokens": 692,
+  "output_tokens": 464,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Firstly, working together in a group helps to share ideas.",
+      "justification": "The writer uses standard transitional markers to structure the essay logically, though transitions between paragraphs are sometimes simplistic."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Although, working alone helps to concentrate without any distraction, but it doesnt have much benefits.",
+      "justification": "The essay displays a mix of simple and complex sentences, occasionally flawed by redundant conjunction usage."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Different kinds of ideas and opinion are brought together to make a perfect decisions and choices.",
+      "justification": "Word choice is adequate for conveying meaning, but remains repetitive and lacks precise academic range."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "There is a say that ''Two ideas are better than one''.",
+      "justification": "Several phrasal expressions and idioms are awkward or non-standard, such as 'There is a say'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Majority of the students feels shy to ask questons in class.",
+      "justification": "Basic grammatical structures are present, but errors in subject-verb agreement and pluralization occur throughout."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Example, assuming there is a worksheet for a student to submit before the due date...",
+      "justification": "Punctuation and capitalization are inconsistent, notably missing apostrophes in contractions like 'doesnt'."
+    }
+  }
+}

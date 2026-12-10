@@ -1,0 +1,57 @@
+{
+  "essay_id": "468EF37C2F2C",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:31:26.802187+00:00",
+  "latency_s": 11.048,
+  "parse_attempts": 1,
+  "prompt_tokens": 1883,
+  "output_tokens": 563,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "First, if the students are sick day never can missed a class day.",
+      "justification": "The writer attempts to organize ideas using ordinal transitions, but the connections between sentences often lack logical sequencing and clarity."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Because, if the students are sick or have an appointment they never can missed a class day, the students can have a job and take the classes at the same time, and the students who get suspension they can have the classes online.",
+      "justification": "The essay contains pervasive sentence structure problems, including comma splices and fragment sentences functioning as independent clauses."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "Some students who come to regularly classes they just have a part-time, but they want get a job all day.",
+      "justification": "The vocabulary range is limited, showing frequent word-form errors like using 'regularly' instead of 'regular'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I'm agree that some students would benefit from being able to attend classes from home.",
+      "justification": "The phraseology contains frequent awkward collocations and non-standard expressions, such as 'I'm agree' and 'dawn sick'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "If the students come tired from them job they can be relax in them bed and can do them homework in online.",
+      "justification": "Numerous grammatical errors regarding pronoun case ('them' instead of 'their'), verb tenses, and missing auxiliary verbs occur throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "For example: Once I was sick for two week and I missed the classes for those days, but the schools offer me to attend classes from home.",
+      "justification": "There are frequent punctuation and capitalization issues, as well as spelling errors like 'two week' instead of 'weeks'."
+    }
+  }
+}

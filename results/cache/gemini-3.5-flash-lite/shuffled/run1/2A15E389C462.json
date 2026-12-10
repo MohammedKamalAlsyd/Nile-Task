@@ -1,0 +1,57 @@
+{
+  "essay_id": "2A15E389C462",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:11:38.540263+00:00",
+  "latency_s": 5.449,
+  "parse_attempts": 1,
+  "prompt_tokens": 1491,
+  "output_tokens": 518,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The reason some kids don't do it because they don't know it or don't have enough time to do.",
+      "justification": "The text displays generally controlled organization with some repetitive and slightly faulty use of cohesive links between clauses."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Most kids can go to get more better at it so will know how to do the homework or something a lot more better.",
+      "justification": "The writer uses a mix of simple and complex sentences, but sentence formation is limited and sometimes awkward."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Most kids can go to get more better at it so will know how to do the homework or something a lot more better.",
+      "justification": "The vocabulary is quite basic and relies on repeated phrases like 'more better' rather than precise terms."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "their brain doesn't lean as well as the others.",
+      "justification": "There are noticeable errors in word usage and collocations, such as 'lean' instead of 'learn' and repetitive phrasing."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "There for I think that the home work club would be a good thing for them to improve...",
+      "justification": "Frequent grammatical errors in verb forms, missing copula verbs, and incorrect phrasing run throughout the text."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Most kids in the class don't remember how to do it or if there sick they aren't going to know it...",
+      "justification": "There are developing mechanical conventions with some distracting homophone errors such as 'there' instead of 'they're'."
+    }
+  }
+}

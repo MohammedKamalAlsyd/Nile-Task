@@ -1,0 +1,57 @@
+{
+  "essay_id": "55B605649F35",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:39:34.889481+00:00",
+  "latency_s": 12.302,
+  "parse_attempts": 1,
+  "prompt_tokens": 2216,
+  "output_tokens": 524,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First of all, playing a sport is a great option to do because you can excercise more.",
+      "justification": "The text uses basic transitional phrases like first of all to organize ideas, though some connections feel repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "In my own opinion, I think soccer would be to best sport because you do not have to be tall like the basketball players or neither you have to know how to jump high like the volleyball players, all you have to do is kick the ball to earn the score.",
+      "justification": "The writer attempts complex sentences with conjunctions and relative clauses, but encounters run-on structures and coordination errors."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If I were her, I would rather die than have to study for about 20 different subjects and so much exams on one day.",
+      "justification": "The vocabulary is generally basic with some imprecise word choices like so much exams instead of many exams."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "That's one way to having a good day.",
+      "justification": "There are noticeable phrasal errors and awkward collocations, such as to having instead of to have."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "However, if people keeps doing this the the percentage of people dying everyday because of high blood- pressure will be increase.",
+      "justification": "Frequent grammatical errors in subject-verb agreement and verb forms are present throughout the essay."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Have you evr done any activity that you think it's fun?",
+      "justification": "Spelling errors like evr and punctuation issues are noticeable and sometimes distracting."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "0A80A992E9AA",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:38:02.872933+00:00",
+  "latency_s": 1.695,
+  "parse_attempts": 1,
+  "prompt_tokens": 1040,
+  "output_tokens": 461,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "First, students can be doing something better in their fourth high school year out of school.",
+      "justification": "The essay uses standard transition words like First, Next, and Finally to structure the paragraphs, though some transitional phrasing within paragraphs is repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Some people might argue whether if it is a good idea or not.",
+      "justification": "Sentences are mostly straightforward with some repetitive structures and occasional redundant phrasing like 'whether if'."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Students with important goals in life should considered finishing high school in three years.",
+      "justification": "Vocabulary is generally basic and repetitive, utilizing everyday words with some reliance on general descriptors."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "wasting their time in school in their fourth year",
+      "justification": "The text displays some awkward collocations and repetitiveness in word choice, though the meaning remains clear."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "if they deserved and have worked hard for it",
+      "justification": "There are noticeable tense and agreement errors throughout the essay, such as mismatched verb forms and missing auxiliary verbs."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "For example; a student could be going to college",
+      "justification": "Punctuation errors are present, including the incorrect use of a semicolon after introductory transitional phrases."
+    }
+  }
+}

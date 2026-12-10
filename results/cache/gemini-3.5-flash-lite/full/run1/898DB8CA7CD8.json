@@ -1,0 +1,57 @@
+{
+  "essay_id": "898DB8CA7CD8",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:15:50.621501+00:00",
+  "latency_s": 7.412,
+  "parse_attempts": 1,
+  "prompt_tokens": 1658,
+  "output_tokens": 546,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, to pursue something in life like a career you have to like it or at least be interested in, students could think about what they really like to do and this is a good way for them to really decide what they want to do in the future.",
+      "justification": "The essay uses basic transitional markers like First and Second, but ideas within sentences are sometimes strung together with run-on structures."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "They also might like to plan things, they could learn about what a planner does.",
+      "justification": "The text contains frequent comma splices and structural awkwardness in attempting complex sentence formations."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Instead of thinking about what they going to do in the future or being struggling when they finish highschool, they could start thinking now because every student has the right to choose now and set up a goal for them in the future.",
+      "justification": "The vocabulary range is relatively narrow and relies heavily on repetition of basic words like think, future, and do."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.85,
+      "quote": "instead of just going with the flow without knowing what they going to do tomorrow",
+      "justification": "While there is a common idiom attempted, the phrasal control shows noticeable awkwardness and grammatical omission in structures like going to do."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "the occupation their interest to",
+      "justification": "There are frequent grammatical errors involving missing prepositions, tense inconsistencies, and incorrect verb forms throughout the essay."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Some studetns might like to cook",
+      "justification": "Spelling errors such as studetns and confuse, along with punctuation issues like missing apostrophes and comma splices, are consistently distracting."
+    }
+  }
+}

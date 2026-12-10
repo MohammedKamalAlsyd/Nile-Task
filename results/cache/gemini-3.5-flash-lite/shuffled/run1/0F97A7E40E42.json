@@ -1,0 +1,57 @@
+{
+  "essay_id": "0F97A7E40E42",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:39:18.248121+00:00",
+  "latency_s": 6.505,
+  "parse_attempts": 1,
+  "prompt_tokens": 1405,
+  "output_tokens": 594,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "The reason why I don't think this is such a good idea is because if students follow this program, they're going to have to take classes in the summer...",
+      "justification": "This quote illustrates the use of standard transitional phrases and conjunctions to link ideas, although the sentence structure is notably long and slightly repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Another reason why I don't think this is a good idea is because most students just want a normal high school experience and would rather take normal classes and just graduate in four years.",
+      "justification": "The writer employs a mix of simple, compound, and complex sentences, though there is a heavy reliance on continuous coordination using 'and' and 'because'."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "most students would be frustrated about this since students like elective courses and don't want to spend their summer taking classes",
+      "justification": "The vocabulary is adequate for expressing personal opinion on the topic, but it relies on basic, everyday words with minimal precision or less common lexical items."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "High school isn't that bad, it just requires a lot of hard work...",
+      "justification": "The text displays standard phrasal patterns and common collocations, though phrasing remains largely conversational and lacks advanced idiomatic variety."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "My personal thought on this topic is that there's not really a difference of graduating either in three or four years...",
+      "justification": "The writer demonstrates control over basic grammar and verb tenses, but some awkward phrasing and minor prepositional usage errors are present."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "I think that students shouldn't follow this program of graduating in three years but then again, some students would rather want to graduate in the traditional four years.",
+      "justification": "Punctuation and capitalization conventions are generally followed correctly, though the lack of paragraph breaks and very long run-on sentences slightly detract from overall readability."
+    }
+  }
+}

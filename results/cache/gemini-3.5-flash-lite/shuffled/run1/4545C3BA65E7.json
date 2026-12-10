@@ -1,0 +1,57 @@
+{
+  "essay_id": "4545C3BA65E7",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:30:21.467524+00:00",
+  "latency_s": 2.28,
+  "parse_attempts": 1,
+  "prompt_tokens": 1592,
+  "output_tokens": 474,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, new careers, I think that as the people grow up, also their minds...",
+      "justification": "The text displays basic organization using transitional markers, but the transitions are often repetitive and mechanically structured."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Second, bad decisons, for example that career that you choose because you saw one of you friends choosed it, you also decide to you choosed it...",
+      "justification": "The writer struggles with complex sentence formation, resulting in run-on structures and frequent syntactic confusion."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Students should not commit to a career without having any acknowledge...",
+      "justification": "Vocabulary is minimally adequate for the topic, containing noticeable word form errors like 'acknowledge' instead of 'knowledge'."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "...older enough to understand what is what you really wants...",
+      "justification": "Grammar and usage contain frequent errors such as subject-verb agreement issues and misuse of comparative forms."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Text organization consistently well controlled using a variety of effective linguistic features...",
+      "justification": "Text organization is generally controlled with clear paragraph breaks, though the internal sentence flow lacks sophisticated transitions."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "...descovering new career maybe they find more interesting another career...",
+      "justification": "Phrases are limited in variety and frequently misused or repeated, failing to convey precise meanings."
+    }
+  }
+}

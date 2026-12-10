@@ -1,0 +1,57 @@
+{
+  "essay_id": "7B4A34BB9EAE",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T19:07:27.347692+00:00",
+  "latency_s": 1.876,
+  "parse_attempts": 2,
+  "prompt_tokens": 555,
+  "output_tokens": 467,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "firts, for example some church have many way to make money",
+      "justification": "Basic transitional phrases are attempted but linking between ideas remains disjointed and repetitive."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "some people believe that churchill have not failure while others peope believe that churchs have more fairure, this is important because a lot of people go to churechs with much Enthusiam",
+      "justification": "Sentences are severely hampered by run-on structures and comma splices with limited complex subordination."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Churchs get help from lot of companies also from rich people ext",
+      "justification": "Vocabulary is elementary, repetitive, and occasionally misused in context."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "go from fairure to fairure without loss of enthusiasm",
+      "justification": "Collocations are unnatural and heavily influenced by misuse of the prompt's idiomatic expressions."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "churchill have not failure while others peope believe that churchs have more fairure",
+      "justification": "Frequent errors in subject-verb agreement, verb tenses, and pluralization impede clarity."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Howrewer, not everyone is agree with this position claim",
+      "justification": "The text contains persistent spelling errors, capitalization issues, and faulty punctuation throughout."
+    }
+  }
+}

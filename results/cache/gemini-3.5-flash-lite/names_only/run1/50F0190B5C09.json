@@ -1,0 +1,57 @@
+{
+  "essay_id": "50F0190B5C09",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:37:41.299968+00:00",
+  "latency_s": 1.772,
+  "parse_attempts": 1,
+  "prompt_tokens": 492,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "However, the student in 21st generation have lower average scores because smart phone affects not only positive effects, but also negative effects.",
+      "justification": "Transition words like however and because are used to connect ideas, though paragraph transitions are occasionally repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "However, the students, who are not mature and easily affect by others, could accept and learn inappropriate manor in the flood of information.",
+      "justification": "The writer attempts complex sentences with relative clauses, but structural awkwardness and agreement issues limit syntactic variety."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "In our life, smart phone takes the huge portion, and there is no exception in education field.",
+      "justification": "Vocabulary is somewhat basic and repetitive, utilizing everyday terms with limited precision."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "As the smart phone uses increased, many classes are tend to allow smart phone uses...",
+      "justification": "The text contains non-idiomatic collocations like 'smart phone uses' and 'classes are tend to'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The 21st generation has been lived with the exponential growth of technology...",
+      "justification": "Frequent grammatical errors such as incorrect passive voice usage and singular-plural mismatches detract from the text."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Since smart phone is released, peeple could connect to others...",
+      "justification": "There are minor spelling errors like 'peeple' and missing pluralization, but punctuation and paragraph breaks are generally clear."
+    }
+  }
+}

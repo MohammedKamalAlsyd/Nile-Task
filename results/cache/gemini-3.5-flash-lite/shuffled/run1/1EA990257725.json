@@ -1,0 +1,57 @@
+{
+  "essay_id": "1EA990257725",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:06:45.494071+00:00",
+  "latency_s": 9.813,
+  "parse_attempts": 3,
+  "prompt_tokens": 1956,
+  "output_tokens": 545,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Another reason of why I agree with Churchill's statement, is because most of the time we don't see what we have until is gone.",
+      "justification": "The essay uses recognizable transitional phrases to organize ideas, though some cohesive links are repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I agree with Churchill's statement because most of the time is hard to make our dreams come true, but if we really want to do something we can do it, because everything is possible in life.",
+      "justification": "Simple, compound, and complex sentences are present, but run-on structures and coordination overuse limit syntactic variety."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "One of the mean reasons was that I didn't have enough materials to make a simple peace of art...",
+      "justification": "Vocabulary is adequate for the topic, but word choice errors such as 'mean' instead of 'main' and 'peace' instead of 'piece' show some inaccuracy."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "To fall through is not a defeat, is a new opportunity to do something better.",
+      "justification": "Phrases are somewhat natural but include awkward collocations or slight misuses like 'fall through' instead of 'fail'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "And is fine to failure in order to find success, we just have to stand up and try again...",
+      "justification": "There are noticeable errors in grammar and usage, including missing subjects and incorrect word forms."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "For example, when I started learning how to draw or paint, there were many reasons that almost made me forgot about my dream.",
+      "justification": "Basic punctuation and capitalization are generally controlled, but occasional spelling and punctuation slips occur."
+    }
+  }
+}

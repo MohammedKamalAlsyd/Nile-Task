@@ -1,0 +1,57 @@
+{
+  "essay_id": "1E38AA12D0FA",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:05:31.692710+00:00",
+  "latency_s": 5.069,
+  "parse_attempts": 1,
+  "prompt_tokens": 1535,
+  "output_tokens": 469,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "In the World, we have a lot of energy and resources like : tree, water, sunlight,...",
+      "justification": "The text shows only partially developed organization with repetitive and inaccurate use of basic cohesive devices like punctuation lists."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Everyday, we almost to use energy and resources spend for each individual.",
+      "justification": "The writer uses a narrow range of sentence structures with many fundamental sentence formation and word order problems."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "It's will be the big problem appears if we use to the wrong way.",
+      "justification": "The vocabulary is very limited and often used inappropriately, leading to distorted meanings and basic errors in word forms."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "People Japanese could be applies energy natural to created the train.",
+      "justification": "There are many errors in grammar and usage throughout the text, notably involving tense, morphology, and prepositions."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Almost energy and resources is important.",
+      "justification": "Grammar and usage errors are frequent, including subject-verb agreement and incorrect quantifier usage."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "If some state used too much energy for they job than some state can lost the energy",
+      "justification": "Conventions of phrasing are weak, displaying a narrow range of lexical bundles and frequent misuse of collocations."
+    }
+  }
+}

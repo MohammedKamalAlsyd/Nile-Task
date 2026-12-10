@@ -1,0 +1,57 @@
+{
+  "essay_id": "311DB2B36941",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:19:35.056827+00:00",
+  "latency_s": 10.892,
+  "parse_attempts": 1,
+  "prompt_tokens": 1397,
+  "output_tokens": 579,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Another reason why people should seek for help is because an expert can lead them in the correct path that they want to follow.",
+      "justification": "The essay uses basic transitional phrases like Another reason to connect ideas, though the organizational control is somewhat repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some people think self-reliance is the need of following their own insticts and ideas because it could be easier for them on life's important matter.",
+      "justification": "The writer employs simple, compound, and complex sentences, but exhibits noticeable errors in more complex structures."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some people think self-reliance is the need of following their own insticts and ideas because it could be easier for them on life's important matter.",
+      "justification": "The vocabulary is adequate for the topic, but words like insticts are misspelled and collocations like on life's important matter are slightly imprecise."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "An expert can let them know if what they're doing is either right or wrong.",
+      "justification": "Phrases are used adequately to convey the basic meaning, but show a limited variety and occasional misuse."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People who seek guidance from an expert can know more about the situation because they would be talking to someone who's more experience and would know what their doing.",
+      "justification": "There are several grammatical errors in the text, such as confusion between their and they're and use of experience instead of experienced."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "However, seeking guidance from experts can be helpful because they would know more about the situation, they can help guide them to a right path, and they can also talk to them about their experince about following their own insticts.",
+      "justification": "Punctuation and capitalization are generally handled correctly, though spelling errors like experince and insticts are present."
+    }
+  }
+}

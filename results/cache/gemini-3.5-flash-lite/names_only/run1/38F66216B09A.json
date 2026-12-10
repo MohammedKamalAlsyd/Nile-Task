@@ -1,0 +1,57 @@
+{
+  "essay_id": "38F66216B09A",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:27:46.469553+00:00",
+  "latency_s": 7.64,
+  "parse_attempts": 1,
+  "prompt_tokens": 451,
+  "output_tokens": 470,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "First, workin in a group is better, because,",
+      "justification": "The text relies on repetitive transitional phrases and simple linking words to connect ideas with limited organizational variety."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "First, workin in a group is better, because, we can help the others students, for example, we can explain the work, share information and explain the part of the topic center, in conclution working in group is more better.",
+      "justification": "Sentences are excessively long run-ons created by comma splices connecting multiple clauses."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "send more fast the work",
+      "justification": "The vocabulary is very basic, repetitive, and occasionally misused as seen in adjectives and adverbs."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "get a grade more up",
+      "justification": "The writing contains awkward, non-idiomatic collocations and phrasal expressions that deviate from native English usage."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "benefits of help the others students",
+      "justification": "Grammatical errors are frequent, including incorrect verb forms after prepositions and misused plural determiners."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "in conclution",
+      "justification": "Frequent spelling errors like 'workin' and 'conclution', alongside poor punctuation and spacing around commas, hinder readability."
+    }
+  }
+}

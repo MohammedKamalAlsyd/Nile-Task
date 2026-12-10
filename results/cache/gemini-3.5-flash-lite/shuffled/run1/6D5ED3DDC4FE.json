@@ -1,0 +1,57 @@
+{
+  "essay_id": "6D5ED3DDC4FE",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:56:19.993636+00:00",
+  "latency_s": 2.547,
+  "parse_attempts": 1,
+  "prompt_tokens": 1532,
+  "output_tokens": 445,
+  "scores": {
+    "cohesion": {
+      "score": 4.0,
+      "raw_score": 4.0,
+      "confidence": 0.9,
+      "quote": "First, I will explain my first reason which is how it would make students exhausted.",
+      "justification": "Organization is generally well controlled with appropriate transitional phrases to connect ideas across paragraphs."
+    },
+    "syntax": {
+      "score": 4.0,
+      "raw_score": 4.0,
+      "confidence": 0.9,
+      "quote": "If the school were to add one hour and a half to school, it would be devastating and very exhausting.",
+      "justification": "The writer demonstrates an appropriate variety of sentence structures including complex conditional clauses."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Students around the world are already exhausted from how long school is.",
+      "justification": "The vocabulary is adequate for the topic and allows for basic clarity, though lacking in advanced or precise lexical items."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "adding and hour and a half would make students stressed out.",
+      "justification": "There is evident use of common collocations and phrases, though repetitive patterns and minor phrasing errors occur."
+    },
+    "grammar": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "have less time finish their chores",
+      "justification": "Grammar and usage are generally functional with occasional noticeable omissions or errors such as missing infinitive markers."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "impact on the students grade.",
+      "justification": "Mechanics are generally handled well, though occasional errors like missing possessive apostrophes are present."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "B0CD65C0DE1D",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:41:44.787021+00:00",
+  "latency_s": 7.671,
+  "parse_attempts": 1,
+  "prompt_tokens": 1700,
+  "output_tokens": 625,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "For Example if a students travel for 2 hours to get to the campus or college that student would be taking a lot of time to his class on campus, Many students that are on campus are paying for apartment and books etc, But online there is a better way to finish classes for graduation.",
+      "justification": "The text relies on run-on sentences and basic transitional phrases with faulty punctuation, leading to mechanical and sometimes repetitive connections between ideas."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "my reason is since their is technology in this world on this days to take many thing online for example their job, online classes, or talking to professors that are on different part of the world now with technology there is a better way to study or finish classes for our good purpose.",
+      "justification": "The writer attempts complex and compound sentences, but the syntax is convoluted and lacks clear control over clause boundaries."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "and many students are stock in traffic or if there is a accident many students are not making it to their classes",
+      "justification": "Vocabulary usage is basic, features spelling and word choice errors like 'stock' instead of stuck, and shows limited precision."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I believed students could be beneficial with online classes because, many people are used to travel a lot to take a class on campus",
+      "justification": "The text contains frequent awkward phrasing and unnatural collocations such as 'students could be beneficial with' and 'used to travel'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "also their is a way to communicate with teacher via video conferencing and that another easy way to take classes other way to take classes",
+      "justification": "There are pervasive grammatical errors throughout, including subject-verb disagreements, homophone confusions ('their' for 'there'), and missing articles."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "In conclution to my response many students are willing to pay classes online and not going to campus to study",
+      "justification": "Frequent mechanical errors, including spelling mistakes ('conclution'), missing capitalization at the start of sentences, and incorrect comma splices, heavily distract the reader."
+    }
+  }
+}

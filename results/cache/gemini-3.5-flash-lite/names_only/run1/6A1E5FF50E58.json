@@ -1,0 +1,57 @@
+{
+  "essay_id": "6A1E5FF50E58",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:55:35.092966+00:00",
+  "latency_s": 4.018,
+  "parse_attempts": 1,
+  "prompt_tokens": 745,
+  "output_tokens": 500,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example,",
+      "justification": "The writer uses basic transitional devices and paragraph breaks to structure the narrative, though some transitions are overly abrupt."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I remember that he just to tell me that his big dream was to be come a doctor, he finish high school with good grades and he decide to start working because we did not have money for college, one day he got home saying that he boss told him that he was the best co-worker that he had working for his company,",
+      "justification": "The sentence structure relies heavily on comma splices and run-on clauses rather than controlled complex syntax."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Many persons that have a negative attitude had got into deprecision in 2019.",
+      "justification": "Vocabulary is mostly basic and features several lexical errors, such as 'deprecision' and 'apportunities'."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "he just to tell me",
+      "justification": "The text contains frequent non-idiomatic expressions and native-language interference like 'just to tell me' instead of 'used to tell me'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "My uncle finish college and he got his doctor degree.",
+      "justification": "Frequent grammatical errors include tense inconsistencies, missing subject-verb agreement, and omitted past-tense markers."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "El salvador",
+      "justification": "The writing shows persistent mechanical errors including capitalization issues, missing punctuation, and frequent spelling mistakes."
+    }
+  }
+}

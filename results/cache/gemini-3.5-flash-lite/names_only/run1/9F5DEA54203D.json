@@ -1,0 +1,57 @@
+{
+  "essay_id": "9F5DEA54203D",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:30:30.789750+00:00",
+  "latency_s": 5.304,
+  "parse_attempts": 2,
+  "prompt_tokens": 503,
+  "output_tokens": 474,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "My first reason on why going outside is still an enjoyable activity is because you get to play all sorts of games",
+      "justification": "The writer uses clear transitional phrases like 'My first reason' and 'In conclusion' to structure the essay effectively."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Generic_Name and I enjoyed going outside, we used to play on the swings, and now we play video games.",
+      "justification": "The text demonstrates a mix of simple sentences and comma splices or coordinated clauses."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The amount of games you can play outside is endless",
+      "justification": "The vocabulary is generally functional and clear, though somewhat repetitive and lacking in advanced academic terms."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Playing sports can help improve your bodies muscles.",
+      "justification": "The phrasing is mostly natural while occasionally relying on colloquial expressions like 'a ton of benefits'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Playing sports can help improve your bodies muscles.",
+      "justification": "There is a grammatical error with the possessive form 'bodies' instead of 'body's' or plural 'bodies'."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Im gonna give you 3 reasons on why playing outside is still an enjoyable activity.",
+      "justification": "The essay contains punctuation omissions such as missing apostrophes in 'Im' and run-on sentences lacking proper punctuation."
+    }
+  }
+}

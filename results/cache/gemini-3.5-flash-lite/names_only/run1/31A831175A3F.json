@@ -1,0 +1,57 @@
+{
+  "essay_id": "31A831175A3F",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:19:57.768193+00:00",
+  "latency_s": 10.002,
+  "parse_attempts": 1,
+  "prompt_tokens": 721,
+  "output_tokens": 473,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Some of the people give right guidance about the thing.",
+      "justification": "The text relies on repetitive transitions and weak organizational links between paragraphs, making the flow difficult to follow."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Most likely the people make there ideas to invent or make something that will be use in the future.",
+      "justification": "Sentences are frequently simplistic or structurally tangled, showing limited control over complex syntactic forms."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "So he/she can teach you about that particular spot.",
+      "justification": "The lexical choice is basic and frequently repetitive, relying on general terms like 'thing' rather than precise vocabulary."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "you need the that person who can guide you though the process of that thing.",
+      "justification": "The essay contains frequent unnatural collocations and awkward phrasings that impede natural readability."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "because they spouse to know about everything that's way we called them experts.",
+      "justification": "Numerous grammatical errors, including missing inflections, tense issues, and word form confusion, permeate the text."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "self reliance own efforts and abilities about there ideas and there own instincts.",
+      "justification": "There are frequent capitalization errors at the start of sentences and persistent homophone confusion between 'there' and 'their'."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "7A8DBA6117B7",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:10:22.167027+00:00",
+  "latency_s": 3.608,
+  "parse_attempts": 1,
+  "prompt_tokens": 1354,
+  "output_tokens": 484,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Also for some student that having difficulty with a type of homework like math, english, or science a teacher who teaches the subject will be volunteering and help the student.",
+      "justification": "The text uses basic transitional words like 'Also', but the organizational flow is occasionally repetitive and simplistic."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If the student have a club like this it will be easier for the struggling studnet to finish their homework turn it in and start getting good grades.",
+      "justification": "The writer attempts both simple and complex conditional sentences, but exhibits noticeable structural and agreement errors within them."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "some student are having trouble with homework.",
+      "justification": "The vocabulary range is minimally adequate for the topic, lacking precise or advanced word choices and showing pluralization errors."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "do great on test and assignments",
+      "justification": "The essay displays evident use of standard phrases and collocations, though with noticeable repetitions and minor misuses."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If the student have a club like this it will be easier",
+      "justification": "There are several grammatical errors related to subject-verb agreement and missing auxiliary verbs throughout the text."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "struggling studnet",
+      "justification": "Spelling and punctuation errors are present, such as missing commas in compound predicates and typos like 'studnet', which can occasionally distract."
+    }
+  }
+}

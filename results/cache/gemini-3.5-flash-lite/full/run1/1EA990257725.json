@@ -1,0 +1,57 @@
+{
+  "essay_id": "1EA990257725",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:05:39.476753+00:00",
+  "latency_s": 3.583,
+  "parse_attempts": 1,
+  "prompt_tokens": 1956,
+  "output_tokens": 509,
+  "scores": {
+    "cohesion": {
+      "score": 4.0,
+      "raw_score": 4.0,
+      "confidence": 0.9,
+      "quote": "Another reason of why I agree with Churchill's statement, is because most of the time we don't see what we have until is gone.",
+      "justification": "The essay uses appropriate transitional phrases to link paragraphs, though some cohesive ties are slightly repetitive."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "For example my biggest dream many years ago was to learn how to draw.",
+      "justification": "The writer employs a mix of simple and complex sentences, though occasional punctuation omissions and run-on structures appear."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Failure in life, for me is just another opportunity to try again something but with the same or more enthusiasm.",
+      "justification": "The vocabulary is adequate for the topic and conveys meaning clearly, but lacks precision and contains some misuse of words."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "And I went from failure to failure but I always tried to forgot about negative things",
+      "justification": "Phrases are generally understandable, but there are noticeable lexical misuses like 'forgot about' instead of 'forget about'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "We shouldn't be afraid of fall through, because life is to do new things everyday.",
+      "justification": "There are several grammatical errors in verb forms, prepositions, and tense consistency throughout the essay."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "i'll keep follow my dream, and I know that one day I'll say I FINALLY DID IT.",
+      "justification": "Mechanics show developing control with lowercase pronoun capitalization in the middle of sentences and some missing punctuation."
+    }
+  }
+}

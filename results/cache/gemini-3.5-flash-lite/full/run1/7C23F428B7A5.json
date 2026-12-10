@@ -1,0 +1,57 @@
+{
+  "essay_id": "7C23F428B7A5",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:10:49.023605+00:00",
+  "latency_s": 4.369,
+  "parse_attempts": 1,
+  "prompt_tokens": 1565,
+  "output_tokens": 488,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Another reason people ask more then one person is when you are depressed so you ask your friends for advice",
+      "justification": "The text uses basic transitional phrases like another reason to connect ideas, but the overall flow is repetitive and run-on."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Or on some school days when you are having a hard time in school you can ask some friend to give some advice to help on what you are having a hard time on.",
+      "justification": "The essay displays severe run-on sentences and repetitive clunky syntactic structures throughout."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "witch one might be more better",
+      "justification": "The vocabulary is limited and elementary, featuring incorrect word choices like witch and non-standard comparative forms like more better."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "ask your friends for advice cause they might been depressed before and might have idea",
+      "justification": "The text relies on awkward phrasal patterns and colloquial phrasing with noticeable grammatical errors within the collocations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "why is it better to ask more person is because the amount of idea you can get",
+      "justification": "Frequent errors in pluralization, subject-verb agreement, and clause structure permeate the writing."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "i think people talk to more then one person",
+      "justification": "There is a pervasive lack of capitalization for the first-person pronoun and sentences, alongside frequent punctuation omissions."
+    }
+  }
+}

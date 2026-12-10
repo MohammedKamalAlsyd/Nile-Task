@@ -1,0 +1,57 @@
+{
+  "essay_id": "05118F820085",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:33:56.208722+00:00",
+  "latency_s": 2.014,
+  "parse_attempts": 1,
+  "prompt_tokens": 1360,
+  "output_tokens": 467,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Because it is going to be so mach difficult for they working at home stading or doing homework by them self",
+      "justification": "The text suffers from a massive run-on sentence structure that ties multiple clauses together loosely with little control over cohesive transitions."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "In may opinion, i think students they can't benefit by attending classes at home.",
+      "justification": "The writer frequently uses subject pronoun doubling and faulty clause structures which disrupt sentence formation."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "and then they star getting deprecation or headech.",
+      "justification": "The vocabulary range is quite narrow and relies on severely misspelled or misused words to convey basic concepts."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "make their future grad.",
+      "justification": "Phrasal patterns and collocations are misused or lack standard native phrasing, resulting in obscure meanings."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "they don't no how to do sameting and they don't get help from nobody",
+      "justification": "Pervasive grammatical errors in verb negation, pronoun case, and word forms appear throughout the essay."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "In may opinion, i think",
+      "justification": "There are frequent capitalization, spelling, and punctuation errors, including lowercase 'i' and non-standard commas."
+    }
+  }
+}

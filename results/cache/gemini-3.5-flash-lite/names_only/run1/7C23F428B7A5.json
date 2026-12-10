@@ -1,0 +1,57 @@
+{
+  "essay_id": "7C23F428B7A5",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:11:00.595734+00:00",
+  "latency_s": 7.371,
+  "parse_attempts": 1,
+  "prompt_tokens": 708,
+  "output_tokens": 478,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Another reason people ask more then one person is when you are depressed so you ask your friends for advice",
+      "justification": "The essay relies heavily on repetitive conjunctions and run-on sentences with minimal effective organizational structure."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Why is it better to ask more person is because the amount of idea you can get from your friends for a example you dont like the way you work out you can ask your friends that do work out",
+      "justification": "Sentences are largely unstructured or improperly joined, showing limited control over complex syntactic forms."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "so you ask your friends for advice cause they might been depressed before and might have idea",
+      "justification": "The vocabulary is basic and repetitive, lacking precision or range in expressing ideas."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "how much you should the the item or if you should buy the item",
+      "justification": "Collocations and word combinations are frequently awkward or unnatural, leading to obscure phrasing."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "to see witch one might be more better",
+      "justification": "Frequent grammatical errors such as non-standard comparisons and missing articles impede clarity."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "i think people talk to more then one person",
+      "justification": "The text contains severe punctuation and capitalization issues, including lowercase pronouns at the start of sentences."
+    }
+  }
+}

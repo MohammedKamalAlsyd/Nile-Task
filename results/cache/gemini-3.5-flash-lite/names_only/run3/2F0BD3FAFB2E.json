@@ -1,0 +1,57 @@
+{
+  "essay_id": "2F0BD3FAFB2E",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:10:34.754365+00:00",
+  "latency_s": 4.527,
+  "parse_attempts": 1,
+  "prompt_tokens": 816,
+  "output_tokens": 493,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Parks are very important because it can change your mood for example if you are having a bad mood you can go outside to the park",
+      "justification": "The text relies heavily on run-on sentences and repetitive conjunctions like 'and' rather than effective transitional devices."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "There are a lot of kids that gets bored being home all day and not going outside for some activities like running around play in the swing",
+      "justification": "Sentence structures are overly repetitive and frequently fail to form complete or grammatically correct clauses."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "kids find parks activity enjoyable because if they go outside their mind will open and be more motivated",
+      "justification": "Word choices are basic and occasionally imprecise, such as using 'mind will open' in this context."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "when my mom always straggle with tell my brothers",
+      "justification": "The writing contains unnatural collocations and awkward phrasal expressions like 'straggle with tell'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "we didn't had any iPod or phones because that time we were litter like 6 years old",
+      "justification": "Frequent grammatical errors, including tense inconsistencies and subject-verb agreement issues, disrupt comprehension."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "i think someone wIll enjoy going to the park",
+      "justification": "The essay lacks proper capitalization for the pronoun 'I' and exhibits persistent punctuation and capitalization errors throughout."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "62A77EDBF3AB",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:07:25.732652+00:00",
+  "latency_s": 2.952,
+  "parse_attempts": 1,
+  "prompt_tokens": 1383,
+  "output_tokens": 485,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "In conclusion, I agree people should always be them self's, and don't care what others think because there's only one life time and we have to live the best way we can by been our self.",
+      "justification": "The text relies on repetitive transitions and basic cohesive links, showing a partially developed organizational structure."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "In this world that we live people is constantly are trying to make people be someone they not.",
+      "justification": "There are pervasive sentence structure and formulation errors that disrupt clarity throughout the essay."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "make them self's look depressing because they live for others by pretending to be something they not.",
+      "justification": "The vocabulary is very narrow and repetitively misused to convey elementary meanings with awkward word choices."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "we always have to be our self's.",
+      "justification": "The phraseology is limited and marked by frequent non-standard repetitions and misuse of common lexical bundles."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "people is constantly are trying to make people be someone they not.",
+      "justification": "Numerous persistent grammatical errors involving subject-verb agreement and missing auxiliary components occur throughout the writing."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The lats but most important reason why I agree with Emerson.",
+      "justification": "Conventions such as spelling, punctuation, and capitalization show variable control with frequent distracting errors."
+    }
+  }
+}

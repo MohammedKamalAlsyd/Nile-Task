@@ -1,0 +1,57 @@
+{
+  "essay_id": "7E7297C830D8",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:12:29.682242+00:00",
+  "latency_s": 3.638,
+  "parse_attempts": 1,
+  "prompt_tokens": 1342,
+  "output_tokens": 519,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "This is one more act of kindness because in 2020 I was helping my dad and mom get the groceries to the car and then when we get out of the car I help my mom and dad get groceries out of the trunk",
+      "justification": "The text relies on repetitive and run-on transitions like 'and then' to connect ideas, resulting in poorly controlled organization."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "once i was helping my mom do the laundry at home that is called a small act of kindness because it can help people finish all of the things that need to be finished with.",
+      "justification": "The text suffers from run-on sentence structures and a lack of proper terminal punctuation, causing major syntax problems."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "he was stuck on how to add three digt number in math and subtract three digt numbers",
+      "justification": "The vocabulary is minimally adequate for recounting daily chores, though limited and accompanied by spelling errors."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "finish all of the things that need to be finished with.",
+      "justification": "The phrasing is frequently awkward, redundant, and unnatural."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "when we get out of the car I help my mom and dad get groceries out of the trunk",
+      "justification": "There are frequent tense shifts and grammatical inaccuracies throughout the narrative."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "the ancient Greek storyteller Aesop said that no act of kindness",
+      "justification": "There is a near total lack of capitalization at the beginning of sentences and a complete absence of periods to separate thoughts."
+    }
+  }
+}

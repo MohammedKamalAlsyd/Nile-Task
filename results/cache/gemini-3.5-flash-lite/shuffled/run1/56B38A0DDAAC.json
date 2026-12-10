@@ -1,0 +1,57 @@
+{
+  "essay_id": "56B38A0DDAAC",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:42:18.170133+00:00",
+  "latency_s": 1.805,
+  "parse_attempts": 1,
+  "prompt_tokens": 1278,
+  "output_tokens": 492,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Both groups will get the help they need and grades. That why i think the program would help the older and that younger students with thier grades",
+      "justification": "The text organization is only partially developed, showing repetitive sequencing and faulty transitional links between ideas."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I think it will help both the older and younger students it will help because the older students will be helping younger students with work they they need help on.",
+      "justification": "There is a narrow range of vocabulary with frequent awkward repetitions and basic word choices throughout the text."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Older students have more expirients then the younger students.",
+      "justification": "Sentence variation is limited, featuring run-on clauses and basic sentence structure problems."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Thier grades will go p beacuse the younger students are getting lots of help from the older student.",
+      "justification": "There are many errors in grammar and usage, including missing articles and incorrect verb forms."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The both groups help with the each other with different things they dont know.",
+      "justification": "The essay demonstrates many errors in grammar and usage such as awkward prepositional phrasing and pronoun misuse."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Tey will get help with thier classwork and their home work",
+      "justification": "Spelling, capitalization, and punctuation errors are frequent and distracting, such as missing end punctuation and misspelled words."
+    }
+  }
+}

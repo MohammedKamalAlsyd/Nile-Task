@@ -1,0 +1,57 @@
+{
+  "essay_id": "55B605649F35",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:06:07.375853+00:00",
+  "latency_s": 7.791,
+  "parse_attempts": 1,
+  "prompt_tokens": 1359,
+  "output_tokens": 512,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First of all, playing a sport is a great option to do because you can excercise more.",
+      "justification": "The writer uses basic transitional markers like first of all and moreover to structure the essay, though paragraph transitions are occasionally repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If I were her, I would rather die than have to study for about 20 different subjects and so much exams on one day.",
+      "justification": "The essay displays some attempts at complex structures such as conditionals, but they are often marred by run-on clauses and awkward phrasings."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "She looks like a dead zombie.",
+      "justification": "Vocabulary is generally simple and repetitive, relying on basic adjectives with occasional colloquialisms like dead zombie."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "There are so many way to spend time outdoors",
+      "justification": "Collocations are sometimes unnatural, such as way instead of ways, or earn the score instead of score a point."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "However, if people keeps doing this the the percentage of people dying everyday because of high blood- pressure will be increase.",
+      "justification": "Frequent grammatical errors occur, including subject-verb agreement issues, tense shifts, and passive voice misuse."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Have you evr done any activity that you think it's fun?",
+      "justification": "There are numerous spelling errors throughout the text (e.g., evr, excercise, fn, maby, opend) along with punctuation and capitalization lapses."
+    }
+  }
+}

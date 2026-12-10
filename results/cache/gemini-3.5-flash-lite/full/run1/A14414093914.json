@@ -1,0 +1,57 @@
+{
+  "essay_id": "A14414093914",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:32:42.520912+00:00",
+  "latency_s": 7.073,
+  "parse_attempts": 1,
+  "prompt_tokens": 1691,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Showing others yourself shows them who you are as a person like how you act, speak, dress and hobbies but why would anyone want to be something they're not ?",
+      "justification": "The text relies heavily on run-on sentences and repetitive questioning rather than varied transitional devices to structure paragraphs."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "why sacrafice your life to be able to be different from others and to be able to set your self different from others to be unique and one of a kind.",
+      "justification": "The writing contains pervasive run-on structures and lacks proper independent clause coordination."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "new trait new personalities of other people in the world you've never known and learn how they are different from you",
+      "justification": "The vocabulary is repetitive and basic, lacking precise academic or varied descriptive terms."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "set your self different from others",
+      "justification": "Awkward collocations and phrasing appear frequently throughout the essay, such as 'set your self different'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "we we're are different in our on ways big,small, race,gender",
+      "justification": "Frequent grammatical errors, including subject-verb confusion and missing prepositions, disrupt comprehension."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "dont let the world take control of you",
+      "justification": "Punctuation errors are common, such as missing apostrophes in contractions like 'dont' and improper comma splices."
+    }
+  }
+}

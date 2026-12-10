@@ -1,0 +1,57 @@
+{
+  "essay_id": "006BBA75CDC8",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T17:22:27.368786+00:00",
+  "latency_s": 9.154,
+  "parse_attempts": 1,
+  "prompt_tokens": 627,
+  "output_tokens": 510,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Another reason why it is good to accomplish more things like how to change a tire because one day you may have to change tire and you will know how to do it.",
+      "justification": "The text relies on repetitive transitions and run-on sentences with limited organizational clarity."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Inactivity will only hold you down and has no purpose it will not take you where you want to be, because if you want to keep studying you must accomplish alots of things to be there.",
+      "justification": "Sentence structures are frequently fused together with comma splices and lack varied subordination."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Being inactive will not take you anywhere in life, because you won,t want to do anything to accomplish your goals.",
+      "justification": "Word choice is basic and repetitive, lacking precise academic or varied terminology."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "We do accomplish more when we are doing something then not doing anything at all.",
+      "justification": "Collocations are awkward, notably using 'then' instead of 'than' and 'doing something then not doing anything'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "we can get a lots of things done or accomplish even bigger things.",
+      "justification": "Grammatical errors include the incorrect determiner phrase 'a lots of' and missing auxiliary verbs."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "because you won,t want to do anything",
+      "justification": "Punctuation is frequently misused, evidenced by commas incorrectly placed inside contractions like 'won,t' and 'don,t'."
+    }
+  }
+}

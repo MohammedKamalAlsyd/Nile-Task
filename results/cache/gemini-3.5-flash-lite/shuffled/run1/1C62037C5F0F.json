@@ -1,0 +1,57 @@
+{
+  "essay_id": "1C62037C5F0F",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:02:31.076378+00:00",
+  "latency_s": 1.875,
+  "parse_attempts": 1,
+  "prompt_tokens": 1325,
+  "output_tokens": 506,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "my conclusion is, if you trying to improve something or want to do better success on what you trying to accomplishment there for you can get out of school out early and start woring on what your going to improve",
+      "justification": "The text suffers from run-on sentences and a lack of clear transitional control, leading to poorly connected ideas."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "working an improving it better then doing nothing in life to putting effect to improve .",
+      "justification": "The essay relies heavily on problematic and incomplete sentence structures that cause frequent confusion."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "trying to become a better person and help you in some ruff time",
+      "justification": "Vocabulary range is limited and elementary, featuring spelling errors like 'ruff' and repetitive word choices."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "bring you down foccess on your improvement",
+      "justification": "There is a narrow range of phrasal usage with awkward collocations and frequent misuses."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "he told me to do this side an i did an i messed up so many time and he taught me how to do it",
+      "justification": "Numerous errors in verb tenses, subject-verb agreement, and basic grammatical structures permeate the text."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "agree, with to be yourself in a world is constantly trying to make something else is the greatest accomplishment.",
+      "justification": "Punctuation and capitalization conventions are largely ignored, with missing periods and lowercase letters at the start of sentences."
+    }
+  }
+}

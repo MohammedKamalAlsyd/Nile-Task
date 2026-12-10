@@ -1,0 +1,57 @@
+{
+  "essay_id": "BE3C0164B1EC",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:46:13.666976+00:00",
+  "latency_s": 2.388,
+  "parse_attempts": 1,
+  "prompt_tokens": 1670,
+  "output_tokens": 537,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Over the years I have struggled a lot in my eduaction, fell into the wrong type of crowd, having a lot of abences and those actions led to consequences.",
+      "justification": "The text is generally controlled and uses basic cohesive links, but some transitions and structural repetitions limit the flow."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I think of this qoute being about a little kid trying to learn how to ride a bike, he keeps trying and trying until he finally learns how to ride a bike.",
+      "justification": "Simple, compound, and complex sentences are present, though run-on structures and minor structural errors occasionally appear."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I tried so hard in every class, studied for every test that their was and didn't try to give up.",
+      "justification": "The vocabulary is minimally adequate for the topic, lacking sophisticated precision and featuring some spelling and word choice inaccuracies."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I checked that off on my list of things I needed to accomplish.",
+      "justification": "The writer uses some common phrases and collocations, but repetition and slight awkwardness in phrasing are evident."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "How do you reach you'r goal of success without learning form mistakes?",
+      "justification": "There are frequent errors in grammar and usage throughout the text, including tense shifts and incorrect homophones."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "In conculsion, Hard work comes a long way and learned that I gotta work hard to get to where I wanna go.",
+      "justification": "Punctuation, capitalization, and spelling errors such as 'conculsion' and missing apostrophes are noticeable and somewhat distracting."
+    }
+  }
+}

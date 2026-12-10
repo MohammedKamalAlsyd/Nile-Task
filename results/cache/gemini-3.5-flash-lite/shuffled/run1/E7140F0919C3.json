@@ -1,0 +1,57 @@
+{
+  "essay_id": "E7140F0919C3",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:52:40.785811+00:00",
+  "latency_s": 4.149,
+  "parse_attempts": 1,
+  "prompt_tokens": 1727,
+  "output_tokens": 513,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "They students need to take a test be for they Allowed you to do online classes date will help the students to stay home then the schools will be happy for this.",
+      "justification": "The text exhibits poor organization and flawed use of transitional elements, making the logical progression of ideas difficult to follow."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "If he don't work for them day will send Dem to schools because the want Dem to learning.",
+      "justification": "Sentence structures are plagued by pervasive basic errors, run-ons, and heavily restricted control over clause formation."
+    },
+    "vocabulary": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "you will lust most of the operate in school",
+      "justification": "Vocabulary is extremely limited and frequently misused, substituting words like 'lust' and 'operate' inappropriately for 'lose' and 'opportunity'."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "date will not help you to looking at your book",
+      "justification": "The essay displays a lack of command over basic grammar and usage, with frequent pronoun and verb tense errors throughout."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Some family are very poor because it will not work for the poor people to have the type of Education in they home date way the need some of the students in classes",
+      "justification": "Grammatical errors are constant, involving subject-verb agreement, incorrect prepositions, and improper pluralization."
+    },
+    "conventions": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "My only aided is some of the students will be benefit from this",
+      "justification": "Spelling, capitalization, and punctuation conventions are widely ignored or applied incorrectly, causing major distractions."
+    }
+  }
+}

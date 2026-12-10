@@ -1,0 +1,57 @@
+{
+  "essay_id": "A0CC57255EF3",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:32:18.151284+00:00",
+  "latency_s": 2.132,
+  "parse_attempts": 2,
+  "prompt_tokens": 1775,
+  "output_tokens": 520,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If you trying to be like someone does not help because if the person who you want to be want want do die, you will gonna said the same thing that you want to die too and that does not demonstrate who you are.",
+      "justification": "The text relies on basic cohesive links and repetitive sentence structures that reduce the clarity of the overall flow."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "O one better than someone everyone are equal and everyone had the ability to learn.",
+      "justification": "Pervasive structural errors and run-on phrasing obscure the intended meaning of complex thoughts."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "he graph the cigarette and I almost put it in my mouth.",
+      "justification": "Word choice and vocabulary range are limited, featuring noticeable lexical errors like 'graph' instead of 'grab'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.85,
+      "quote": "I'm agree that our character is formed by influences beyond our control",
+      "justification": "Collocations and phrasal patterns frequently contain awkward phrasing or grammatical misuse."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "What will happen is we show who we really are, we will think before we do it, we are gonna do do things for love not only for doing it, and show people what we can really do.",
+      "justification": "Frequent errors in verb tense consistency, subject-verb agreement, and clause structure appear throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "When my sister loves Card B. a famous singer.",
+      "justification": "Punctuation and capitalization errors, such as sentence fragments and missing apostrophes, are common and distracting."
+    }
+  }
+}

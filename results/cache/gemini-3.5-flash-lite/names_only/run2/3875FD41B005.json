@@ -1,0 +1,57 @@
+{
+  "essay_id": "3875FD41B005",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:03:31.413952+00:00",
+  "latency_s": 7.575,
+  "parse_attempts": 1,
+  "prompt_tokens": 1043,
+  "output_tokens": 490,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Everyone have to learn something of this life cause, they have to be somethig on the world like every one have to learn haw to live with they self and support they family and do inportan things",
+      "justification": "The text consists of extremely long, run-on sentences joined by repetitive conjunctions with very limited organizational structure."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "because if i take out the school, Im goin to get better job.",
+      "justification": "Sentence structures are overly simplistic and repetitive, relying on basic clauses linked improperly with comma splices."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "the life is not deficult but you have to know how to live and how support you and how to get money",
+      "justification": "Vocabulary is highly repetitive and restricted to basic everyday words with frequent spelling errors."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "take out the school",
+      "justification": "The writing contains awkward, non-idiomatic collocations that do not align with standard English usage."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Everyone have to learn something of this life cause, they have to be somethig on the world",
+      "justification": "Frequent grammatical errors such as subject-verb agreement issues and incorrect prepositions severely impede clarity."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "IM agree with the things tha emerson want to do with me",
+      "justification": "The text exhibits pervasive spelling mistakes, capitalization errors, and a complete lack of proper punctuation."
+    }
+  }
+}

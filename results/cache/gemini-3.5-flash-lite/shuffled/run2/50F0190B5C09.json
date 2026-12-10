@@ -1,0 +1,57 @@
+{
+  "essay_id": "50F0190B5C09",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:05:48.881714+00:00",
+  "latency_s": 2.342,
+  "parse_attempts": 2,
+  "prompt_tokens": 1349,
+  "output_tokens": 474,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "However, most of students use smart phone not only educational purpose, but also entertainment purpose.",
+      "justification": "The text is generally well organized with transitional devices like However, though cohesion remains somewhat repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "However, the student in 21st generation have lower average scores because smart phone affects not only positive effects, but also negative effects.",
+      "justification": "A mix of simple and complex sentences is used, but sentence formation errors appear in more complex structures."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Since smart phone is released, peeple could connect to others who are in different place...",
+      "justification": "The vocabulary is adequate for the topic, but includes spelling errors and occasional misuse of words."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "educational smart phone uses cause negative effects to student study habit",
+      "justification": "Phrases and collocations are evident yet lack variety, showing some noticeable misuses and repetitions."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The 21st generation has been lived with the exponential growth of technology, expecially smart phone.",
+      "justification": "Frequent errors in grammar and usage are present, such as incorrect passive voice and missing plural forms."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "expecially smart phone",
+      "justification": "Spelling and punctuation errors like expecially and missing plural markers are frequent and somewhat distracting."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "CBFDC3A0F573",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:50:05.251819+00:00",
+  "latency_s": 7.5,
+  "parse_attempts": 1,
+  "prompt_tokens": 1677,
+  "output_tokens": 580,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, you always need to ask questions, and I think this is the most important obstacle,for example: you do not have someone to ask immediately, that is a big benefit to be in class, some people need more than one time to understand a topic or an exercise.",
+      "justification": "The essay uses basic transitional devices like First and Second, but run-on sentences and punctuation errors somewhat disrupt the overall flow."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "That mean this is better when you go to school with people that is already qualified to teach the stuffs you need to learn in your process, and basically, they are there for everything you need to ask them.",
+      "justification": "The writer attempts complex and compound sentence structures, but they frequently suffer from structural flaws and run-on tendencies."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If must students cheat being in the school with someone supervising, you can do it at your home too; may be take some notes out, or search in Google some answers...",
+      "justification": "The vocabulary is fairly basic with inappropriate word choices and spelling confusions such as must for most."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "is not easy move you body",
+      "justification": "The text contains numerous awkward phrasal patterns and non-standard collocations that interfere with clear expression."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Must of the students does not pass the class, the arguments from them are that no one explain very well the way that they have to do the work...",
+      "justification": "There are pervasive grammatical errors involving subject-verb agreement, tense usage, and missing prepositions throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Second,you can cheat on the quizzes or even in the big tests that the school assigned to you.",
+      "justification": "Frequent mechanical errors, including missing spaces after commas and run-on punctuation, detract from the formal presentation."
+    }
+  }
+}

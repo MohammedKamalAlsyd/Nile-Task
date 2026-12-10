@@ -1,0 +1,57 @@
+{
+  "essay_id": "805355D5A94F",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:13:24.127610+00:00",
+  "latency_s": 4.176,
+  "parse_attempts": 1,
+  "prompt_tokens": 1640,
+  "output_tokens": 477,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Initially, it is a terrible idea for students commit a career at a young age because students can be confuse.",
+      "justification": "The text employs basic transitional phrases to structure paragraphs, though transitions and references can feel repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If someone commit a career, they need to start paying college and do extra time in school.",
+      "justification": "There is a mix of simple and complex structures, but sentence formation frequently suffers from awkward phrasing and agreement errors."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "If students do not commit a career at a young age, themselves will be benefit.",
+      "justification": "The vocabulary range is quite narrow and often misapplied, such as using 'commit a career' repeatedly in unidiomatic ways."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "commit a career",
+      "justification": "The phraseology contains persistent misuse of lexical collocations, such as 'commit a career' and 'make fun'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "he does not really know something about the career and he just go to made fun",
+      "justification": "Frequent grammatical errors in verb forms, tense consistency, and subject-verb agreement appear throughout the essay."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Additionally,it is a terrible idea",
+      "justification": "Punctuation errors, such as missing spaces after commas and periods, along with capitalization issues, are noticeable."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "61EDBF8CEC7D",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 2,
+  "temperature": 0.2,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T21:07:18.575180+00:00",
+  "latency_s": 1.948,
+  "parse_attempts": 1,
+  "prompt_tokens": 1487,
+  "output_tokens": 508,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "On the otherhand, others suggest that students taking classes online can cause lot's of distraction...",
+      "justification": "The text is generally well-organized with basic transitions, though some mechanical or repetitive cohesive devices are present."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some say, students benefit from being able to attend classes from home by way of online or video confrencing.",
+      "justification": "Simple, compound, and complex structures are attempted, but there are noticeable sentence formation errors particularly in fragments."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some say, students benefit from being able to attend classes from home by way of online or video confrencing.",
+      "justification": "The vocabulary is minimally adequate for the topic, containing some topic-related terms alongside spelling inaccuracies."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "giving an oppurtunity to cheat on a subject without getting true help",
+      "justification": "Common phrasal patterns and lexical combinations are used, but with noticeable misspellings and occasional awkward phrasing."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "However, if a student is giving an advantage to take classes online, it will cause a student to get off task...",
+      "justification": "There are some clear errors in grammar and usage, such as passive voice misuse (\"is giving an advantage\")."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Do you get boerd being at home all the time?",
+      "justification": "Frequent spelling errors like \"boerd\", \"confrencing\", and \"oppurtunity\" detract from the otherwise readable text."
+    }
+  }
+}

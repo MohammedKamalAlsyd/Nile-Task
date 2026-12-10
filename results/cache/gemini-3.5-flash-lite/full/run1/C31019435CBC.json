@@ -1,0 +1,57 @@
+{
+  "essay_id": "C31019435CBC",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:47:38.126404+00:00",
+  "latency_s": 3.414,
+  "parse_attempts": 1,
+  "prompt_tokens": 2031,
+  "output_tokens": 553,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.95,
+      "quote": "If for some reason or another your plans didn't go as you expected you have to try again but in another way.",
+      "justification": "The essay uses standard transitional phrases and conditional structures to link ideas, though some paragraphs rely heavily on run-on chains."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Every time I motivate myself or someone else does I feel like I have potential of doing what i want to do or be.",
+      "justification": "The writer employs a mix of simple, compound, and complex sentences, but long run-on sentences with comma splices frequently appear."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "You have to search and investigate the possible ways you can become what you want to be.",
+      "justification": "Vocabulary usage is minimally adequate and appropriate for the topic, but lacks precision with word forms such as using 'success' as a verb."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "if you want something you need to fight for it even if you keep failing",
+      "justification": "The text shows some natural phrasal patterns and collocations, but is marred by repetitive structures and collocation errors like using 'success' instead of succeed."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "that does mean you can just give up because your first time was not successful at all.",
+      "justification": "Frequent grammatical errors, such as missing auxiliary verbs in negatives ('does mean') and persistent verb form confusions, are present throughout."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Winston Churchill said that, \"success conssists of going from failure to failure without loss of enthusiasm.\"",
+      "justification": "Spelling errors like 'conssists' and 'drivinig', alongside comma splices and capitalization issues with the pronoun 'i', demonstrate developing control of conventions."
+    }
+  }
+}

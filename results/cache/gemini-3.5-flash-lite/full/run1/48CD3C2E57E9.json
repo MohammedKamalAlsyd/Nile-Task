@@ -1,0 +1,57 @@
+{
+  "essay_id": "48CD3C2E57E9",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:33:09.960496+00:00",
+  "latency_s": 1.947,
+  "parse_attempts": 3,
+  "prompt_tokens": 1764,
+  "output_tokens": 551,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example: you choose an art class and you learned to draw beautiful designs, and one day an enterprise announce, that they are looking for some one who wants to get an extra job.",
+      "justification": "The text uses transitional phrases like 'For example', but the logical sequencing and sentence-to-sentence connections are sometimes mechanical or awkward."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "A music, a drama, and an art classes. Should be elective because some students are not interested in this classes.",
+      "justification": "The essay contains fragments and noticeable structural issues in sentence formation, alongside some functioning simple and complex sentences."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "This classes can also help you to get an extra money during your life even though, you are not interested in this specialty.",
+      "justification": "Vocabulary range is minimally adequate for the topic, but word choice errors and misuse of terms like 'specialty' limit precision."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "These makes them to get every day to the class with positively and with more effort.",
+      "justification": "There is a narrow and frequently awkward use of lexical phrases and collocations, showing persistent misuse."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Elective classes gives the opportunity to those students that are willing to learn and have more skills in life.",
+      "justification": "Frequent errors in subject-verb agreement ('classes gives'), pronoun usage, and tense consistency occur throughout the essay."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "An this is a great opportunity to start gain experience in a major field and see if you are good on it or you should start to think to be something else.",
+      "justification": "Punctuation and capitalization errors, such as starting a sentence with 'An', are noticeable and occasionally distracting."
+    }
+  }
+}

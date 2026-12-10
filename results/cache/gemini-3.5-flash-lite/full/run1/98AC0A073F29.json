@@ -1,0 +1,57 @@
+{
+  "essay_id": "98AC0A073F29",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:24:59.981500+00:00",
+  "latency_s": 6.153,
+  "parse_attempts": 1,
+  "prompt_tokens": 1269,
+  "output_tokens": 487,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Also teachers would like there wages to go up, and kids would like to have a brake every other class.",
+      "justification": "The writer uses repetitive transitional devices like 'Also' to connect ideas, demonstrating a limited range of cohesive features."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "So if they were to add thirty minutes of more schoool. the kids would be exhausted...",
+      "justification": "The text contains a fragment and some repetitive sentence structures, showing emerging but flawed control over sentence formation."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "So if they were to add thirty minutes of more schoool. the kids would be exhausted...",
+      "justification": "The vocabulary is basic and somewhat repetitive, relying on common words to express simple ideas."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.85,
+      "quote": "ruin there day.",
+      "justification": "The text shows a narrow range of phrasal usage with instances of misuse, such as confusing 'their' with 'there'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Then if this were to happen u wouldnt be able to do anything because everyone would be tired or just in a bad mood.",
+      "justification": "There are noticeable grammatical and usage errors, including missing apostrophes in contractions like 'wouldnt'."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "i strongly disagree",
+      "justification": "Frequent errors in capitalization, punctuation, and spelling (such as lowercase 'i', missing apostrophes, and 'schoool') are distracting."
+    }
+  }
+}

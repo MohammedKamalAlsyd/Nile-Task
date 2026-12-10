@@ -1,0 +1,57 @@
+{
+  "essay_id": "909C7B5CBE2F",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:18:06.085357+00:00",
+  "latency_s": 1.837,
+  "parse_attempts": 1,
+  "prompt_tokens": 543,
+  "output_tokens": 516,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Another reasons why I think technology had a positive effects on people's lives because our lives change in good way with technology .",
+      "justification": "The writer attempts to use transitional phrases and repeated structures to link ideas, but cohesion is hindered by fragmented paragraphs and awkward relational transitions."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Students who are works during schools time they would be able to take tire class Online anytime in the day by using tire technology .",
+      "justification": "The sentence structures are frequently simplistic, tangled, and feature severe structural non-standardness in clausal embedding."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Technology allows people to complete many tasks without contact with others.",
+      "justification": "The vocabulary is generally basic and repetitive, though it successfully conveys everyday concepts related to technology."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Technology now be changing people's lives .",
+      "justification": "The text contains numerous awkward collocations and non-idiomatic phrasing, such as inappropriate verb forms and lexical choices."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "They are so many reasons technology are a positive effects on our live's .",
+      "justification": "Frequent grammatical errors, including subject-verb agreement failures, tense inconsistency, and incorrect plurals, permeate the essay."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "For example , me as in a student I used technology for school work and free access to Merriam-Webster's Online Dictionary,games,Medical Dictionary and Word of the Day.",
+      "justification": "There are persistent punctuation errors, specifically with spaces before commas and periods, along with capitalization inconsistencies."
+    }
+  }
+}

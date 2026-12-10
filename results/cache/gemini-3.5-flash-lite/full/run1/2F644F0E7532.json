@@ -1,0 +1,57 @@
+{
+  "essay_id": "2F644F0E7532",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:15:14.577146+00:00",
+  "latency_s": 2.802,
+  "parse_attempts": 1,
+  "prompt_tokens": 1463,
+  "output_tokens": 456,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "This is why I am agree with this statement.",
+      "justification": "Organization relies on basic and repetitive transitional links like repeating the thesis statement, showing limited control over logical sequencing."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Every time you fail its a new thing that you learn, don't be afraid to take the failure to turn its an another ways, the ways of success.",
+      "justification": "The text contains many run-on sentences and structural problems that hinder clear clause connection."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Success without no fail is not a good success",
+      "justification": "The vocabulary range is narrow and relies on elementary word forms with awkward phrasing for concepts like failure."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "turn its an another ways",
+      "justification": "Collocations and lexical phrases are frequently misused or distorted, showing very limited command of natural English chunks."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Yes I am agree with Churchill's statement.",
+      "justification": "There are many errors in grammar and usage throughout the text, such as incorrect verb forms and double negatives."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "fail its a new thing",
+      "justification": "Punctuation and apostrophe usage are inconsistent, notably missing apostrophes in contractions like 'its' for 'it is'."
+    }
+  }
+}

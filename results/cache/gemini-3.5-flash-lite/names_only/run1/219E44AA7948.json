@@ -1,0 +1,57 @@
+{
+  "essay_id": "219E44AA7948",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:07:17.103612+00:00",
+  "latency_s": 8.913,
+  "parse_attempts": 2,
+  "prompt_tokens": 881,
+  "output_tokens": 495,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The first reason why you should share experiences with people is to prevent yourself from doing the same mistake as the other person.",
+      "justification": "The writer uses clear transitional phrases like 'The first reason' and 'The second reason' to structure the essay logically."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "For example, one day, I went to the doctors and I had to get the flu shot but, I didn't want it because I don't like shots.",
+      "justification": "The sentences are mostly long and chained together using coordinating conjunctions like 'and' and 'but'."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Doing things in a better way can be much more easier.",
+      "justification": "The vocabulary is simple and repetitive, featuring basic descriptive words such as 'good', 'bad', and 'better'."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Learning something new is a everyday thing.",
+      "justification": "The text contains some awkward phrasing, such as 'is a everyday thing' and 'from preventing', rather than standard collocations."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Have you ever experience wisdom with someone?",
+      "justification": "There are several grammatical errors present, including incorrect verb forms ('have you ever experience') and missing articles ('an everyday thing')."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "My mom helps me from preventing bad things.",
+      "justification": "Basic punctuation is generally handled correctly, though there are minor issues with comma splices and capitalization in random places."
+    }
+  }
+}

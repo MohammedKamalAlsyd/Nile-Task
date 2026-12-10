@@ -1,0 +1,57 @@
+{
+  "essay_id": "44FD30777ED7",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T18:29:35.820643+00:00",
+  "latency_s": 1.551,
+  "parse_attempts": 1,
+  "prompt_tokens": 1021,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "In addition, having an absorbing behavior can help others trust you.",
+      "justification": "The writer uses transitional phrases like 'In addition' to link paragraphs and maintain logical progression."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "As a inspired person to others, you are in a position of trust, such as: it can be challenging for business owners to hire someone who is not behaving well with staff or costumers.",
+      "justification": "The essay demonstrates a mix of simple and complex sentences, though some clause combinations become slightly convoluted."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The fascinating way to inspire someone is setting a better example by your own behavior...",
+      "justification": "Vocabulary is generally adequate and understood, though word choices like 'fascinating' are occasionally imprecise for the context."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Behaving good can make your days stimulating like by just saying 'Good morning'...",
+      "justification": "Some phraseology sounds unnatural or awkward, such as 'Behaving good' instead of 'Behaving well'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "Everyone have their own kind of way to influence others.",
+      "justification": "Grammatical errors occur with subject-verb agreement ('Everyone have') and tense consistency, impacting accuracy."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "Last year my cousin saved someone's live just by inspiring him...",
+      "justification": "Punctuation and capitalization are mostly controlled, but there are minor mechanical errors like 'live' instead of 'life'."
+    }
+  }
+}

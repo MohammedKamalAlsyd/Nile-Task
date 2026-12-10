@@ -1,0 +1,57 @@
+{
+  "essay_id": "98784D1F98ED",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:23:44.571212+00:00",
+  "latency_s": 2.374,
+  "parse_attempts": 1,
+  "prompt_tokens": 1384,
+  "output_tokens": 478,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Second. You have a good job at a big company. Last, having a house fully paid off with your family.",
+      "justification": "The text relies on disjointed fragments and repetitive transitional words that fail to form logical paragraphs or connect ideas smoothly."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Although people might think that you can't grow because you can't do something beyond that you mastered but you will face some challenges and not be the same as some other people",
+      "justification": "The essay contains severe run-on sentence structures with redundant clauses and faulty coordination."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "getting a good education from collage and a university",
+      "justification": "The vocabulary is basic and repetitive, featuring a spelling error for college and limited precision in topic-related terminology."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.85,
+      "quote": "cross the limits and try doing something beyond",
+      "justification": "The phrasing is awkward and unnatural, demonstrating a narrow range of collocations and repeated misuses of phrases."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "challenges to hace to face",
+      "justification": "Numerous grammatical errors, such as typos in verb forms and fragmented expressions, occur throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "university ,and getting a degree from their",
+      "justification": "Punctuation errors, spacing issues around commas, and homophone confusion (their instead of there) detract from readability."
+    }
+  }
+}

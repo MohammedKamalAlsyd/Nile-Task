@@ -1,0 +1,57 @@
+{
+  "essay_id": "770C4294979D",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T19:03:38.663323+00:00",
+  "latency_s": 7.436,
+  "parse_attempts": 1,
+  "prompt_tokens": 1272,
+  "output_tokens": 481,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "This is the time were technology is very advance the technology have positive and negative effects on people's lives positive because there we can find something interesting like jobs we can shop and play something were they can distract.",
+      "justification": "The text suffers from run-on sentences and a lack of clear logical sequencing or appropriate transitional markers between ideas."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "children are being lost to adults, but as people live alone in the technlogy they do no realize we should pay more attention to people.",
+      "justification": "The essay displays pervasive sentence formation issues, including run-ons, comma splices, and fragments."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "the people have a big vice with technology",
+      "justification": "The vocabulary range is quite narrow and includes awkward word choices like 'vice' to mean addiction."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "for no paying attention",
+      "justification": "The text shows poor control of standard collocations and phrasal patterns, resulting in unidiomatic expressions."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "until people be out of work.",
+      "justification": "Grammatical errors involving verb tenses, subject-verb agreement, and clause structures are present throughout."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "seeing things in tecnology.",
+      "justification": "There are frequent capitalization and punctuation issues, such as missing terminal punctuation and misspelled words like 'tecnology'."
+    }
+  }
+}

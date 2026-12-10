@@ -1,0 +1,57 @@
+{
+  "essay_id": "7B6211B17CAC",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-10T20:09:49.007250+00:00",
+  "latency_s": 6.768,
+  "parse_attempts": 1,
+  "prompt_tokens": 790,
+  "output_tokens": 473,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "First,a lot of students would like to have a job after school",
+      "justification": "The writer uses basic transitional markers like First, Secondly, and Third to organize the essay structure."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If it were up to me , I would rather have kids taking 6 classes a year in a period of four years.",
+      "justification": "The essay mostly relies on simple and compound structures with occasional attempts at more complex conditional forms."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Imagen being stressed out by too much school work.",
+      "justification": "Vocabulary choice is simple and repetitive with some basic descriptive terms and frequent spelling variations."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "dealing with our homework and trying to figure it out how to make it work",
+      "justification": "Collocations and phrasal units are mostly natural but occasionally awkward or influenced by non-native phrasing."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "having their children getting graduated in 3 years from high school is better than the normal four school years.",
+      "justification": "Frequent grammatical errors in verb forms, tense consistency, and preposition usage affect clarity throughout the text."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "First,a lot of students",
+      "justification": "There are consistent mechanical issues including missing spaces after commas and numerous spelling errors like 'helpfull' and 'behavier'."
+    }
+  }
+}
