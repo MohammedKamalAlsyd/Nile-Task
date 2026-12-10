@@ -15,13 +15,16 @@ Controlled research investigation of AI-based analytic essay scoring against the
 ├── evaluation/
 │   └── README.md                    # Statistical proof protocols & master project To-Do list
 ├── model/
-│   └── README.md                    # Kaggle FB3 winning solutions & modeling notes
+│   ├── README.md                    # Scorer architecture & Kaggle FB3 benchmark notes
+│   ├── schemas.py                   # Pydantic JSON schemas & shared RQ #1 constants
+│   └── scorer.py                    # Functional Gemini scorer (prompts, caching, pacing)
 ├── rubric/
 │   └── ellipse_rubric.json          # Clean JSON rubric + deterministic RQ #1 shuffled map
 ├── scripts/
 │   ├── download_data.py             # Downloads & extracts ELLIPSE corpus + rubric
 │   └── build_rubric.py              # Parses ELL_Rubrics.docx into rubric/ellipse_rubric.json
 ├── utils/
+│   ├── text_utils.py                # Shared score snapping, quote-match & input guardrails
 │   └── viz.py                       # Reusable plotting & BeautifulTable helpers
 ├── PREREGISTRATION.md               # Pre-registered RQ #1 hypotheses, design & refutation rules
 ├── .env.example                     # Template for API keys (copy to .env)

@@ -9,6 +9,7 @@ data/*
 One-Week Technical Challenge*.pdf
 analysis/*.pdf
 analysis/*.xlsx
+results/smoke_cache/
 
 # =============================================================================
 # Secrets & Environment Variables
