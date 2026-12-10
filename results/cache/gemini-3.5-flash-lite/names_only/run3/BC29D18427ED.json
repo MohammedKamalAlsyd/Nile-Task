@@ -1,0 +1,57 @@
+{
+  "essay_id": "BC29D18427ED",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:35:13.171524+00:00",
+  "latency_s": 1.609,
+  "parse_attempts": 1,
+  "prompt_tokens": 558,
+  "output_tokens": 442,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Well see it all started when I was little.",
+      "justification": "The text relies on simplistic transitions and repetitive conjunctions like 'but' to link ideas."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "That is the movie that inspired me to love pairs ans to lean french.",
+      "justification": "Sentence structures are overly repetitive and basic, often relying on simple or concatenated clauses."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "They are so many different thing that I love about pairs like for example the food ,culture ,fashion ,and art.",
+      "justification": "Vocabulary is elementary, repetitive, and lacks precise or advanced word choice."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "leaning how to speech french",
+      "justification": "Frequent misuse of collocations and unnatural phrasing, such as 'speech french' instead of 'speak French'."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "They are so many different thing",
+      "justification": "The writing contains pervasive grammatical errors, including subject-verb agreement and singular/plural confusion."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "movie ,but their was this one movie",
+      "justification": "Frequent mechanical errors include incorrect capitalization of 'pairs', misspellings like 'ans' and 'lean', and flawed punctuation."
+    }
+  }
+}

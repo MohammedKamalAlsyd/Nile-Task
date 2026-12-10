@@ -1,0 +1,57 @@
+{
+  "essay_id": "744C96D9BE0B",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:45:48.811476+00:00",
+  "latency_s": 1.681,
+  "parse_attempts": 1,
+  "prompt_tokens": 889,
+  "output_tokens": 536,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "First reason you accomplish more being active is, when you want a goal in life you will try to reach it and find ways to accomplish your goal.",
+      "justification": "The text uses clear organizational markers and transitions to structure the arguments, though some transitional links are slightly repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example, if you wanted to became president of the United States you will try hard to get into college, study, and be productive in life.",
+      "justification": "The essay uses a mix of simple and complex conditional sentences, though control over subordinate clauses and tense consistency varies."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Nothing is impossible in this world.",
+      "justification": "The vocabulary is generally appropriate for communicating ideas, but remains somewhat basic and relies on frequent repetition of common words."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Or if someone propose their self a goal to lose weight, that person will do some type of activity to lose some pounds and reach their goal.",
+      "justification": "Some phrasal structures are awkward or non-standard, such as 'propose their self a goal', indicating developing mastery over collocations."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If a person is being active and doing something all the time you are most likely to accomplish a activity or job.",
+      "justification": "There are noticeable grammatical errors including pronoun agreement shifts and a missing article before 'activity'."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "We can take breaks when were not feeling well or stressed but, majority of the time we should try to be active.",
+      "justification": "Punctuation and spelling errors appear occasionally, such as missing apostrophes in contractions like 'were' and missing commas."
+    }
+  }
+}

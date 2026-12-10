@@ -1,0 +1,57 @@
+{
+  "essay_id": "199C1E645FB4",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:39:10.385332+00:00",
+  "latency_s": 1.855,
+  "parse_attempts": 1,
+  "prompt_tokens": 1723,
+  "output_tokens": 516,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Although, it wouldn't be a bad idea if teenagers have a 10 p.",
+      "justification": "The text displays generally controlled organization with some basic transitional devices, though occasionally disjointed sentence beginnings."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Most teenager don't like to have weekdays and weekends curfews because they would have less fum time with their friends.",
+      "justification": "Simple, compound, and complex structures are present, but with noticeable errors in subject-verb agreement and word formation."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Most teenagers only have 5 or less hours of sleep every night because they are out late with their friends",
+      "justification": "The vocabulary is minimally adequate for discussing the topic of curfews, but lacks precision and contains typos like 'fum'."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Most of the teenagers think is not big deal, but really it is.",
+      "justification": "There are several unnatural phrasings and misuse of common expressions throughout the essay."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Teenager who don't study are the ones that don't have curfew because they know they can come home when they want too",
+      "justification": "Frequent errors in grammar and usage such as missing plural markers and incorrect homophone usage ('too' instead of 'to') are present."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "In my opp ion when it comes to studying for a test or exam it's important to study",
+      "justification": "There are developing mechanical conventions with noticeable spelling errors like 'opp ion' and occasional punctuation lapses."
+    }
+  }
+}

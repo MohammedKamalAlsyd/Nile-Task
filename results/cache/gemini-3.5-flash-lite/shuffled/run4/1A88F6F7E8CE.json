@@ -1,0 +1,57 @@
+{
+  "essay_id": "1A88F6F7E8CE",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:39:45.823985+00:00",
+  "latency_s": 1.391,
+  "parse_attempts": 1,
+  "prompt_tokens": 1436,
+  "output_tokens": 435,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Organization generally controlled; cohesive devices used but limited in type",
+      "justification": "The essay shows basic organization and attempts transitional phrases like 'Also', but the flow between sentences and paragraphs is frequently repetitive and disjointed."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "saving time,money.",
+      "justification": "The sentence structures are very basic and frequently malformed, demonstrating a lack of control over complex or compound phrasing."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "benfet of it ,saving time,money.",
+      "justification": "The vocabulary range is quite narrow and relies on basic, repeatedly misused words with significant misspellings."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "go stritets to college",
+      "justification": "The text features many awkward collocations and misuses of phrases, indicating a narrow range of lexical bundles."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "they will work and study in the same time.",
+      "justification": "There are frequent errors in grammar and usage throughout, such as incorrect prepositions and tense shifts."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "It is really great idea",
+      "justification": "Errors in spelling, punctuation, and capitalization are frequent and often distracting across the entire essay."
+    }
+  }
+}

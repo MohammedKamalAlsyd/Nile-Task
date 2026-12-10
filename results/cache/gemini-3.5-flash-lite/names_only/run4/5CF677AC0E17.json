@@ -1,0 +1,57 @@
+{
+  "essay_id": "5CF677AC0E17",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:43:43.414113+00:00",
+  "latency_s": 1.762,
+  "parse_attempts": 1,
+  "prompt_tokens": 543,
+  "output_tokens": 521,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "The Techlogy is a positive affects to al the people because they can do many things without speaking and without having contact with other people because the technology is good for many thing nmany people have family in other coun try and the only thing the they have to communication is the technology",
+      "justification": "The text relies on extremely long, run-on sentences connected repeatedly by conjunctions like 'because' and 'and' with almost no punctuation or paragraph breaks."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "and all the students not need to wait if you in the television say not school today because the techonology alomost all students having phone",
+      "justification": "The sentence structures are severely tangled and lack proper subordination or clause control."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The Techlogy is a positive affects to al the people because they can do many things",
+      "justification": "Vocabulary is very basic, repetitive, and restricted to simple everyday terms with numerous spelling errors."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Technology help about they need to use with responsability and property",
+      "justification": "The writing demonstrates unnatural collocations and awkward phrasal constructions throughout."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "the only thing the they have to communication is the technology",
+      "justification": "Frequent grammatical errors, including missing articles, incorrect parts of speech, and subject-verb agreement issues, impede comprehension."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "nmany people have family in other coun try",
+      "justification": "Severe spelling, capitalization, and punctuation errors are pervasive, with massive run-on sentences effectively lacking periods."
+    }
+  }
+}

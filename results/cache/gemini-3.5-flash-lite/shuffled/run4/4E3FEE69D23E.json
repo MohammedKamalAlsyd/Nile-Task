@@ -1,0 +1,57 @@
+{
+  "essay_id": "4E3FEE69D23E",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:42:27.367664+00:00",
+  "latency_s": 1.623,
+  "parse_attempts": 1,
+  "prompt_tokens": 1590,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "For example: in mexico a person who tries to became president for almost 20 or 25 years finally he get it",
+      "justification": "The text relies on basic transitional phrases and repetitive linking, resulting in partially developed organization with some mechanical flow."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "if you don't to do something so you are nothing, the life is hard for everyone not just for you.",
+      "justification": "Frequent sentence structure problems and run-on clauses cause confusion and hinder effective communication of complex ideas."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Some people think that its ridiculous but they don't know that the failure its a lesson of life",
+      "justification": "The vocabulary is relatively narrow and basic, showing limited control over precise word choices and lexical variety."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "you have afraid to the failure,you lose the hope of get it that what are we want.",
+      "justification": "There are many misuses of common collocations and phrasal patterns, such as saying have afraid to instead of being afraid of."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "he never lose the enthusiasm and he never had afraid of the failure.",
+      "justification": "The essay contains pervasive errors in verb tense consistency, prepositions, and subject-verb agreement throughout."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Introducction-",
+      "justification": "Punctuation and capitalization errors, such as missing spaces after commas and misspelled headings, are frequent and somewhat distracting."
+    }
+  }
+}

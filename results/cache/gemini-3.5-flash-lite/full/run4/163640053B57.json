@@ -1,0 +1,57 @@
+{
+  "essay_id": "163640053B57",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:38:05.116044+00:00",
+  "latency_s": 1.717,
+  "parse_attempts": 1,
+  "prompt_tokens": 1414,
+  "output_tokens": 536,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, you as a person and as yourself is worth more then what the world is trying to change you in to.",
+      "justification": "The essay uses basic transitional markers like first and furthermore to structure ideas, but the overall cohesion is somewhat mechanical and repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Acting like someone else other then yourself makes you seem cool and loved by everyone but, at the same time it makes you forget about who you really are and what your capable of doing in this world.",
+      "justification": "A mix of simple and complex sentence structures is present, though the writer struggles with accurate punctuation and formation in longer sentences."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "People and specially kids are alwasy influenced by the things they watch and the people they hangout with.",
+      "justification": "The vocabulary range is basic and restricted, containing several spelling and word choice errors."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "force their self to prtend like they are someone else so that they could fit in",
+      "justification": "Phrasal patterns are used to convey meaning, but they feature noticeable awkwardness and grammatical misuse such as 'force their self'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "First, you as a person and as yourself is worth more then what the world is trying to change you in to.",
+      "justification": "There are frequent grammatical errors, including subject-verb agreement issues and incorrect prepositions."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Even thought, most people act like their someone else to be cool or to get more attention from their friends",
+      "justification": "Punctuation, capitalization, and spelling errors are frequent throughout the text, including misused homophones and misplaced commas."
+    }
+  }
+}

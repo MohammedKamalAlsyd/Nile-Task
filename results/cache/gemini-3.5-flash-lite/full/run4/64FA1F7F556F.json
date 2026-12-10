@@ -1,0 +1,57 @@
+{
+  "essay_id": "64FA1F7F556F",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:44:30.937519+00:00",
+  "latency_s": 1.76,
+  "parse_attempts": 1,
+  "prompt_tokens": 1841,
+  "output_tokens": 564,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Other reason why I agree with his statement is: a person can be inspired to make their dreams true because of this frase, and the last reason is that we've to be enthusiastic persons to overcome our problems.",
+      "justification": "The writer attempts to structure the essay using listing transitions, but the overall logical sequencing is somewhat repetitive and mechanically constrained."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Wen you're doing something that you like , but you see that other people are doing it better than you and you wanna be like them, what are you going to do?, are you going to stop doing it, or you are going to keep doing it and each day be better than the last day.",
+      "justification": "While complex and compound structures are attempted, the sentence formation suffers from run-on tendencies and punctuation errors."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "the Fatrmer British Prime Minister Winton Churchill",
+      "justification": "The vocabulary range is quite narrow with frequent misspellings and imprecise word choices such as 'Fatrmer' instead of 'former'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "make their dreams true",
+      "justification": "The essay displays awkward phrasal choices and misuse of common collocations, such as 'make their dreams true' instead of 'make their dreams come true'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "How does it proves that constancy make us a successful person?.",
+      "justification": "Numerous grammatical errors are present throughout the text, including subject-verb agreement issues like 'does it proves' and 'constancy make'."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Winton Churchill and his frase success consists of going from faillure to faillure",
+      "justification": "Punctuation, capitalization, and spelling errors are frequent and distracting, including misspelled proper nouns and repeated typo errors."
+    }
+  }
+}

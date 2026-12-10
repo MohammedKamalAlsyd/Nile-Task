@@ -1,0 +1,57 @@
+{
+  "essay_id": "AD6A562C13A3",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:34:06.674876+00:00",
+  "latency_s": 1.768,
+  "parse_attempts": 1,
+  "prompt_tokens": 1347,
+  "output_tokens": 505,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "A few things a person can accomplish by working is work, goals, and, even dreams.",
+      "justification": "The text shows general control of organization with basic cohesive devices, but features repetitive transitions and some awkward linking within paragraphs."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "If people don't do anything then there just going to be lazy and aren't going to accomplish anything.",
+      "justification": "The writer utilizes simple, compound, and complex sentence structures, though some complex clauses show occasional errors in formation."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "A few things a person can accomplish by working is work, goals, and, even dreams.",
+      "justification": "The vocabulary is minimally adequate for the topic, using words like work and goals repeatedly without much precision or less common lexical items."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "In order for that person to achieve their dreams they must work and hard.",
+      "justification": "Phrases are used with limited variety and occasional awkwardness, such as placing 'and' before 'hard'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Those goals were that that person was going to lose weight, become manager of your, and visit your family.",
+      "justification": "There are noticeable errors in grammar and usage, including pronoun shifts and repetitive words."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "A person may say that dream's don't come true...",
+      "justification": "The text displays developing use of mechanics with some distracting punctuation and spelling errors, such as the unnecessary apostrophe in dream's."
+    }
+  }
+}

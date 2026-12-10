@@ -1,0 +1,57 @@
+{
+  "essay_id": "50F0190B5C09",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:42:44.774185+00:00",
+  "latency_s": 1.664,
+  "parse_attempts": 1,
+  "prompt_tokens": 1349,
+  "output_tokens": 506,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "However, most of students use smart phone not only educational purpose, but also entertainment purpose.",
+      "justification": "The text displays generally controlled organization with straightforward transitional devices, though some cohesive links are repetitive or slightly faulty."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If students hold their smart phone even in their school, the students are more relied on smart phone and the internet.",
+      "justification": "Simple, compound, and complex sentences are present, but there are noticeable errors in sentence formation, especially in more complex structures."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The 21st generation has been lived with the exponential growth of technology, expecially smart phone.",
+      "justification": "Vocabulary range is minimally adequate for the topic with some topic-related terms used alongside occasional spelling and lexical inaccuracies."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "smart phone takes the huge portion",
+      "justification": "Phrases and collocations are evident but show some noticeable misuses and a lack of variety."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "However, the student in 21st generation have lower average scores because smart phone affects not only positive effects, but also negative effects.",
+      "justification": "There are several noticeable errors in grammar and usage throughout the text, such as subject-verb agreement and prepositional choices."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Therefore, educational smart phone uses cause negative effects to student study habit.",
+      "justification": "Punctuation and capitalization conventions are generally consistent and convey meaning, although minor spelling errors like 'expecially' are present."
+    }
+  }
+}

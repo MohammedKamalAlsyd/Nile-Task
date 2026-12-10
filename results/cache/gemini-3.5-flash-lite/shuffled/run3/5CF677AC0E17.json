@@ -1,0 +1,57 @@
+{
+  "essay_id": "5CF677AC0E17",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:28:33.486850+00:00",
+  "latency_s": 1.791,
+  "parse_attempts": 1,
+  "prompt_tokens": 1400,
+  "output_tokens": 481,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "The Techlogy is a positive affects to al the people because they can do many things without speaking...",
+      "justification": "The text relies heavily on long, run-on sentences with repetitive use of 'and' and 'because', demonstrating poor organizational control."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "and all the students not need to wait if you in the television say not school today...",
+      "justification": "Sentence structures are overly protracted, convoluted, and lack appropriate punctuation, causing severe breakdowns in syntax."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "and technology make phone,computer and table and many more things...",
+      "justification": "The vocabulary is very basic, restricted, and includes spelling errors like 'table' instead of tablet."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "the only thing the they have to communication is the technology...",
+      "justification": "There are pervasive grammatical errors, incorrect word forms, and misuse of lexical items throughout the passage."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Technology help about they need to use with responsability and property...",
+      "justification": "Grammatical usage contains frequent errors in subject-verb agreement, prepositions, and word forms."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Has the limitation of human contact due to the use of technology had positive affects on people lives.",
+      "justification": "Punctuation and capitalization are poorly handled, missing terminal punctuation on the title/opening question and containing numerous typos."
+    }
+  }
+}

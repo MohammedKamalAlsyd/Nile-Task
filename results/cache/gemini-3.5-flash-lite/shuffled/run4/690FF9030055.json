@@ -1,0 +1,57 @@
+{
+  "essay_id": "690FF9030055",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:45:19.231849+00:00",
+  "latency_s": 1.843,
+  "parse_attempts": 1,
+  "prompt_tokens": 1504,
+  "output_tokens": 566,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The good reason why student should commit to a career at younger age because their are some good advantage and some are that you can be remember by doing something that change the world .The bad idea about is that I have heard in the news about a student shooting a school in Florida couples of years ago.",
+      "justification": "The text shows general organization and basic cohesive devices, but transitions between ideas can be abrupt and somewhat disjointed."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Some student don't have plan what they wanna be when they grow up and that bad in my opinon because, I think they should have i career plan ahead because right after they finish high school they should be working or going to college.",
+      "justification": "Simple, compound, and complex sentences are attempted, but sentence formation errors occur frequently in more complex structures."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I think it a good idea and bad idea for student to stayed committed to a career at a younger age.",
+      "justification": "The vocabulary range is relatively narrow and basic, with recurrent morphological and word choice issues."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "help him out",
+      "justification": "The essay relies heavily on simple phrasal patterns and colloquial expressions with occasional misuse."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The good reason why student should commit to a career at younger age because their are some good advantage",
+      "justification": "Frequent errors in subject-verb agreement, articles, and verb tenses are noticeable throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Im in 11th grade and when i'm older I want to be a certified mechanic and by that I am committed to this job",
+      "justification": "Punctuation errors, such as missing apostrophes in contractions ('Im', 'i'm'), are frequent and somewhat distracting."
+    }
+  }
+}

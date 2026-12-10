@@ -1,0 +1,57 @@
+{
+  "essay_id": "744C96D9BE0B",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:30:32.580650+00:00",
+  "latency_s": 1.694,
+  "parse_attempts": 1,
+  "prompt_tokens": 889,
+  "output_tokens": 570,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "First reason you accomplish more being active is, when you want a goal in life you will try to reach it and find ways to accomplish your goal.",
+      "justification": "The text uses clear organizational markers and transitions to structure the arguments, though some logical links are occasionally repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If a person is being active and doing something all the time you are most likely to accomplish a activity or job.",
+      "justification": "The essay displays a mix of simple and complex sentence structures, but struggles with pronoun consistency and varied clausal embedding."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People who are inactive most likely don't get that far in life and all they are doing is running away from responsibilites and build up tasks that will never go away.",
+      "justification": "The word choice is generally adequate to convey meaning, but relies on common terms and repetitive phrasing rather than precise academic vocabulary."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Or if someone propose their self a goal to lose weight, that person will do some type of activity to lose some pounds and reach their goal.",
+      "justification": "Some collocations and idiomatic expressions are slightly unnatural, such as 'propose their self a goal' instead of 'set themselves a goal'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "For example, if you wanted to became president of the United States you will try hard to get into college, study, and be productive in life.",
+      "justification": "There are noticeable grammatical errors, including tense shifts and infinitive errors like 'became' instead of 'become'."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "What I mean by this is, a person may feel terrible about their physical appearance and just by walking can create a difference.",
+      "justification": "Punctuation and capitalization are generally controlled with only occasional minor comma misplacements or spelling slips."
+    }
+  }
+}

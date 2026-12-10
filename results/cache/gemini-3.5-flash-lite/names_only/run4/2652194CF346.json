@@ -1,0 +1,57 @@
+{
+  "essay_id": "2652194CF346",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:40:33.491060+00:00",
+  "latency_s": 1.768,
+  "parse_attempts": 1,
+  "prompt_tokens": 700,
+  "output_tokens": 528,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "On the other hand, electives courses are not important to take during high school.",
+      "justification": "Transition phrases are used to structure the essay, although some paragraph links feel somewhat repetitive and mechanical."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Many professional jobs that require a master degree the employees that have more school hours are most likely to get a better paycheck then the others who went for a shorter period of time.",
+      "justification": "The writer attempts complex sentences with relative clauses, but long sentences occasionally suffer from structural run-ons and missing punctuation."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Professional jobs that require a master degree the employees that have more school hours are most likely to get a better paycheck",
+      "justification": "Vocabulary is generally functional and appropriate for the context, though it relies on standard, everyday terms with occasional awkward collocations."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Secondly, family issues is a way why mostly half of the students choose to graduate early",
+      "justification": "Several phrases sound unnatural or awkward, such as treating family issues as 'a way why'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Courses like art or band isn't needed during our life because majority of us humans don't like drawing or playing instruments.",
+      "justification": "There are noticeable subject-verb agreement errors ('courses ... isn't') and missing articles ('master degree')."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If I had the option to graduate early I would use this chance to watch over my lost family members.",
+      "justification": "Punctuation errors, such as missing commas after introductory clauses, occur throughout the text alongside generally correct basic spelling."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "259BC6C5BCB6",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:40:21.563350+00:00",
+  "latency_s": 1.76,
+  "parse_attempts": 1,
+  "prompt_tokens": 1372,
+  "output_tokens": 556,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "One thing many people are frightened of is failing or the thought of not knowing what will happen if they attempt to reach their goal or try something new.",
+      "justification": "The text organization is generally controlled with basic transitional phrases, though some connections between lengthy ideas become slightly repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Many people believe that once they have achieved and mastered their goal, that their done, decide to play it safe and choose not try to push themselves any further.",
+      "justification": "The writer employs a mix of simple, compound, and complex sentences, but complex structures frequently contain structural errors."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Setting a goal is something that helps people because they have certain amount of steps to reach to that goal and then once they get there they can go beyond what they already mastered and be better...",
+      "justification": "The vocabulary is minimally adequate for discussing goals and personal growth, but lacks precision and relies heavily on repetitive, basic words."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "decide to play it safe and choose not try to push themselves any further.",
+      "justification": "Common collocations and phrases are evident, but their usage is occasionally awkward or marred by missing grammatical elements."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "She went to study at Generic_School and had her how daycare in her basement.",
+      "justification": "There are noticeable errors in grammar and usage throughout the essay, such as confusion between homophones and missing auxiliary verbs."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "My aunt, for example, i believe has grown a lot because she had a job at a grocery store but wanted to have her own business.",
+      "justification": "Conventions are generally used to convey meaning, though punctuation is occasionally sparse and capitalization errors like lowercase 'i' are present."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "BC29D18427ED",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:50:22.242354+00:00",
+  "latency_s": 1.818,
+  "parse_attempts": 1,
+  "prompt_tokens": 1415,
+  "output_tokens": 457,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Well see it all started when I was little.",
+      "justification": "The text relies heavily on basic transitions and conversational filler, resulting in a partially developed organization."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "That is the movie that inspired me to love pairs ans to lean french.",
+      "justification": "The writer attempts basic complex structures, but persistent issues in sentence formation and run-on clauses limit syntactic control."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "What I wish to accomplish in the future is leaning how to speech french.",
+      "justification": "The vocabulary is narrow and contains word-form errors like leaning and speech instead of learning and speak."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "That are all my examples why and how.",
+      "justification": "The essay uses a very narrow range of phrasal patterns with noticeable repetitions and awkward constructions."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "They are so many different thing that I love about pairs...",
+      "justification": "Grammar and usage errors are frequent throughout, including subject-verb agreement and incorrect pluralization."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "...pairs like for example the food ,culture ,fashion ,and art.",
+      "justification": "Punctuation and capitalization errors, such as missing capital letters for proper nouns and incorrect spacing before commas, are frequent and distracting."
+    }
+  }
+}

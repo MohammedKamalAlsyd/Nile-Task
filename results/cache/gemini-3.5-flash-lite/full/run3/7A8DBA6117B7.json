@@ -1,0 +1,57 @@
+{
+  "essay_id": "7A8DBA6117B7",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:30:44.640339+00:00",
+  "latency_s": 1.69,
+  "parse_attempts": 1,
+  "prompt_tokens": 1354,
+  "output_tokens": 482,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If the student have a club like this it will be easier for the struggling studnet to finish their homework turn it in and start getting good grades.",
+      "justification": "The writer uses basic transitional conjunctions like \"If\" and \"Also\" to connect ideas, but the flow is somewhat repetitive and mechanical."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If you agree to have a afterschool writing club the student would get better in there class.",
+      "justification": "The essay displays a mix of simple and complex sentence structures, though longer sentences often run on without proper punctuation."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "some student are having trouble with homework.",
+      "justification": "The vocabulary is minimally adequate for the topic with basic terms, lacking precision and featuring repeated words."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "get some tips and tricks about school from the teachers",
+      "justification": "The writer uses basic collocations and phrases, but they are often repetitive and lack advanced lexical variety."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If the student have a club like this it will be easier...",
+      "justification": "Grammatical errors such as subject-verb agreement mismatches (\"student have\") are noticeable throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "...in the schoolIf you want my opinion...",
+      "justification": "Punctuation errors, such as missing commas in complex clauses and run-on sentences lacking terminal punctuation, are distracting."
+    }
+  }
+}

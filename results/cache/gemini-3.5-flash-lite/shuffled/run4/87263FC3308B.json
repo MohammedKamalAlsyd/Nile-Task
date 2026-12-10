@@ -1,0 +1,57 @@
+{
+  "essay_id": "87263FC3308B",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:46:48.148696+00:00",
+  "latency_s": 1.814,
+  "parse_attempts": 1,
+  "prompt_tokens": 2157,
+  "output_tokens": 490,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Summer vacation is better than winter vacation.",
+      "justification": "Organization is generally controlled with basic transitional links, but ideas within and between paragraphs often lack smooth, sophisticated integration."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If they want a longer winter how we can enjoy winter because in the winter: snow, to much cold, we just can stay in home and we will get stress.",
+      "justification": "The text relies heavily on run-on sentences and basic clause structures with noticeable errors in complex sentence formation."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Summer is a moment that must people like because you can do many thing...",
+      "justification": "The vocabulary range is elementary with frequent word form errors, such as using 'must' instead of 'most' and repetitive phrasing."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I am desegree that some teacher argue...",
+      "justification": "Many errors in grammar and usage are present, including incorrect word forms ('desegree'), subject-verb agreement issues, and awkward phrasing."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Practice sport is a good thing in ours body that we can do in summer...",
+      "justification": "Frequent grammatical inaccuracies appear throughout the text, involving prepositions, pronouns, and verb tenses."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "some people travel in another country or state of United State because...",
+      "justification": "There are recurring mechanical errors such as missing capitalization at the beginning of sentences and punctuation issues throughout."
+    }
+  }
+}

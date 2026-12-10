@@ -1,0 +1,57 @@
+{
+  "essay_id": "87263FC3308B",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:46:36.174005+00:00",
+  "latency_s": 1.698,
+  "parse_attempts": 1,
+  "prompt_tokens": 2157,
+  "output_tokens": 564,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Summer vacation is better than winter vacation. some people travel in another country or state of United State because they do not like to live with cold they prefer hot place.",
+      "justification": "Organization is partially developed with basic transitions and some run-on sentence structures lacking proper connecting words."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Also the benefit that you can get in this practice sport, you can care your health because you will not see your mobile phone to damage your eyes or you will be a good person because you will have not stress, and you will have a good body because you will not stay in your bed to get fat.",
+      "justification": "The essay displays severe syntactic run-on issues and structural problems, especially in complex sentences."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If they want a longer winter how we can enjoy winter because in the winter: snow, to much cold, we just can stay in home and we will get stress.",
+      "justification": "Vocabulary range is narrow and relies heavily on basic, repetitive terms with frequent word choice errors."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Practice sport is a good thing in ours body that we can do in summer",
+      "justification": "Many phraseological misuses are present, such as incorrect collocations like 'practice sport' and 'in ours body'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "I am desegree that some teacher argue that there should be year-round schools",
+      "justification": "Frequent grammatical errors span verb tenses, word forms, articles, and prepositions throughout the text."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "some people travel in another country or state of United State because they do not like to live with cold they prefer hot place.",
+      "justification": "Punctuation and capitalization conventions are frequently violated, including lowercase letters at the start of sentences."
+    }
+  }
+}

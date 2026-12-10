@@ -1,0 +1,57 @@
+{
+  "essay_id": "CBFDC3A0F573",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:50:51.992960+00:00",
+  "latency_s": 1.693,
+  "parse_attempts": 1,
+  "prompt_tokens": 820,
+  "output_tokens": 483,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "First, you always need to ask questions",
+      "justification": "The writer uses basic transitional markers like First, Second, Third, and Finally to structure the essay, though paragraph-level flow remains somewhat disjointed."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "That mean this is better when you go to school with people that is already qualified to teach the stuffs you need to learn in your process, and basically, they are there for everything you need to ask them.",
+      "justification": "Sentence structures are largely repetitive, overly long, and prone to run-on errors with excessive coordination."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "distance learning as an option students to attend classes from home by away of online of video conferencing",
+      "justification": "Word choice is frequently imprecise and relies heavily on basic, colloquial expressions such as 'stuffs' and 'make money'."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "is not easy move you body",
+      "justification": "The text contains numerous awkward collocations and non-standard phrasing that impede natural expression."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Must of the students does not pass the class",
+      "justification": "Frequent grammatical errors, such as subject-verb agreement issues and missing auxiliary verbs, significantly disrupt the reading."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Second,you can cheat",
+      "justification": "There are consistent mechanical issues, including missing spaces after commas, incorrect punctuation usage, and capitalization oversights."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "AD6A562C13A3",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:49:10.381790+00:00",
+  "latency_s": 1.598,
+  "parse_attempts": 1,
+  "prompt_tokens": 1347,
+  "output_tokens": 475,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "A few things a person can accomplish by working is work, goals, and, even dreams.",
+      "justification": "The text shows general organization and basic cohesive devices, but transitions are sometimes repetitive and mechanical."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If people don't do anything then there just going to be lazy and aren't going to accomplish anything.",
+      "justification": "Simple, compound, and complex sentences are present, but there are noticeable errors in more complex sentence structures."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "A few things a person can accomplish by working is work, goals, and, even dreams.",
+      "justification": "The vocabulary range is minimally adequate for the topic without much precision or use of less common words."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Always working can achieve little things.",
+      "justification": "Phrases are used to convey basic meaning, but some expressions feel repetitive or slightly unnatural."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Those goals were that that person was going to lose weight, become manager of your, and visit your family.",
+      "justification": "There are several noticeable errors in grammar and usage, including pronoun shifts and missing words."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "With time and patients that person can visit their parents",
+      "justification": "Spelling and punctuation errors, such as confusions with homophones like patients instead of patience, are sometimes distracting."
+    }
+  }
+}

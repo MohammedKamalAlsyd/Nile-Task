@@ -1,0 +1,57 @@
+{
+  "essay_id": "B478A3EA5286",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:34:25.124754+00:00",
+  "latency_s": 1.86,
+  "parse_attempts": 1,
+  "prompt_tokens": 1480,
+  "output_tokens": 543,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "If I could visit a place anywhere in the world, I'd like to go to Generic_City the reason why i would like to visit there is because the place is lit up with people, music and laughter of people.",
+      "justification": "This run-on sentence demonstrates developing control of text organization and cohesive devices."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "When i arrive to Generic_City i would like to feel that cool but warm like breeze brushing against my body, and walk around admiring the sunset...",
+      "justification": "Simple, compound, and complex structures are present, but the sentence is overly long and exhibits minor structural faults."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The fruits in Generic_City are juicy and sweet, they make your mouth water with every bite and is guaranteed to make you crave more.",
+      "justification": "The vocabulary is minimally adequate for the topic with some descriptive words, but lacks precision and subtle nuance."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I would like go to sit down on the beach and wast the sun go down while i dig my feet into the cool sand.",
+      "justification": "There are noticeable errors in phrase usage and minor mechanical mistakes within common phrasal patterns."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I'd like to see people dancing while moving their skirts to and do awesome tricks to amaze the crowd...",
+      "justification": "The text shows some errors in grammar and usage, particularly with verb tense consistency and parallelism."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "When i arrive to Generic_City i would like to feel that cool but warm like breeze...",
+      "justification": "There are frequent capitalization errors regarding the pronoun 'i' which detract slightly from the conventions of the text."
+    }
+  }
+}

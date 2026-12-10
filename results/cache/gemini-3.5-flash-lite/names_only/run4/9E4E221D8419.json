@@ -1,0 +1,57 @@
+{
+  "essay_id": "9E4E221D8419",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:48:11.519450+00:00",
+  "latency_s": 1.595,
+  "parse_attempts": 1,
+  "prompt_tokens": 895,
+  "output_tokens": 487,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "First of all, consulting with an expert is necessary during a difficulty.",
+      "justification": "The text uses basic transitional phrases like first of all and secondly, but paragraph structuring and overall flow are often disjointed."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "If I accept him as my boyfriend.",
+      "justification": "Sentence structures feature several fragments and simple patterns, though some multi-clause sentences are attempted."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "He rented a sport car; in additional,he booked a room in an exorbitant and elegant hotel to get my attention.",
+      "justification": "The writer utilizes a mix of basic terms and some advanced vocabulary words such as exorbitant, though precision and word choice are occasionally awkward."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "In my point of view people should consult with an expert",
+      "justification": "Common collocations and idioms are frequently misused or non-standard, as seen in the hybrid phrase 'In my point of view'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "They seen so many people's facts and real life's experiences.",
+      "justification": "Grammatical errors involving missing auxiliary verbs, tense consistency, and subject-verb agreement occur throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "However I wasn't a materialistic girl to love someone for the money.",
+      "justification": "Punctuation errors such as missing commas after introductory clauses and spacing issues around punctuation marks are frequent."
+    }
+  }
+}

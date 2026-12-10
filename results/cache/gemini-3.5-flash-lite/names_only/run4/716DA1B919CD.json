@@ -1,0 +1,57 @@
+{
+  "essay_id": "716DA1B919CD",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:45:30.869893+00:00",
+  "latency_s": 1.56,
+  "parse_attempts": 1,
+  "prompt_tokens": 481,
+  "output_tokens": 466,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "For example bullies, mean teachers, mean students, racist people, Group projects etc.",
+      "justification": "The text uses basic transitional devices and lists, but organizational flow is occasionally disjointed."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "If we have 3-4 weeks breaks in the summer, then we can't enjoy our days and times, we can't play our games and we can't go anywhere.",
+      "justification": "The writer relies heavily on simple and compound sentences with coordinate conjunctions, showing limited syntactic variety."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "We work really hard for school.",
+      "justification": "Word choice is very basic and repetitive throughout the response with minimal precise academic vocabulary."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "So no this does not sound good idea at all",
+      "justification": "Phrasing frequently sounds unnatural, such as missing articles and awkward colloquial expressions."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "so they get a very little time to do their homework and preparing for test or projects.",
+      "justification": "Grammatical errors include missing articles, quantifier misuse, and lack of parallelism in verb forms."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "No i don't think this is a good idea",
+      "justification": "There are consistent capitalization errors with the lowercase pronoun 'i' and missing apostrophes in contractions."
+    }
+  }
+}

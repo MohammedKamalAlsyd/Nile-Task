@@ -1,0 +1,57 @@
+{
+  "essay_id": "744C96D9BE0B",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:45:42.928673+00:00",
+  "latency_s": 1.972,
+  "parse_attempts": 1,
+  "prompt_tokens": 1746,
+  "output_tokens": 585,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "First reason you accomplish more being active is, when you want a goal in life you will try to reach it and find ways to accomplish your goal.",
+      "justification": "The essay uses standard transitional markers to structure paragraphs, though some transitions are somewhat mechanical and repetitive."
+    },
+    "syntax": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "If a person is not mentally stable or emotionally stable, by someone else helping this person go out and help them take their mind set off negative thoughts means, you are helping someone but at the same time doing something productive.",
+      "justification": "The writer attempts a mix of simple, compound, and complex sentences, though some complex constructions become slightly convoluted and lengthy."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People who are inactive most likely don't get that far in life and all they are doing is running away from responsibilites and build up tasks that will never go away.",
+      "justification": "The vocabulary is minimally adequate to discuss the topic of productivity, but lacks precision and relies on basic or slightly misused words."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Or if someone propose their self a goal to lose weight, that person will do some type of activity to lose some pounds and reach their goal.",
+      "justification": "Phrases are mostly functional, but there are some awkward collocations and non-standard phrasing like 'propose their self a goal'."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Everything about life is to be active so one day all that work pays of and you are able to accomplish your goals.",
+      "justification": "There are noticeable errors in grammar and usage, including pronoun shifts ('you are most likely... all the time you') and missing verb endings."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Life is all about diffcult task we run into but, we just have to defeat these tasks.",
+      "justification": "The text contains spelling errors ('diffcult'), punctuation issues with commas, and minor mechanics slips that occasionally distract."
+    }
+  }
+}

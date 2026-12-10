@@ -1,0 +1,57 @@
+{
+  "essay_id": "1A88F6F7E8CE",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:39:40.230878+00:00",
+  "latency_s": 1.937,
+  "parse_attempts": 1,
+  "prompt_tokens": 579,
+  "output_tokens": 469,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "Also you do not have to go stritets to college",
+      "justification": "The text relies heavily on repetitive transitional words like 'also' and lacks smooth logical progression between ideas."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "so he used the time and worked hared, the end of the year he got what he was saving for he bought the car the one he wants.",
+      "justification": "Sentence structures are overly simplistic or run-on, containing comma splices and missing subordination."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "a lot of pepole strageal with that",
+      "justification": "The lexicon is basic and repetitive, utilizing everyday terms with frequent spelling errors affecting word forms."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "in the same time",
+      "justification": "The writing contains numerous non-idiomatic collocations and awkward phrasings like 'in the same time' instead of 'at the same time'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "The benfet of it ,saving time,money.",
+      "justification": "Grammatical errors are pervasive, including missing articles, incorrect verb tenses, and fragment sentences."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "It is really great idea",
+      "justification": "There are frequent mechanical errors, including missing capitalization for the pronoun 'I', missing articles, and widespread spelling mistakes."
+    }
+  }
+}

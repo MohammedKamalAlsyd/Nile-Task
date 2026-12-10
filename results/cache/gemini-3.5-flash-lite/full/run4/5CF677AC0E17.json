@@ -1,0 +1,57 @@
+{
+  "essay_id": "5CF677AC0E17",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:43:37.451297+00:00",
+  "latency_s": 1.65,
+  "parse_attempts": 1,
+  "prompt_tokens": 1400,
+  "output_tokens": 490,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "The Techlogy is a positive affects to al the people because they can do many things without speaking...",
+      "justification": "The text lacks proper punctuation and paragraph breaks, resulting in a massive run-on sentence structure that hinders logical flow."
+    },
+    "syntax": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.95,
+      "quote": "and the only thing the they have to communication is the technology and the technology can help many people with the jobs or student with her homework...",
+      "justification": "The essay consists of pervasive run-on sentences joined excessively by coordinating conjunctions without adequate clause separation."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The Techlogy is a positive affects to al the people...",
+      "justification": "Vocabulary range is narrow with frequent misspellings and basic word choices that fail to convey precise meaning."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.85,
+      "quote": "technology make phone,computer and table and many more things",
+      "justification": "The writer uses repetitive phrasal patterns and awkward collocations instead of natural lexical bundles."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "if you next days the student having school",
+      "justification": "Numerous errors in verb tense, agreement, pronoun usage, and word form appear throughout the text."
+    },
+    "conventions": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.95,
+      "quote": "Has the limitation of human contact due to the use of technology had positive affects on people lives.",
+      "justification": "Punctuation is almost entirely missing, including the omission of a question mark for a question and periods to separate independent clauses."
+    }
+  }
+}

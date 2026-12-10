@@ -1,0 +1,57 @@
+{
+  "essay_id": "1A863F7CC29E",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:39:22.403543+00:00",
+  "latency_s": 1.779,
+  "parse_attempts": 1,
+  "prompt_tokens": 1533,
+  "output_tokens": 486,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "Also is depends the goal of each people that you they want to achieve in his life!",
+      "justification": "The essay lacks clear logical transitions, resulting in run-on structures and confusing organizational flow between ideas."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "because for a moment thought of your mind alway will be positive you can achieve a lot sucess in life.",
+      "justification": "Sentences are severely tangled with improper clause embedding and lacking basic structural integrity."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "because a positive acttitud can to take to sucess in life",
+      "justification": "Lexical choices are extremely limited and repetitive, relying heavily on basic words like 'sucess', 'life', and 'positive'."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "you can to get a big sucess in your life",
+      "justification": "Collocations are unnatural and unidiomatic, frequently misusing auxiliary verbs like 'can to get'."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "because you never to has to dream positive to ever has to dremostrate",
+      "justification": "The text contains persistent foundational grammatical errors, including verb tense confusion and subject-verb agreement failures."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "No of the personal if tambien inside of your heart",
+      "justification": "Punctuation, spelling (e.g., 'acttitud', 'sucess'), and capitalization are frequently mishandled throughout the writing."
+    }
+  }
+}

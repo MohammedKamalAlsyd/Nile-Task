@@ -1,0 +1,57 @@
+{
+  "essay_id": "96F77EF710CD",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:47:29.849680+00:00",
+  "latency_s": 1.676,
+  "parse_attempts": 1,
+  "prompt_tokens": 1477,
+  "output_tokens": 495,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "First, I think that is a good phrase because is true",
+      "justification": "The essay uses basic transitional markers like First and Second, but the overall cohesion relies on repetitive and mechanical links."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "for example if you want to be a good singer and you know about music but you don't try to demostrate your talent, you never can do something like a singer and you never will be in big escenaries, because you don't try to be a better singer, you don't try to do others steps like start to sing in the school or something.",
+      "justification": "Long run-on sentences with multiple clauses stringed together demonstrate limitations in syntactic control and punctuation."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "a better profesional",
+      "justification": "The vocabulary range is minimally adequate with basic word choices and occasional spelling or form errors."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "do all the posible to be a better in your carrier",
+      "justification": "Phrasal expressions show noticeable awkwardness and misuse, such as missing nouns and unnatural collocations."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.95,
+      "quote": "I writing you today",
+      "justification": "Frequent grammatical errors, such as missing auxiliary verbs and subject-verb agreement issues, are present throughout."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "somenthing",
+      "justification": "There are several spelling errors, punctuation issues, and run-on sentences that distract from the text."
+    }
+  }
+}

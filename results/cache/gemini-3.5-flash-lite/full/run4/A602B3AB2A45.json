@@ -1,0 +1,57 @@
+{
+  "essay_id": "A602B3AB2A45",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:48:41.277197+00:00",
+  "latency_s": 1.678,
+  "parse_attempts": 1,
+  "prompt_tokens": 1686,
+  "output_tokens": 462,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Firts, teens work harder.",
+      "justification": "The essay uses basic transitional devices like Firts and Additionally to sequence ideas, though some cohesion is repetitive or mechanically applied."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People should aim hihger as they want bacause teens work harder, teachers exchange inspirantion with students, and adults teach childs to be more optimistic.",
+      "justification": "A range of simple, compound, and complex structures is attempted, but sentence formation errors appear regularly throughout the text."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "falling it in short",
+      "justification": "The vocabulary range is minimally adequate, featuring awkward word choices and lexical misuse that obscure precise meanings."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.85,
+      "quote": "fall through bacuase they lose spirit",
+      "justification": "Phrasal usage contains noticeable repetitions and unnatural collocations indicating limited phraseological command."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Imagine a world where everbody reach goals no matter how high they are.",
+      "justification": "Frequent grammatical errors, such as subject-verb agreement issues and incorrect pluralizations of irregular nouns like childs, are present throughout."
+    },
+    "conventions": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Firts, teens work harder.",
+      "justification": "Spelling and typographical errors such as Firts and hihger are noticeable and occasionally distracting."
+    }
+  }
+}

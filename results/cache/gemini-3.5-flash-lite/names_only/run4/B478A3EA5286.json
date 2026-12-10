@@ -1,0 +1,57 @@
+{
+  "essay_id": "B478A3EA5286",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:49:22.578585+00:00",
+  "latency_s": 1.97,
+  "parse_attempts": 1,
+  "prompt_tokens": 623,
+  "output_tokens": 509,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "When i arrive to Generic_City i would like to feel that cool but warm like breeze brushing against my body, and walk around admiring the sunset...",
+      "justification": "The writer uses basic transitional phrases and conjunctions to link ideas, though some sentences run on with multiple coordinate clauses."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "In Generic_City some people perform either singing or dancing.",
+      "justification": "The essay displays a mix of simple and moderately complex sentence structures, occasionally leaning on run-on constructions."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "The fruits in Generic_City are juicy and sweet, they make your mouth water with every bite and is guaranteed to make you crave more.",
+      "justification": "The word choice is generally appropriate and communicative, featuring some descriptive adjectives like juicy and sweet."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I would like go to sit down on the beach and wast the sun go down...",
+      "justification": "Some collocations and idiomatic expressions are slightly awkward, such as 'wast the sun go down' instead of watch the sun go down."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "...every store and restaurant turns their lights on to make the place stand out.",
+      "justification": "Simple grammatical structures are usually accurate, but minor errors appear with verb forms and pronoun agreement."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "When i arrive to Generic_City i would like to feel...",
+      "justification": "Frequent capitalization errors are present, notably the lowercase 'i' used for the first-person pronoun throughout the text."
+    }
+  }
+}

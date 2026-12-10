@@ -1,0 +1,57 @@
+{
+  "essay_id": "650FFD51AD15",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:29:32.895862+00:00",
+  "latency_s": 1.764,
+  "parse_attempts": 1,
+  "prompt_tokens": 1620,
+  "output_tokens": 509,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Otherwise, there are good resources online from school is better way to study in home",
+      "justification": "The writer attempts to use transitional phrases like otherwise, but the logical sequencing and flow between sentences and paragraphs remain repetitive and somewhat disjointed."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Study from home online is good idea instead go to school class, they do not have to ride the bus and walk and it is easier to study to home.",
+      "justification": "The text contains many run-on sentences, comma splices, and faulty clause structures that hinder overall syntactic clarity."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "they can cheat on the test using the resources online and use the internet to search the answers",
+      "justification": "Vocabulary is minimally adequate for discussing the topic of online learning, but lacks precision and features awkward word choices throughout."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "study to school classes and study in home",
+      "justification": "The essay relies heavily on awkward prepositional collocations and non-standard phrasal patterns such as study to instead of study at."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "some peoples student can join to the video conferencing",
+      "justification": "Frequent grammatical errors, including non-standard plurals like peoples, missing articles, and incorrect prepositions, appear throughout the text."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Study from home online is good idea instead go to school class,",
+      "justification": "Capitalization is missing at the start of sentences in places, and punctuation errors such as comma splices are frequent and somewhat distracting."
+    }
+  }
+}

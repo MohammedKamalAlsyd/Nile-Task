@@ -1,0 +1,57 @@
+{
+  "essay_id": "4BB857FA140D",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:26:53.537502+00:00",
+  "latency_s": 3.45,
+  "parse_attempts": 1,
+  "prompt_tokens": 666,
+  "output_tokens": 450,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Another reason is that technology helps us to communicate to another person",
+      "justification": "The writer uses basic transitional phrases like Another reason to connect ideas, though the overall flow is repetitive and lacks advanced organizational devices."
+    },
+    "syntax": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Technology is very nice but some negative thing are that we use it a lot like text our friends.",
+      "justification": "The sentence structures are predominantly simple or repetitive compound sentences connected by coordinating conjunctions with limited syntactic variety."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "Technology had a positive effects on our life.",
+      "justification": "The vocabulary is simple and frequently repeats basic words like technology, very, important, and life without much range."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "without having contact with others people",
+      "justification": "The text contains non-idiomatic collocations and phrasal awkwardness such as others people and on a proper way."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Technology have a very important for our life.",
+      "justification": "Frequent grammatical errors are present, including subject-verb agreement issues, missing articles, and incorrect verb tenses."
+    },
+    "conventions": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "imformation",
+      "justification": "There are numerous spelling errors throughout the essay, along with inconsistent punctuation and spacing issues."
+    }
+  }
+}

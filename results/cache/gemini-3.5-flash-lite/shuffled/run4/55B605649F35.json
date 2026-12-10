@@ -1,0 +1,57 @@
+{
+  "essay_id": "55B605649F35",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:43:02.819367+00:00",
+  "latency_s": 1.69,
+  "parse_attempts": 1,
+  "prompt_tokens": 2216,
+  "output_tokens": 490,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First of all, playing a sport is a great option to do because you can excercise more.",
+      "justification": "The writer uses basic transitional markers to structure the essay, though paragraph transitions are occasionally repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "However, if people keeps doing this the the percentage of people dying everyday because of high blood- pressure will be increase.",
+      "justification": "The writer attempts complex conditional sentences, but they contain structural errors and awkward formations."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "She looks like a dead zombie.",
+      "justification": "Vocabulary is generally elementary with some repetitive and slightly informal expressions used for the topic."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Today, we have so many type of sports.",
+      "justification": "The essay relies on basic phrasal patterns and common collocations with frequent minor inaccuracies."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Today, we have so many type of sports. For example, soccer, basketball, volleyball, football,...You can pick yor favorite one to play.",
+      "justification": "There are numerous grammar and usage errors throughout the text, including subject-verb agreement and tense shifts."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Have you evr done any activity that you think it's fun? I do, It's actually very fun...",
+      "justification": "Punctuation, capitalization, and spelling errors such as 'evr', comma splices, and typos are frequent and somewhat distracting."
+    }
+  }
+}

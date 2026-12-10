@@ -1,0 +1,57 @@
+{
+  "essay_id": "163640053B57",
+  "condition": "names_only",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:38:11.070425+00:00",
+  "latency_s": 1.753,
+  "parse_attempts": 1,
+  "prompt_tokens": 557,
+  "output_tokens": 591,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "First, you as a person and as yourself is worth more then what the world is trying to change you in to.",
+      "justification": "Transition words like First and Furthermore are used to structure the response, though paragraph-level transitions and logical flow are occasionally disrupted by awkward phrasing."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "Acting like someone else other then yourself makes you seem cool and loved by everyone but, at the same time it makes you forget about who you really are and what your capable of doing in this world.",
+      "justification": "The writer employs compound-complex sentences with relative clauses, though structural control is hindered by punctuation errors and run-on tendencies."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "People and specially kids are alwasy influenced by the things they watch and the people they hangout with.",
+      "justification": "Word choice is generally appropriate for conveying ideas, but lacks precision and relies heavily on basic, everyday terminology."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "force their self to prtend like they are someone else so that they could fit in with people",
+      "justification": "Expressions often feel unnatural due to frequent misuse of idioms, prepositions, and collocational patterns like \"force their self\" instead of \"force themselves\"."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "First, you as a person and as yourself is worth more then what the world is trying to change you in to.",
+      "justification": "Frequent grammatical errors, such as subject-verb agreement issues (\"yourself is\") and incorrect comparative forms (\"then\" instead of \"than\"), impede clarity."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "People like this are usually made fun of, and laughed at about where they come from, the clothes they wear or the religon they believe in.",
+      "justification": "The text contains numerous spelling errors (\"alwasy\", \"religon\", \"in sted\", \"becuse\", \"couln't\") and occasional punctuation mistakes that detract from readability."
+    }
+  }
+}

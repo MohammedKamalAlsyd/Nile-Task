@@ -1,0 +1,57 @@
+{
+  "essay_id": "1A863F7CC29E",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:39:16.422906+00:00",
+  "latency_s": 1.836,
+  "parse_attempts": 1,
+  "prompt_tokens": 2390,
+  "output_tokens": 488,
+  "scores": {
+    "cohesion": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Also is depends the goal of each people that you they want to achieve in his life!",
+      "justification": "The text contains repetitive transitions and broken linking structures that severely disrupt logical flow."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "Is reality, because a positive acttitud can to take to sucess in life because for a moment thought of your mind alway will be positive you can achieve a lot sucess in life.",
+      "justification": "Pervasive run-on sentences and fundamental failures in clause structure cause extreme confusion."
+    },
+    "vocabulary": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "because for a moment thought of your mind alway will be positive you can achieve a lot sucess in life.",
+      "justification": "The vocabulary is extremely repetitive, relying heavily on words like 'sucess' and 'positive' with frequent word-form errors."
+    },
+    "phraseology": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "can to take to sucess in life",
+      "justification": "Non-idiomatic and unnatural phrasing heavily predominates throughout the entire writing."
+    },
+    "grammar": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "Because has't to think in yourserlf, you has to think family, and friends",
+      "justification": "Basic grammatical errors involving subject-verb agreement, verb tenses, and prepositions occur in almost every sentence."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "acttitud can to take to sucess in life",
+      "justification": "Frequent spelling errors, missing capitalizations, and erratic punctuation are present throughout the text."
+    }
+  }
+}

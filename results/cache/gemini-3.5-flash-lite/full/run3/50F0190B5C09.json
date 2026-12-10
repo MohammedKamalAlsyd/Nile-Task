@@ -1,0 +1,57 @@
+{
+  "essay_id": "50F0190B5C09",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:27:27.626824+00:00",
+  "latency_s": 1.674,
+  "parse_attempts": 1,
+  "prompt_tokens": 1349,
+  "output_tokens": 490,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "However, the student in 21st generation have lower average scores because smart phone affects not only positive effects, but also negative effects.",
+      "justification": "The writer uses transitional words like however and because to connect ideas, though the structural links occasionally feel repetitive."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "By using smart phone, students could get the information that they wanted much faster and easier than previous generation.",
+      "justification": "The essay displays a mix of simple, compound, and complex sentences, though some formulations are awkward or structurally incomplete."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The 21st generation has been lived with the exponential growth of technology, expecially smart phone.",
+      "justification": "Vocabulary range is minimally adequate for the topic, containing some topic-related terms alongside imprecise word choices and forms."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "educational smart phone uses cause negative effects to student study habit",
+      "justification": "Phrasing often sounds unnatural due to awkward collocations and non-standard lexical combinations."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "the student in 21st generation have lower average scores",
+      "justification": "Grammatical errors involving subject-verb agreement and missing articles appear frequently throughout the text."
+    },
+    "conventions": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "As the smart phone uses increased, many classes are tend to allow smart phone uses...",
+      "justification": "Punctuation and sentence capitalization are generally well managed, despite spelling typos like 'expecially'."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "690FF9030055",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 3,
+  "temperature": 0.2,
+  "seed": 43,
+  "timestamp_utc": "2026-12-10T22:30:02.957762+00:00",
+  "latency_s": 1.774,
+  "parse_attempts": 1,
+  "prompt_tokens": 1504,
+  "output_tokens": 516,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The good reason why student should commit to a career at younger age because their are some good advantage and some are that you can be remember by doing something that change the world",
+      "justification": "The text shows developing use of transitional framing and cohesive devices, though some connections between clauses are clunky."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Some student don't have plan what they wanna be when they grow up and that bad in my opinon because, I think they should have i career plan ahead",
+      "justification": "The writer attempts complex sentences, but the range is limited and frequently marred by structural fragmentation."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "I really enjoy working on car's and helping out others people if they can't get the car running or something.",
+      "justification": "Vocabulary usage is elementary with some imprecise word forms, though occasional topic-related terms like certified mechanic appear."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "follow my dad step",
+      "justification": "The text displays a narrow range of collocations and some misuses, such as the pluralization in 'others people'."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "The good reason why student should commit to a career at younger age because their are some good advantage",
+      "justification": "There are frequent errors in grammar and usage throughout, including missing subjects, copulas, and plural agreement."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Im in 11th grade and when i'm older",
+      "justification": "Punctuation errors, such as missing apostrophes in contractions, are noticeable and distracting in places."
+    }
+  }
+}

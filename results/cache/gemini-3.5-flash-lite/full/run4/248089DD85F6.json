@@ -1,0 +1,57 @@
+{
+  "essay_id": "248089DD85F6",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:39:51.755966+00:00",
+  "latency_s": 1.731,
+  "parse_attempts": 1,
+  "prompt_tokens": 1555,
+  "output_tokens": 530,
+  "scores": {
+    "cohesion": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "This is why I am the best candidate to get hired.",
+      "justification": "The writer uses transitional framing to link ideas, though cohesion can occasionally feel repetitive or straightforward."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I need to make sure starts have their grades up and are eligible to play because if they arent then we are at a disadvantage.",
+      "justification": "A mix of simple, compound, and complex structures is present, though some run-on tendencies and complex construction issues appear."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The most challenging part was overcoming adversity but in the end it made me a better person.",
+      "justification": "The vocabulary is adequate for the topic and includes some relevant words like 'adversity', but lacks precision and higher-level nuance."
+    },
+    "phraseology": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "I had to hit the weight room even when my body ached.",
+      "justification": "The writer successfully uses common lexical bundles like 'hit the weight room', but phraseological variety remains limited."
+    },
+    "grammar": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "if you do decide to hire me what ever I do. Ill put 100 percent effort every time.",
+      "justification": "Several grammatical errors are present, including fragments, missing articles, and occasional tense or agreement slips."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "nick saban once said \"if you are going to be a shoe shiner then why not be the best shoe shiner in the world\"",
+      "justification": "There are frequent convention errors, notably missing apostrophes (e.g., 'im', 'arent', 'idiotic'), uncapitalized proper nouns at the start of sentences, and comma splices."
+    }
+  }
+}

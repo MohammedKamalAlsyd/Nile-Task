@@ -1,0 +1,57 @@
+{
+  "essay_id": "B8D4D1B62526",
+  "condition": "shuffled",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:50:04.620848+00:00",
+  "latency_s": 1.724,
+  "parse_attempts": 1,
+  "prompt_tokens": 1773,
+  "output_tokens": 487,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "In the first place, attend school instead of take classes from home would benefit students to identify talents and potentials, as they take different classes that school offers.",
+      "justification": "The essay uses standard transitional phrases to structure paragraphs, though some mechanical repetition limits higher cohesion."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "However; the question is students would benefit from being able to attend class from home?",
+      "justification": "A mix of simple, compound, and complex sentences is present, but structural control falters in more complex clauses."
+    },
+    "vocabulary": {
+      "score": 3.5,
+      "raw_score": 3.5,
+      "confidence": 0.9,
+      "quote": "Additionally, she was one of the organizer of the decoration of the Graduation Night",
+      "justification": "The vocabulary is adequate for the topic and includes some less common words, though precision and word formation occasionally lapse."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "In order to success in life we have to come to school not to stay at home.",
+      "justification": "There are frequent awkward phrasal choices and misuse of common collocations throughout the text."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "It is seems to me that attend school instead of take classes from home would benefit students...",
+      "justification": "Frequent errors in verb forms, infinitive structures, and prepositions detract from grammatical command."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "With out a doubt, school provides knowledge...",
+      "justification": "Spelling errors like 'With out', incorrect punctuation with semicolons, and missing apostrophes are noticeable."
+    }
+  }
+}

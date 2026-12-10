@@ -1,0 +1,57 @@
+{
+  "essay_id": "176EC75DBB38",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 4,
+  "temperature": 0.2,
+  "seed": 44,
+  "timestamp_utc": "2026-12-10T22:38:23.186849+00:00",
+  "latency_s": 1.776,
+  "parse_attempts": 1,
+  "prompt_tokens": 1712,
+  "output_tokens": 490,
+  "scores": {
+    "cohesion": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "The fact most of the student do this is to safe a year and they can take a break for an year or they can do some work or start college early.",
+      "justification": "The text relies on repetitive transitions and run-on structures that hinder smooth paragraph flow."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "The disadvantages of finishing high school early are you do not have to go to school the fourth year, students can do either take a break for an year or they can do some work or you can start filling applications for the college.",
+      "justification": "While a mix of simple and complex sentence attempts are present, long comma splices and parallel structure errors appear."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "safe an year",
+      "justification": "Vocabulary range is narrow with frequent lexical word choice and form errors like 'safe' instead of 'save'."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "do some work",
+      "justification": "Phrases are somewhat repetitive and lack idiomatic variety, featuring basic collocations like 'do some work'."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "Mostly students who graduate in three years they start applying to colleges",
+      "justification": "The essay contains persistent grammatical errors including subject-verb agreement issues and redundant subject pronouns."
+    },
+    "conventions": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": ",students will not have enough time to hangout with friends",
+      "justification": "Punctuation errors, such as missing capitalization at the start of sentences and misplaced commas, are frequent and distracting."
+    }
+  }
+}
