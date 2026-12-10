@@ -1,0 +1,954 @@
+{
+  "worst_full_mae": [
+    {
+      "tag": "worst_full_mae",
+      "essay_id": "2652194CF346",
+      "prompt": "Three-year high school program",
+      "score_band": "High",
+      "wc_actual": 442,
+      "human_sum_diff_6": 1,
+      "full_mae": 1.667,
+      "full_bias": -1.667,
+      "human_scores": {
+        "cohesion": 5.0,
+        "syntax": 4.0,
+        "vocabulary": 4.0,
+        "phraseology": 4.5,
+        "grammar": 4.0,
+        "conventions": 5.0
+      },
+      "full_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 3.0
+      },
+      "names_only_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 3.0
+      },
+      "shuffled_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 3.0,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 3.5
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "Secondly, family issues is a way why mostly half of the students choose to graduate early instead of dropping out is because they either have a baby on the way or having to take care of an ill family member.",
+          "quote_exact": true,
+          "justification": "The essay uses basic transitional markers like secondly, but paragraph-level cohesion is sometimes mechanical and awkward."
+        },
+        "syntax": {
+          "quote": "Graduating early is a good plan because you may want to go to college for more than four years, family issues, elective courses.",
+          "quote_exact": true,
+          "justification": "While a mix of simple and complex sentences is attempted, some sentences suffer from structural incoherence in lists and clauses."
+        },
+        "vocabulary": {
+          "quote": "Going to college for more than four years, is to help students think about what they'd like to do with their life.",
+          "quote_exact": true,
+          "justification": "The vocabulary range is minimally adequate, with some imprecise word choices and slight confusion regarding advanced educational terms."
+        },
+        "phraseology": {
+          "quote": "family issues is a way why mostly half of the students choose to graduate early",
+          "quote_exact": true,
+          "justification": "Phrasal patterns are occasionally awkward or misused, showing limited control over natural English collocations."
+        },
+        "grammar": {
+          "quote": "Many professional jobs that require a master degree the employees that have more school hours are most likely to get a better paycheck then the others",
+          "quote_exact": true,
+          "justification": "Frequent grammatical errors include missing articles, subject-verb agreement issues, and incorrect comparative forms."
+        },
+        "conventions": {
+          "quote": "In addition, graduating early is important to some of us because we have an way to go to college for more than four years",
+          "quote_exact": true,
+          "justification": "Basic punctuation and capitalization are generally followed, but typographical errors like an inappropriate indefinite article distract from the text."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "Simple, compound, and complex structures are present, but the range is limited and longer sentences exhibit structural errors.",
+        "vocabulary": "The vocabulary is minimally adequate for the topic, lacking precise word choices and sophisticated terms.",
+        "phraseology": "The text relies on a narrow range of phrasal patterns and repeats the same collocation multiple times."
+      }
+    },
+    {
+      "tag": "worst_full_mae",
+      "essay_id": "876A94E72E62",
+      "prompt": "Self-reliance",
+      "score_band": "Mid",
+      "wc_actual": 181,
+      "human_sum_diff_6": 4,
+      "full_mae": 1.667,
+      "full_bias": -1.667,
+      "human_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.5,
+        "vocabulary": 3.0,
+        "phraseology": 3.5,
+        "grammar": 3.5,
+        "conventions": 3.5
+      },
+      "full_scores": {
+        "cohesion": 2.0,
+        "syntax": 1.5,
+        "vocabulary": 2.0,
+        "phraseology": 1.5,
+        "grammar": 1.5,
+        "conventions": 1.5
+      },
+      "names_only_scores": {
+        "cohesion": 2.0,
+        "syntax": 1.5,
+        "vocabulary": 2.0,
+        "phraseology": 1.5,
+        "grammar": 1.5,
+        "conventions": 2.0
+      },
+      "shuffled_scores": {
+        "cohesion": 2.0,
+        "syntax": 2.0,
+        "vocabulary": 2.0,
+        "phraseology": 2.0,
+        "grammar": 2.0,
+        "conventions": 2.0
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "like at work, home, in school and when we around of people.",
+          "quote_exact": true,
+          "justification": "The text shows only partially developed organization with repetitive and basic transitions."
+        },
+        "syntax": {
+          "quote": "If we don't ask for eacher decisions and ideas the word will not go no were front.",
+          "quote_exact": true,
+          "justification": "Pervasive and basic errors in sentence structure and word order cause significant confusion."
+        },
+        "vocabulary": {
+          "quote": "We need eacher decisions and ideas because we can learn from eacher decisions and ideas.",
+          "quote_exact": true,
+          "justification": "The vocabulary range is narrow with frequent misspellings and misused words like 'eacher'."
+        },
+        "phraseology": {
+          "quote": "the word will not go no were front",
+          "quote_exact": true,
+          "justification": "There is a lack of appropriate collocations and lexical bundles, leading to non-standard phrasal patterns."
+        },
+        "grammar": {
+          "quote": "if their give me homework from the school I can ask for my brother or sisther decisions how to do if i don't now how to do.",
+          "quote_exact": true,
+          "justification": "Numerous grammatical errors involving pronouns, verb forms, and missing verbs occur throughout."
+        },
+        "conventions": {
+          "quote": "at work we need decision when we doing some or I can ask somebody about something I don't now.",
+          "quote_exact": true,
+          "justification": "Frequent errors in capitalization at the start of sentences and spelling mistakes are highly distracting."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "The text contains many sentence structure problems including run-on clauses and missing verbs.",
+        "vocabulary": "There is a narrow range of vocabulary with frequent errors in word formation and choice that distort meaning.",
+        "phraseology": "Many repetitions and misuses of phrases and collocations are present to convey elementary meanings."
+      }
+    },
+    {
+      "tag": "worst_full_mae",
+      "essay_id": "91D667A03FB6",
+      "prompt": "First impressions",
+      "score_band": "Mid",
+      "wc_actual": 195,
+      "human_sum_diff_6": 0,
+      "full_mae": 1.417,
+      "full_bias": -1.417,
+      "human_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 3.0,
+        "phraseology": 3.0,
+        "grammar": 4.0,
+        "conventions": 3.0
+      },
+      "full_scores": {
+        "cohesion": 2.0,
+        "syntax": 1.5,
+        "vocabulary": 2.0,
+        "phraseology": 2.0,
+        "grammar": 1.5,
+        "conventions": 1.5
+      },
+      "names_only_scores": {
+        "cohesion": 1.5,
+        "syntax": 1.5,
+        "vocabulary": 2.0,
+        "phraseology": 1.5,
+        "grammar": 1.5,
+        "conventions": 1.0
+      },
+      "shuffled_scores": {
+        "cohesion": 2.0,
+        "syntax": 2.0,
+        "vocabulary": 2.5,
+        "phraseology": 2.0,
+        "grammar": 2.0,
+        "conventions": 2.0
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "Now for the other part it is very different and some people dont like showing emotion or share their feeling",
+          "quote_exact": true,
+          "justification": "The essay relies heavily on run-on sentences and basic transition words like 'Now for the other part' with weak overall structural cohesion."
+        },
+        "syntax": {
+          "quote": "I agree and disagree because every impressions is meaning full for every word to describe your character and it can also show a lot of things when someone is trying to show you something or give you something it is very important because you dont know how much time that person spent doing that or planing that.",
+          "quote_exact": true,
+          "justification": "The writing is characterized by massive run-on sentences containing multiple clauses strung together with coordinating conjunctions rather than controlled complex syntax."
+        },
+        "vocabulary": {
+          "quote": "every impressions is meaning full for every word to describe your character",
+          "quote_exact": true,
+          "justification": "The vocabulary is very basic and contains lexical errors such as splitting 'meaningful' into 'meaning full'."
+        },
+        "phraseology": {
+          "quote": "good old day",
+          "quote_exact": true,
+          "justification": "The text shows a very narrow range of natural phrases, occasionally misusing standard collocations."
+        },
+        "grammar": {
+          "quote": "every impressions is meaning full",
+          "quote_exact": true,
+          "justification": "There are pervasive grammatical errors involving agreement, such as pairing a singular quantifier with a plural noun."
+        },
+        "conventions": {
+          "quote": "dont know how much time that person spent doing that or planing that.",
+          "quote_exact": true,
+          "justification": "The writer completely omits apostrophes in contractions like 'dont' and makes spelling errors such as 'planing' and 'fegurout'."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "The writing contains pervasive structural errors, including fused sentences and poorly controlled clauses that hinder readability.",
+        "vocabulary": "Vocabulary is elementary, with frequent word-form errors like splitting words such as 'meaning full'.",
+        "phraseology": "Collocations and phrases show frequent inaccuracies, such as missing plural markers and awkward phrasing."
+      }
+    },
+    {
+      "tag": "worst_full_mae",
+      "essay_id": "6EF12F5838BA",
+      "prompt": "Afterschool homework club",
+      "score_band": "High",
+      "wc_actual": 440,
+      "human_sum_diff_6": 3,
+      "full_mae": 1.417,
+      "full_bias": -1.417,
+      "human_scores": {
+        "cohesion": 3.5,
+        "syntax": 4.0,
+        "vocabulary": 4.0,
+        "phraseology": 4.5,
+        "grammar": 4.0,
+        "conventions": 3.5
+      },
+      "full_scores": {
+        "cohesion": 3.0,
+        "syntax": 2.5,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 2.0
+      },
+      "names_only_scores": {
+        "cohesion": 2.5,
+        "syntax": 2.5,
+        "vocabulary": 2.0,
+        "phraseology": 2.0,
+        "grammar": 2.5,
+        "conventions": 2.0
+      },
+      "shuffled_scores": {
+        "cohesion": 3.0,
+        "syntax": 2.5,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 2.0
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "I think this is a good thing because some students may not understand their home work.",
+          "quote_exact": true,
+          "justification": "The essay uses basic cohesive devices like 'because' to connect ideas, but the overall organizational structure is repetitive."
+        },
+        "syntax": {
+          "quote": "Students can stay after when ever they want or when they feel like staying.",
+          "quote_exact": true,
+          "justification": "The writer attempts some compound and complex sentences, but run-on sentences and coordination errors occur frequently."
+        },
+        "vocabulary": {
+          "quote": "Students grades might go down and they'll fail the class and thats not good at all.",
+          "quote_exact": true,
+          "justification": "The vocabulary range is basic and repetitive, utilizing conversational phrases rather than precise academic terms."
+        },
+        "phraseology": {
+          "quote": "many other stuff they might not know",
+          "quote_exact": true,
+          "justification": "The essay relies heavily on informal lexical chunks like 'many other stuff' and 'really great idea' with limited variation."
+        },
+        "grammar": {
+          "quote": "kids who's grades are really down",
+          "quote_exact": true,
+          "justification": "Grammatical errors are frequent throughout the text, including pronoun confusion ('who's' instead of 'whose') and missing articles."
+        },
+        "conventions": {
+          "quote": "thats not good at all.",
+          "quote_exact": true,
+          "justification": "Punctuation errors are frequent, notably the pervasive lack of apostrophes in contractions like 'thats' and 'dont'."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "The text demonstrates a mix of simple and complex sentence structures, but contains run-on sentences and coordination issues.",
+        "vocabulary": "The vocabulary is largely basic and repetitive, utilizing words like 'really', 'stuff', and 'good' without much precision.",
+        "phraseology": "The writer relies on elementary phrasal patterns and colloquial expressions with noticeable repetition."
+      }
+    },
+    {
+      "tag": "worst_full_mae",
+      "essay_id": "A937D1CDF5E1",
+      "prompt": "Self-reliance",
+      "score_band": "Mid",
+      "wc_actual": 296,
+      "human_sum_diff_6": 0,
+      "full_mae": 1.417,
+      "full_bias": -1.417,
+      "human_scores": {
+        "cohesion": 3.0,
+        "syntax": 4.0,
+        "vocabulary": 3.0,
+        "phraseology": 3.0,
+        "grammar": 3.0,
+        "conventions": 3.0
+      },
+      "full_scores": {
+        "cohesion": 2.0,
+        "syntax": 1.5,
+        "vocabulary": 2.0,
+        "phraseology": 1.5,
+        "grammar": 1.5,
+        "conventions": 2.0
+      },
+      "names_only_scores": {
+        "cohesion": 2.0,
+        "syntax": 2.0,
+        "vocabulary": 2.0,
+        "phraseology": 2.0,
+        "grammar": 1.5,
+        "conventions": 2.0
+      },
+      "shuffled_scores": {
+        "cohesion": 2.0,
+        "syntax": 2.5,
+        "vocabulary": 2.0,
+        "phraseology": 2.0,
+        "grammar": 2.0,
+        "conventions": 2.0
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "If people don't know how to make their chose, then they can seek out for guidance or anyone.",
+          "quote_exact": true,
+          "justification": "The essay has a partially developed structure with basic cohesive devices that are often repetitive or awkward."
+        },
+        "syntax": {
+          "quote": "People are going to design mostly everyday.",
+          "quote_exact": true,
+          "justification": "There are pervasive errors in sentence formation and structure that obscure intended meanings throughout the text."
+        },
+        "vocabulary": {
+          "quote": "People are going to design mostly everyday.",
+          "quote_exact": true,
+          "justification": "Vocabulary usage is very limited and frequently misused, such as substituting 'design' and 'chose' for 'decide' and 'choice'."
+        },
+        "phraseology": {
+          "quote": "they can to make up their idea.",
+          "quote_exact": true,
+          "justification": "The text relies on awkward phrasal patterns and heavily misused lexical collocations."
+        },
+        "grammar": {
+          "quote": "In this situation they go to the new pizza place because their hungry.",
+          "quote_exact": true,
+          "justification": "Grammatical errors involving verb forms, pronouns, and parts of speech occur throughout the essay."
+        },
+        "conventions": {
+          "quote": "I think its a good idea for people to designed they can or not to do.",
+          "quote_exact": true,
+          "justification": "Errors in punctuation, such as missing apostrophes in contractions, and frequent spelling mistakes are quite distracting."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "The writer attempts varied sentence structures, but frequent errors in sentence formation hinder clarity.",
+        "vocabulary": "The vocabulary is narrow and repetitively misused with awkward word forms such as using design for decide.",
+        "phraseology": "There is a narrow range of phrases with frequent non-standard collocations and lexical errors."
+      }
+    },
+    {
+      "tag": "worst_full_mae",
+      "essay_id": "975CEE424F3B",
+      "prompt": "Controlling extracurricular involvement",
+      "score_band": "High",
+      "wc_actual": 367,
+      "human_sum_diff_6": 0,
+      "full_mae": 1.417,
+      "full_bias": -1.417,
+      "human_scores": {
+        "cohesion": 4.0,
+        "syntax": 4.0,
+        "vocabulary": 4.0,
+        "phraseology": 4.0,
+        "grammar": 4.0,
+        "conventions": 4.0
+      },
+      "full_scores": {
+        "cohesion": 2.5,
+        "syntax": 3.0,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 2.5
+      },
+      "names_only_scores": {
+        "cohesion": 2.5,
+        "syntax": 2.5,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 2.5
+      },
+      "shuffled_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 3.0,
+        "phraseology": 3.0,
+        "grammar": 3.0,
+        "conventions": 3.5
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "As a future employee I am still in high school and have to learn how to manage my time with homework, after school activities and work.",
+          "quote_exact": true,
+          "justification": "The text relies on heavy repetition of ideas and phrasing across paragraphs rather than smooth, varied transitional progression."
+        },
+        "syntax": {
+          "quote": "Although I am a student in high school , I will be responsible and learn how to manage my time with homework, after school activities and my job , I will learn how to properly manage my time.",
+          "quote_exact": true,
+          "justification": "While a mix of simple and complex structures is attempted, the sentence contains a comma splice and repetitive phrasing."
+        },
+        "vocabulary": {
+          "quote": "Work places expect employees to be responsible and hardworking and to have a good work ethic.",
+          "quote_exact": true,
+          "justification": "The vocabulary is repetitive and basic, offering a minimal range of terms to discuss workplace expectations."
+        },
+        "phraseology": {
+          "quote": "good work ethic",
+          "quote_exact": true,
+          "justification": "Standard collocations like good work ethic appear, but they are overused and lack variety or sophistication throughout the text."
+        },
+        "grammar": {
+          "quote": "As a future employee, I would be a responsible when things don't go as planned as scheduled",
+          "quote_exact": true,
+          "justification": "Grammatical errors such as an extraneous article before responsible and awkward phrasal constructions appear across the text."
+        },
+        "conventions": {
+          "quote": "if i want to get this job.",
+          "quote_exact": true,
+          "justification": "Issues with lowercase first-person pronouns and spacing before punctuation marks slightly distract from the writing."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "Simple, compound, and complex sentences are attempted, but the excerpt contains a run-on sentence error due to improper comma splicing.",
+        "vocabulary": "The vocabulary is minimally adequate for the topic with repetitive use of basic terms and occasional awkward word choices.",
+        "phraseology": "Basic phrases and collocations are evident, but they lack variety and show noticeable repetition."
+      }
+    },
+    {
+      "tag": "worst_full_mae",
+      "essay_id": "7B6211B17CAC",
+      "prompt": "Three-year high school program",
+      "score_band": "High",
+      "wc_actual": 511,
+      "human_sum_diff_6": 2,
+      "full_mae": 1.333,
+      "full_bias": -1.333,
+      "human_scores": {
+        "cohesion": 4.0,
+        "syntax": 4.0,
+        "vocabulary": 4.0,
+        "phraseology": 4.0,
+        "grammar": 3.5,
+        "conventions": 3.0
+      },
+      "full_scores": {
+        "cohesion": 3.0,
+        "syntax": 2.5,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.0,
+        "conventions": 2.0
+      },
+      "names_only_scores": {
+        "cohesion": 3.0,
+        "syntax": 2.5,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.0,
+        "conventions": 2.0
+      },
+      "shuffled_scores": {
+        "cohesion": 3.0,
+        "syntax": 2.5,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 2.0
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "First,a lot of students would like to have a job after school as a joby or to make some money to help themselves with college stuff",
+          "quote_exact": true,
+          "justification": "The essay uses basic transitional markers like First and Secondly, but the overall flow is somewhat mechanical and repetitive."
+        },
+        "syntax": {
+          "quote": "imagen being stressed out by too much school work",
+          "quote_exact": false,
+          "justification": "The writer attempts complex sentences, but structural awkwardness and run-on tendencies limit syntactic control."
+        },
+        "vocabulary": {
+          "quote": "In conlusion,I learned that too much schools work could stress you out and having you to fall into depression",
+          "quote_exact": true,
+          "justification": "Vocabulary is mostly basic and elementary, with occasional awkward word choices like 'joby' and spelling slips."
+        },
+        "phraseology": {
+          "quote": "stressed out by too much school work",
+          "quote_exact": true,
+          "justification": "Phrases are mostly functional and repetitive, featuring some natural collocations alongside awkward phrasing like 'college stuff'."
+        },
+        "grammar": {
+          "quote": "having their children getting graduated in 3 years from high school",
+          "quote_exact": false,
+          "justification": "There are frequent grammatical errors in verb forms, gerund usage, and subject-verb agreement throughout the essay."
+        },
+        "conventions": {
+          "quote": "First,a lot of students would like",
+          "quote_exact": true,
+          "justification": "Punctuation errors, such as missing spaces after commas and incorrect capitalization, are frequent and somewhat distracting."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "The text contains numerous run-on sentences and some structural confusion due to comma splices and semi-colon misuse.",
+        "vocabulary": "The vocabulary includes basic and sometimes incorrectly formed words like joby, showing limited control over precise lexical choices.",
+        "phraseology": "The essay demonstrates awkward phrasing and minor lexical misuse such as extraneous words in common idioms."
+      }
+    },
+    {
+      "tag": "worst_full_mae",
+      "essay_id": "3875FD41B005",
+      "prompt": "Individuality",
+      "score_band": "Mid",
+      "wc_actual": 747,
+      "human_sum_diff_6": 3,
+      "full_mae": 1.333,
+      "full_bias": -1.333,
+      "human_scores": {
+        "cohesion": 3.0,
+        "syntax": 2.5,
+        "vocabulary": 3.0,
+        "phraseology": 3.5,
+        "grammar": 2.5,
+        "conventions": 2.0
+      },
+      "full_scores": {
+        "cohesion": 1.5,
+        "syntax": 1.5,
+        "vocabulary": 2.0,
+        "phraseology": 1.5,
+        "grammar": 1.0,
+        "conventions": 1.0
+      },
+      "names_only_scores": {
+        "cohesion": 1.5,
+        "syntax": 1.5,
+        "vocabulary": 2.0,
+        "phraseology": 1.5,
+        "grammar": 1.5,
+        "conventions": 1.5
+      },
+      "shuffled_scores": {
+        "cohesion": 1.5,
+        "syntax": 1.5,
+        "vocabulary": 2.0,
+        "phraseology": 1.5,
+        "grammar": 1.5,
+        "conventions": 1.5
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "IM agree with the things tha emerson want to do with me to be inportant in this world, because we have to do something on this life, like you have to know how to live on this world with yourself and you have to know how to get a job to support you and you family,",
+          "quote_exact": true,
+          "justification": "The essay lacks proper sentence boundaries and paragraph breaks, relying on extremely long, run-on sentences strung together with repetitive conjunctions."
+        },
+        "syntax": {
+          "quote": "but first i have to take out the school i have to learned a lot of things from the things that i wanna do,",
+          "quote_exact": true,
+          "justification": "Pervasive comma splices and basic sentence structure errors undermine the syntax throughout the response."
+        },
+        "vocabulary": {
+          "quote": "i wanna get jos to halp my family",
+          "quote_exact": true,
+          "justification": "The vocabulary is very basic and elementary, with frequent spelling errors that border on non-standard word forms."
+        },
+        "phraseology": {
+          "quote": "take out the school",
+          "quote_exact": true,
+          "justification": "The essay uses unnatural phrasal combinations and incorrect lexical choices that obscure intended meanings."
+        },
+        "grammar": {
+          "quote": "Everyone have to learn something of this life cause, they have to be somethig on the world like every one have to learn haw to live with they self",
+          "quote_exact": true,
+          "justification": "Grammatical errors involving subject-verb agreement, pronoun usage, and verb tenses are present throughout the text."
+        },
+        "conventions": {
+          "quote": "contry you have to play oll the things like you have to pay all your bills",
+          "quote_exact": true,
+          "justification": "There is a severe lack of punctuation, capitalization, and correct spelling throughout the entire piece."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "The writer struggles with basic sentence boundaries, excessively stringing clauses together with coordinating conjunctions and commas.",
+        "vocabulary": "The vocabulary range is extremely narrow, relying heavily on basic, repetitive words with frequent spelling errors in lexical items.",
+        "phraseology": "The text demonstrates very limited control over standard English collocations and phrasal patterns, such as take out the school instead of drop out or finish school."
+      }
+    }
+  ],
+  "best_full_mae": [
+    {
+      "tag": "best_full_mae",
+      "essay_id": "A86D10110587",
+      "prompt": "Extended school day",
+      "score_band": "Low",
+      "wc_actual": 360,
+      "human_sum_diff_6": 3,
+      "full_mae": 0.083,
+      "full_bias": -0.083,
+      "human_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 3.0,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 2.5
+      },
+      "full_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 2.5
+      },
+      "names_only_scores": {
+        "cohesion": 2.5,
+        "syntax": 2.5,
+        "vocabulary": 2.0,
+        "phraseology": 2.0,
+        "grammar": 2.0,
+        "conventions": 2.0
+      },
+      "shuffled_scores": {
+        "cohesion": 3.0,
+        "syntax": 2.5,
+        "vocabulary": 3.0,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 2.5
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "One reason why the school board should add an extra hour is because",
+          "quote_exact": true,
+          "justification": "The writer uses basic transitional phrases like One reason and Another reason to organize the essay, though paragraph connections remain somewhat repetitive and mechanical."
+        },
+        "syntax": {
+          "quote": "A lot of students are not happy to stay after school to do all of these things.",
+          "quote_exact": true,
+          "justification": "Simple, compound, and complex structures are attempted, but the text exhibits noticeable sentence boundary and structure errors in longer clauses."
+        },
+        "vocabulary": {
+          "quote": "The percentage of passing will be higher while the percentage of failing is low.",
+          "quote_exact": true,
+          "justification": "The vocabulary is minimally adequate for the topic, relying on basic terms with limited precision and occasional awkwardness."
+        },
+        "phraseology": {
+          "quote": "make helpful choice",
+          "quote_exact": false,
+          "justification": "Phrasal choices show awkward collocations such as make helpful choice instead of make a helpful choice."
+        },
+        "grammar": {
+          "quote": "the students who needs more help or does not pay attention in class,could just pay attention",
+          "quote_exact": true,
+          "justification": "Frequent grammatical errors, particularly subject-verb agreement issues like students who needs, appear throughout the text."
+        },
+        "conventions": {
+          "quote": "board want's to add",
+          "quote_exact": true,
+          "justification": "Errors in punctuation and mechanics, such as the incorrect apostrophe in want's and lower-case i pronouns, are noticeable and distracting."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "The essay displays a mix of simple, compound, and complex sentences, but longer sentences frequently exhibit structural awkwardness and run-on tendencies.",
+        "vocabulary": "Vocabulary is minimally adequate for discussing the topic, but lacks precision and relies heavily on basic, recurring lexical items.",
+        "phraseology": "Phrasing tends to be colloquial and overly informal, with noticeable repetition and occasional unnatural word combinations."
+      }
+    },
+    {
+      "tag": "best_full_mae",
+      "essay_id": "0836140D6A63",
+      "prompt": "Controlling extracurricular involvement",
+      "score_band": "Mid",
+      "wc_actual": 596,
+      "human_sum_diff_6": 2,
+      "full_mae": 0.167,
+      "full_bias": -0.167,
+      "human_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 3.5,
+        "phraseology": 3.5,
+        "grammar": 3.0,
+        "conventions": 3.0
+      },
+      "full_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 3.0,
+        "phraseology": 3.0,
+        "grammar": 3.0,
+        "conventions": 3.0
+      },
+      "names_only_scores": {
+        "cohesion": 2.5,
+        "syntax": 3.0,
+        "vocabulary": 3.0,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 2.5
+      },
+      "shuffled_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.5,
+        "vocabulary": 3.5,
+        "phraseology": 3.0,
+        "grammar": 3.0,
+        "conventions": 3.0
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "I think I can be a good candidate for this job because I have the skills required to succeed on this job.",
+          "quote_exact": true,
+          "justification": "The essay uses repetitive transitional phrases and redundant sentences throughout the paragraphs."
+        },
+        "syntax": {
+          "quote": "By volunteering I've developed ways to persuate people to buy products and and to try newdifferent things that can help them.",
+          "quote_exact": true,
+          "justification": "A mix of simple and complex sentences is present, but some structures are overly repetitive or convoluted."
+        },
+        "vocabulary": {
+          "quote": "My communication skills , creativity and innovation skills are useful tools that help me succeed when performing a task.",
+          "quote_exact": true,
+          "justification": "The vocabulary is minimally adequate for the topic with frequent reuse of basic terms like 'skills', 'job', and 'good'."
+        },
+        "phraseology": {
+          "quote": "I take my work very serious and I know how to focus when performing a task.",
+          "quote_exact": true,
+          "justification": "Some standard collocations are used, but they are often repeated or marred by minor usage errors like 'very serious'."
+        },
+        "grammar": {
+          "quote": "Communication skills is one of the tools that helps me succeed when a situation comes.",
+          "quote_exact": true,
+          "justification": "There are noticeable grammatical errors such as subject-verb agreement issues (e.g., 'skills is')."
+        },
+        "conventions": {
+          "quote": "My communication skills , creativity and innovation skills are useful tools...",
+          "quote_exact": false,
+          "justification": "Punctuation errors such as spacing before commas and occasional spelling mistakes are present and somewhat distracting."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "The writer employs a mix of simple, compound, and complex sentences, though run-on structures and comma splices occasionally appear.",
+        "vocabulary": "An adequate vocabulary for the topic is present, featuring appropriate terms like creativity and innovation, although precision is sometimes lacking.",
+        "phraseology": "Phrases are generally understandable, but occasional spelling errors within lexical chunks and slight awkwardness show limited variety."
+      }
+    },
+    {
+      "tag": "best_full_mae",
+      "essay_id": "4BB857FA140D",
+      "prompt": "Impact of technology",
+      "score_band": "Low",
+      "wc_actual": 388,
+      "human_sum_diff_6": 3,
+      "full_mae": 0.167,
+      "full_bias": -0.167,
+      "human_scores": {
+        "cohesion": 2.5,
+        "syntax": 2.0,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.0,
+        "conventions": 2.0
+      },
+      "full_scores": {
+        "cohesion": 2.5,
+        "syntax": 2.0,
+        "vocabulary": 2.0,
+        "phraseology": 2.0,
+        "grammar": 2.0,
+        "conventions": 2.0
+      },
+      "names_only_scores": {
+        "cohesion": 2.0,
+        "syntax": 2.0,
+        "vocabulary": 2.0,
+        "phraseology": 1.5,
+        "grammar": 1.5,
+        "conventions": 2.0
+      },
+      "shuffled_scores": {
+        "cohesion": 2.0,
+        "syntax": 2.0,
+        "vocabulary": 2.0,
+        "phraseology": 2.0,
+        "grammar": 2.0,
+        "conventions": 2.5
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "Another reason is that technology helps us to communicate to another person like our families or friends if they are very far away even if they very close of us.",
+          "quote_exact": true,
+          "justification": "The writer uses basic transitional phrases like Another reason to connect ideas, but the overall organizational flow is repetitive and run-on."
+        },
+        "syntax": {
+          "quote": "One reason for technology is very important is that with out the technology we will no be able to search very important things.",
+          "quote_exact": true,
+          "justification": "Sentence structure problems are frequent, including awkward clause embedding and run-on coordinate structures."
+        },
+        "vocabulary": {
+          "quote": "Like if something happend to so placed that we know we will be able to know what happend.",
+          "quote_exact": true,
+          "justification": "The vocabulary range is quite narrow and basic, resulting in imprecise expression and misused words."
+        },
+        "phraseology": {
+          "quote": "payattection",
+          "quote_exact": true,
+          "justification": "There is a narrow range of conventional phrases with noticeable misuses and fused word boundaries."
+        },
+        "grammar": {
+          "quote": "Technology have a very important for our life.",
+          "quote_exact": true,
+          "justification": "Numerous grammatical errors, such as subject-verb agreement issues and incorrect prepositions, appear throughout the text."
+        },
+        "conventions": {
+          "quote": "imformation",
+          "quote_exact": true,
+          "justification": "Frequent spelling, punctuation, and capitalization errors are present and distracting to the reader."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "Sentence structures are frequently awkward, elementary, and marred by basic errors in sentence formation and clause integration.",
+        "vocabulary": "The vocabulary is restricted to basic, everyday terms with multiple misspelled words and misused parts of speech that distort meanings.",
+        "phraseology": "The writer employs a very narrow range of natural phrasal patterns, frequently misusing common collocations like 'on a proper way' instead of 'in a proper way'."
+      }
+    },
+    {
+      "tag": "best_full_mae",
+      "essay_id": "57F7737E4FD5",
+      "prompt": "Cell phones in classrooms",
+      "score_band": "Mid",
+      "wc_actual": 509,
+      "human_sum_diff_6": 2,
+      "full_mae": 0.167,
+      "full_bias": -0.167,
+      "human_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 3.0,
+        "phraseology": 3.5,
+        "grammar": 2.5,
+        "conventions": 3.0
+      },
+      "full_scores": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 3.0,
+        "phraseology": 2.5,
+        "grammar": 2.5,
+        "conventions": 3.0
+      },
+      "names_only_scores": {
+        "cohesion": 3.0,
+        "syntax": 2.5,
+        "vocabulary": 2.5,
+        "phraseology": 2.5,
+        "grammar": 2.0,
+        "conventions": 3.0
+      },
+      "shuffled_scores": {
+        "cohesion": 3.5,
+        "syntax": 3.0,
+        "vocabulary": 3.0,
+        "phraseology": 3.0,
+        "grammar": 3.0,
+        "conventions": 3.5
+      },
+      "full_evidence": {
+        "cohesion": {
+          "quote": "First, I like to use my cell phone in classroom because I can research for information.",
+          "quote_exact": true,
+          "justification": "The essay uses basic transitional markers like First and Second to sequence ideas, but the organizational flow relies on repetitive phrasing."
+        },
+        "syntax": {
+          "quote": "Searching on Internet it helps me to gather great information.",
+          "quote_exact": true,
+          "justification": "The writer attempts a mix of simple and complex sentences, though there are structural errors such as subject-verb redundancy."
+        },
+        "vocabulary": {
+          "quote": "Having a cell phone in School can be a great tool for students.",
+          "quote_exact": true,
+          "justification": "Vocabulary usage is minimally adequate for the topic with recurring basic terms and limited precision in word choice."
+        },
+        "phraseology": {
+          "quote": "make students life easier",
+          "quote_exact": true,
+          "justification": "Phrases are mostly functional and basic, occasionally showing awkward collocations or missing grammatical markers within lexical chunks."
+        },
+        "grammar": {
+          "quote": "students who wants to improve their skills",
+          "quote_exact": true,
+          "justification": "There are frequent grammatical errors, such as subject-verb agreement issues and missing articles."
+        },
+        "conventions": {
+          "quote": "some times she gets mad",
+          "quote_exact": true,
+          "justification": "Conventions show developing control, with occasional spacing errors like some times instead of sometimes and inconsistent capitalization."
+        }
+      },
+      "shuffled_evidence_sample": {
+        "syntax": "Simple, compound, and complex structures are present, but there are noticeable errors in sentence formation such as subject-verb redundancy.",
+        "vocabulary": "The vocabulary is adequate for the topic with some topic-related terms, but it lacks precision and includes unnatural word choices like 'good thinking'.",
+        "phraseology": "The writer uses recognizable phrases and collocations, but there are some awkward phrasal constructions and repetitions."
+      }
+    }
+  ]
+}

@@ -4,6 +4,7 @@ This folder defines **how we evaluate the LLM scorer, how we prove every claim s
 
 > **How the repo separates concerns:**
 > - `analysis/01_ellipse_data_audit.ipynb` — Train-only data exploration and code (`test.csv` sealed).
+> - `analysis/02_rq1_results_and_error_analysis.ipynb` — Executed RQ #1 experimental results, statistical proofs, inline figures, and qualitative error audit.
 > - `analysis/findings.md` — Verified dataset findings & paper critiques (source material for the **6-page technical report** and **10 slides**).
 > - `evaluation/README.md` *(this file)* — Statistical verification tests & remaining **To-Do list**.
 
@@ -68,21 +69,21 @@ All four statistical proofs work **together** on top of the **single Research Qu
 - [x] Complete train-only data audit (`analysis/01_ellipse_data_audit.ipynb`, `test.csv` sealed)
 - [x] Document verified dataset leaks, MFRM critique & paper audit in `analysis/findings.md`
 - [x] Survey Kaggle FB3 winning approaches in `model/README.md`
-- [ ] Encode `data/raw/ELL_Rubrics.docx` into clean machine-readable `rubric/ellipse_rubric.json` (fixing spacing typos: `inappropriatenes s`, `inappropri ately`, `capitalizatio n`)
+- [x] Encode `data/raw/ELL_Rubrics.docx` into clean machine-readable `rubric/ellipse_rubric.json` via `scripts/build_rubric.py`
 
-### Phase B — Experimental Lock & Pre-Registration *(Commit BEFORE Running Experiments!)*
-- [ ] Wait for / incorporate Dr. Mohamed's reply on open questions (OpenRouter offline enrichment, external data, dataset split & test subset size)
-- [ ] Pick **ONE** Research Question from the 5 challenge options
-- [ ] Lock held-out **stratified evaluation split** from `test.csv` (stratified by prompt & Low/Mid/High score band, fixed seed)
-- [ ] Write and **Git-commit `PREREGISTRATION.md`** (RQ, hypotheses, model/temperature/granularity, prompt templates, primary/secondary metrics, statistical tests, sample size) **before generating any experimental results**
+### Phase B — Experimental Lock & Pre-Registration *(Committed BEFORE Experiments!)*
+- [x] Incorporate Dr. Mohamed's reply (free tiers only, published split + justified reproducible subset, explicit shuffled rubric definition)
+- [x] Pick **ONE** Research Question (**RQ #1: Rubric-Aware Prompting**)
+- [x] Lock held-out **stratified evaluation split** from `test.csv` (`N = 200`, `seed = 42`, `sha256 = b7e5c86d61b5` in `evaluation/data_split.py`)
+- [x] Write and **Git-commit `PREREGISTRATION.md`** (`63c3394`) strictly before generating any experimental results
 
 ### Phase C — Implementation & Experiments
-- [ ] Implement reproducible floor baselines (Training Mean + Word-Count / TF-IDF Ridge) on the locked test split
-- [ ] Implement structured JSON LLM scorer (`score`, `confidence`, `verbatim quote` per criterion, preserving `\n\n`, no truncation) with raw response caching
-- [ ] Run all pre-registered experimental conditions + repeated runs (`k = 3–5`) for stability
-- [ ] Build human-variation grouping script (`scripts/tag_human_variation.py`) tagging essays across multiple disagreement & severity metrics ($L_1$, $L_2$/RMSE, $L_\infty$ max clash, `rater_harshness_gap`, `rater_pair_bias`, `trait_spread`) into 4 tiers (`0_Exact_Agreement` → `3_High_Variation`) for post-hoc `test.csv` error attribution + a `train`-only multi-LLM error-count / justification agreement probe
-- [ ] Run **all 4 statistical proofs** + diagnostic audits (Length bias, PII placeholder check, Low/Mid/High bands, demographic slices, quote faithfulness)
-- [ ] Build one-command reproduction script (`reproduce.py`) verifying all tables & figures from cached/live outputs
+- [x] Implement reproducible floor baselines (Mean, Word-Count Ridge, TF-IDF Ridge) & dual human ceiling (`evaluation/run_experiment.py`)
+- [x] Implement structured JSON LLM scorer (`model/schemas.py`, `utils/text_utils.py`, `model/scorer.py`) with verbatim quotes & disk caching
+- [x] Run all pre-registered experimental conditions (`600/600` primary `N = 200` + `450/450` stability `n = 50, k = 3` = `1,050/1,050` cached)
+- [x] Run **statistical proofs** (`H1/H2/H3`, Paired Bootstrap `10,000`, Wilcoxon + Holm + rank-biserial $r$) + diagnostic audits (Halo/MTMM, Rater-Harshness, 4-Tier Variation, Score Bands, Length/PII bias, Quote Faithfulness & Case Studies) in `evaluation/analyze_results.py`
+- [x] Build publication figures (`utils/results_viz.py`) and one-command offline reproduction (`reproduce.py`)
+- [ ] Run lightweight single-criterion perturbation check (`evaluation/perturbation_test.py`)
 
 ### Phase D — Live Demo & Final Deliverables (Due: Sun 13 Dec 2026, 23:59 Cairo)
 - [ ] Build & stress-test live interview demo (hardened against blank, `'?'`, keyboard smash, non-English Spanish/Arabic, prompt-copy, and single-criterion modified essays)
