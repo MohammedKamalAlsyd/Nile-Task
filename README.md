@@ -8,7 +8,6 @@ Controlled research investigation of AI-based analytic essay scoring against the
 .
 ├── analysis/
 │   ├── 01_ellipse_data_audit.ipynb  # Executed train-only audit, test.csv sealed (19 cells, 4 figures)
-│   ├── ellipsis_raw_audit.xlsx      # Color-highlighted raw CSV anomaly workbook
 │   └── findings.md                  # Verified findings & paper critiques (for report & slides)
 ├── data/
 │   ├── README.md                    # Dataset provenance, schema & benchmarks

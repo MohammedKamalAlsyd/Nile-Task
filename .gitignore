@@ -5,8 +5,10 @@ data/*
 !data/.gitkeep
 !data/README.md
 
-# Take-home brief PDF (keep private / out of public repo)
+# Take-home brief PDF & personal study notes/exports (keep local, out of Git)
 One-Week Technical Challenge*.pdf
+analysis/*.pdf
+analysis/*.xlsx
 
 # =============================================================================
 # Secrets & Environment Variables

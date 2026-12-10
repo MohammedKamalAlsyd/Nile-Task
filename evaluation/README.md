@@ -3,7 +3,7 @@
 This folder defines **how we evaluate the LLM scorer, how we prove every claim statistically**, and the **end-to-end project To-Do list** up to final submission (Sunday 13 Dec 2026, 23:59 Cairo time).
 
 > **How the repo separates concerns:**
-> - `analysis/01_ellipse_data_audit.ipynb` & `analysis/ellipsis_raw_audit.xlsx` — Raw & final data exploration and code.
+> - `analysis/01_ellipse_data_audit.ipynb` — Train-only data exploration and code (`test.csv` sealed).
 > - `analysis/findings.md` — Verified dataset findings & paper critiques (source material for the **6-page technical report** and **10 slides**).
 > - `evaluation/README.md` *(this file)* — Statistical verification tests & remaining **To-Do list**.
 
@@ -65,7 +65,7 @@ All four statistical proofs work **together** on top of the **single Research Qu
 
 ### Phase A — Data & Rubric Setup
 - [x] Download ELLIPSE corpus flat into `data/raw/` via `scripts/download_data.py`
-- [x] Complete raw & final data audit (`analysis/01_ellipse_data_audit.ipynb`, `analysis/ellipsis_raw_audit.xlsx`)
+- [x] Complete train-only data audit (`analysis/01_ellipse_data_audit.ipynb`, `test.csv` sealed)
 - [x] Document verified dataset leaks, MFRM critique & paper audit in `analysis/findings.md`
 - [x] Survey Kaggle FB3 winning approaches in `model/README.md`
 - [ ] Encode `data/raw/ELL_Rubrics.docx` into clean machine-readable `rubric/ellipse_rubric.json` (fixing spacing typos: `inappropriatenes s`, `inappropri ately`, `capitalizatio n`)
