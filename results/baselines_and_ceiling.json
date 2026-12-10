@@ -1,0 +1,90 @@
+{
+  "n_test_subset": 200,
+  "seed": 42,
+  "subset_sha256": "b7e5c86d61b5",
+  "score_band_counts": {
+    "Mid": 148,
+    "High": 33,
+    "Low": 19
+  },
+  "unique_prompts_covered": 39,
+  "metrics": {
+    "cohesion": {
+      "mean_qwk": 0.0,
+      "mean_mae": 0.4925,
+      "wc_qwk": -0.004857737682165242,
+      "wc_mae": 0.51,
+      "tfidf_qwk": 0.33766233766233766,
+      "tfidf_mae": 0.4125,
+      "human_subset_qwk": 0.5211124925173827,
+      "human_subset_mae": 0.48,
+      "paper_table1_kappa": 0.562
+    },
+    "syntax": {
+      "mean_qwk": 0.0,
+      "mean_mae": 0.4525,
+      "wc_qwk": -0.029266688589279832,
+      "wc_mae": 0.4625,
+      "tfidf_qwk": 0.30228551739979326,
+      "tfidf_mae": 0.4025,
+      "human_subset_qwk": 0.5265348595213319,
+      "human_subset_mae": 0.435,
+      "paper_table1_kappa": 0.559
+    },
+    "vocabulary": {
+      "mean_qwk": 0.0,
+      "mean_mae": 0.415,
+      "wc_qwk": 0.10769230769230764,
+      "wc_mae": 0.4275,
+      "tfidf_qwk": 0.4352617079889808,
+      "tfidf_mae": 0.32,
+      "human_subset_qwk": 0.4892936253999507,
+      "human_subset_mae": 0.395,
+      "paper_table1_kappa": 0.518
+    },
+    "phraseology": {
+      "mean_qwk": 0.0,
+      "mean_mae": 0.505,
+      "wc_qwk": -0.005840363400389403,
+      "wc_mae": 0.4975,
+      "tfidf_qwk": 0.40419193531226727,
+      "tfidf_mae": 0.4,
+      "human_subset_qwk": 0.4123408423114594,
+      "human_subset_mae": 0.58,
+      "paper_table1_kappa": 0.561
+    },
+    "grammar": {
+      "mean_qwk": 0.0,
+      "mean_mae": 0.5175,
+      "wc_qwk": -0.018579365553497817,
+      "wc_mae": 0.5225,
+      "tfidf_qwk": 0.36128644424406375,
+      "tfidf_mae": 0.4275,
+      "human_subset_qwk": 0.5064557352487551,
+      "human_subset_mae": 0.52,
+      "paper_table1_kappa": 0.593
+    },
+    "conventions": {
+      "mean_qwk": 0.0,
+      "mean_mae": 0.52,
+      "wc_qwk": -0.024973985431841816,
+      "wc_mae": 0.525,
+      "tfidf_qwk": 0.3213296398891967,
+      "tfidf_mae": 0.445,
+      "human_subset_qwk": 0.6107118412046544,
+      "human_subset_mae": 0.445,
+      "paper_table1_kappa": 0.58
+    },
+    "macro": {
+      "mean_qwk": 0.0,
+      "mean_mae": 0.48375000000000007,
+      "wc_qwk": 0.004029027839188922,
+      "wc_mae": 0.4908333333333333,
+      "tfidf_qwk": 0.36033626374943983,
+      "tfidf_mae": 0.40125000000000005,
+      "human_subset_qwk": 0.5110748993672557,
+      "human_subset_mae": 0.47583333333333333,
+      "paper_table1_kappa": 0.5621666666666667
+    }
+  }
+}

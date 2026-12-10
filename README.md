@@ -13,7 +13,9 @@ Controlled research investigation of AI-based analytic essay scoring against the
 │   ├── README.md                    # Dataset provenance, schema & benchmarks
 │   └── raw/                         # Downloaded corpus CSVs & rubric (gitignored)
 ├── evaluation/
-│   └── README.md                    # Statistical proof protocols & master project To-Do list
+│   ├── README.md                    # Statistical proof protocols & master project To-Do list
+│   ├── data_split.py                # Deterministic stratified N=200 split & clean raw-rater lookup
+│   └── run_experiment.py            # Floor baselines, human ceiling & resumable Gemini runner
 ├── model/
 │   ├── README.md                    # Scorer architecture & Kaggle FB3 benchmark notes
 │   ├── schemas.py                   # Pydantic JSON schemas & shared RQ #1 constants
