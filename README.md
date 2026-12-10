@@ -6,16 +6,26 @@ Controlled research investigation of AI-based analytic essay scoring against the
 
 ```text
 .
+├── analysis/
+│   ├── 01_ellipse_data_audit.ipynb  # Executed train-only audit, test.csv sealed (18 cells, 4 figures)
+│   ├── ellipsis_raw_audit.xlsx      # Color-highlighted raw CSV anomaly workbook
+│   └── findings.md                  # Verified findings & paper critiques (for report & slides)
 ├── data/
-│   ├── README.md           # Dataset provenance & attribution
-│   └── raw/                # Downloaded corpus CSVs & rubric (gitignored)
+│   ├── README.md                    # Dataset provenance, schema & benchmarks
+│   └── raw/                         # Downloaded corpus CSVs & rubric (gitignored)
+├── evaluation/
+│   └── README.md                    # Statistical proof protocols & master project To-Do list
+├── model/
+│   └── README.md                    # Kaggle FB3 winning solutions & modeling notes
 ├── scripts/
-│   └── download_data.py    # Downloads & extracts ELLIPSE corpus + rubric
-├── .env.example            # Template for API keys (copy to .env)
+│   └── download_data.py             # Downloads & extracts ELLIPSE corpus + rubric
+├── utils/
+│   └── viz.py                       # Reusable plotting & BeautifulTable helpers
+├── .env.example                     # Template for API keys (copy to .env)
 ├── .gitignore
 ├── .python-version
-├── pyproject.toml          # Project dependencies (managed with uv)
-├── uv.lock                 # Locked dependency versions for reproducibility
+├── pyproject.toml                   # Project dependencies (managed with uv)
+├── uv.lock                          # Locked dependency versions for reproducibility
 └── README.md
 ```
 

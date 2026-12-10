@@ -10,7 +10,7 @@ This folder holds our modeling notes, baselines, and scorer implementations. Bef
 |---|---|---|
 | **Data** | `train.csv` (3,911 essays, 60% of ELLIPSE); no `prompt` or demographic columns provided | Full GitHub ELLIPSE (`3,911` train + `2,571` test + raw raters + `ELL_Rubrics.docx`) |
 | **Targets** | Same 6 analytic criteria (`1.0–5.0`, step `0.5`) | Same 6 analytic criteria (`1.0–5.0`) |
-| **Primary Metric** | **MCRMSE** (Mean Columnwise RMSE); 1st place achieved **~`0.433`** Private LB | **QWK** (primary) + **MAE** (secondary), bounded by mean baseline & human ceiling (`QWK ~0.47–0.52`; supervised DeBERTa benchmarks reach `QWK ~0.72`) |
+| **Primary Metric** | **MCRMSE** (Mean Columnwise RMSE); 1st place achieved **~`0.433`** Private LB | **QWK** (primary) + **MAE** (secondary), bounded by mean baseline & human ceiling (`train` human `QWK ~0.49–0.54`; supervised DeBERTa benchmarks reach `QWK ~0.72`) |
 | **Required Output** | 6 numeric predictions only (pure black-box regression) | JSON rubric-grounded `(score, confidence, verbatim quote)` per criterion + live demo on modified essays |
 
 > **Citation note (Challenge Rules):** If we reuse any Kaggle trick (e.g., `MultilabelStratifiedKFold`, newline preservation, or SVR/Ridge stacking), we will cite the originating solution/discussion explicitly.
@@ -40,7 +40,7 @@ This folder holds our modeling notes, baselines, and scorer implementations. Bef
 - **Training Stabilizers Common Across Top Solutions:**
   - **LLRD (Layer-wise Learning Rate Decay):** Smaller learning rates on early layers to prevent catastrophic forgetting on small `N = 3,911`.
   - **AWP (Adversarial Weight Perturbation):** Injects adversarial weight noise during training to improve generalization and prevent overfitting to noisy human labels.
-  - **Extended sequence length (`max_len > 512`):** Essays reach ~1,274 words (~1,500+ tokens); truncating at 512 cuts off conclusions and degrades `Cohesion` and `Overall` judgment.
+  - **Extended sequence length (`max_len > 512`):** Train essays reach `1,260` words (`~1,500+` tokens); truncating at 512 cuts off conclusions and degrades `Cohesion` and `Overall` judgment.
 
 ---
 
@@ -53,22 +53,22 @@ This folder holds our modeling notes, baselines, and scorer implementations. Bef
 3. **Topic Reconstruction via `BERTopic`:**
    - Kaggle withheld the `prompt` column, so top teams used `BERTopic` to cluster essays into latent prompts for stratified CV. *(Advantage for us: the GitHub ELLIPSE release includes the exact 44 `prompt` labels!)*
 4. **Joint 6-Target Learning Beat 6 Separate Models (for Encoders):**
-   - Because human scores correlate heavily (`r = 0.63–0.73`), predicting all 6 traits simultaneously let models share representation signal—an interesting contrast to **RQ #2** (*one LLM call for all 6 criteria vs. six separate LLM scorers*).
+   - Because human scores correlate heavily (`r = 0.64–0.74` on `train.csv`), predicting all 6 traits simultaneously let models share representation signal—an interesting contrast to **RQ #2** (*one LLM call for all 6 criteria vs. six separate LLM scorers*).
 5. **Post-Processing Rounding Trap (MCRMSE vs. QWK):**
    - Rounding predictions to `0.5` steps **hurt MCRMSE** (continuous expected values minimize squared error). However, for **QWK** (our primary metric!), mapping/rounding predictions cleanly onto the discrete `0.5` ordinal grid is required—so Kaggle's no-rounding rule does **not** carry over blindly to QWK.
 6. **Public-to-Private LB Shakeup & Noise Floor:**
-   - Because human labels have high irreducible rater noise (`MAE ~0.45–0.52`, `13` MFRM rater severity strata), chasing tiny `0.001` public-LB gains led to overfitting—trusting clean CV and keeping models well-regularized won on Private LB.
+   - Because human labels have high irreducible rater noise (`train` `MAE ~0.44–0.54`, `13` MFRM rater severity strata), chasing tiny `0.001` public-LB gains led to overfitting—trusting clean CV and keeping models well-regularized won on Private LB.
 
 ---
 
 ## 5. Planned Takeaways for Our Modeling & Experimental Design `[Planned]`
 
 - **Baselines (Step 3):**
-  1. Required simple floor: **Training-mean predictor** (`QWK = 0.000`, `MAE ~0.44–0.52`).
+  1. Required simple floor: **Training-mean predictor** (`QWK = 0.000`, `train` 5-fold CV `MAE ~0.45–0.55`).
   2. Optional interpretable reference baseline: **Ridge regression** on TF-IDF / text-length features (fast, zero GPU, inspired by Kaggle linear baselines).
 - **LLM Scorer Design (Step 4):**
   - Preserve **exact paragraph breaks (`\n\n`)** and **never truncate** essays (max ~1,300 words easily fits inside any modern LLM context window).
   - Pre-register output granularity (`1–5` integer vs. `0.5` increments) and how repeated runs aggregate before QWK discretization.
-  - Note the **halo / cross-trait trade-off** from Kaggle (joint prediction leverages `r = 0.63–0.73`, whereas independent calls test true criterion separation—directly relevant to RQ #2!).
+  - Note the **halo / cross-trait trade-off** from Kaggle (joint prediction leverages `r = 0.64–0.74`, whereas independent calls test true criterion separation—directly relevant to RQ #2!).
 - **If Choosing RQ #5 (Small Fine-Tuned Model / LoRA 1–3B):**
   - Apply Kaggle's small-data guardrails: `MultilabelStratifiedKFold`, strong regularization (LoRA dropout / LLRD / weight decay), full sequence length (`≥ 1,536` tokens), and strict evaluation on held-out `test.csv`.
