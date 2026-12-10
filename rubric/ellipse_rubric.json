@@ -1,0 +1,165 @@
+{
+  "metadata": {
+    "name": "ELLIPSE English Proficiency Scoring Rubric",
+    "source_file": "data/raw/ELL_Rubrics.docx",
+    "citation": "Crossley, S. A., Tian, Y., Baffour, P., Franklin, A., Kim, Y., Morris, W., Benner, B., Picou, A., & Boser, U. (2023). Measuring second language proficiency using the ELLIPSE Corpus. International Journal of Learner Corpus Research, 9(2), 248-269.",
+    "scale_min": 1.0,
+    "scale_max": 5.0,
+    "rubric_defined_bands": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "target_score_increment": 0.5,
+    "analytic_criteria_order": [
+      "cohesion",
+      "syntax",
+      "vocabulary",
+      "phraseology",
+      "grammar",
+      "conventions"
+    ],
+    "normalization_fixes": [
+      "capitalizatio n -> capitalization",
+      "inappropri ately -> inappropriately",
+      "and /or -> and/or",
+      "collapsed internal DOCX linebreaks and double spaces"
+    ]
+  },
+  "analytic_criteria": {
+    "cohesion": {
+      "display_name": "Cohesion",
+      "bands": {
+        "5": "Text organization consistently well controlled using a variety of effective linguistic features such as reference and transitional words and phrases to connect ideas across sentences and paragraphs; appropriate overlap of ideas.",
+        "4": "Organization generally well controlled; a range of cohesive devices used appropriately such as reference and transitional words and phrases to connect ideas; generally appropriate overlap of ideas",
+        "3": "Organization generally controlled; cohesive devices used but limited in type; Some repetitive, mechanical, or faulty use of cohesion use within and/or between sentences and paragraphs.",
+        "2": "Organization only partially developed with a lack of logical sequencing of ideas; some basic cohesive devices used but with inaccuracy or repetition.",
+        "1": "No clear control of organization; cohesive devices not present or unsuccessfully used; presentation of ideas unclear."
+      },
+      "descriptor_word_counts": {
+        "5": 31,
+        "4": 27,
+        "3": 25,
+        "2": 22,
+        "1": 16
+      }
+    },
+    "syntax": {
+      "display_name": "Syntax",
+      "bands": {
+        "5": "Flexible and effective use of a full range of syntactic structures including simple, compound, and complex sentences; There may be rare minor and negligible errors in sentence formation.",
+        "4": "Appropriate use of a variety of syntactic structures, such as simple, compound, and complex sentences; occasional errors or inappropriateness in sentence formation.",
+        "3": "Simple, compound, and complex syntactic structures present although the range may be limited; some apparent errors in sentence formation, especially in more complex sentences.",
+        "2": "Some sentence variation used; many sentence structure problems.",
+        "1": "Pervasive and basic errors in sentence structure and word order that cause confusion; basic sentences errors common."
+      },
+      "descriptor_word_counts": {
+        "5": 28,
+        "4": 22,
+        "3": 24,
+        "2": 8,
+        "1": 17
+      }
+    },
+    "vocabulary": {
+      "display_name": "Vocabulary",
+      "bands": {
+        "5": "Wide range of vocabulary flexibly and effectively used to convey precise meanings; skillful use of topic-related terms and less common words; rare negligible inaccuracies in word use.",
+        "4": "Sufficient range of vocabulary to allow flexibility and precision; appropriate use of topic-related terms and less common lexical items",
+        "3": "Minimally adequate range of vocabulary for the topic; no precise use of subtle word meanings; topic related terms only used occasionally; attempts to use less common vocabulary but with some inaccuracy",
+        "2": "Narrow range of vocabulary to convey basic and elementary meaning; topic related terms used inappropriately; errors in word formation and word choice that may distort meanings",
+        "1": "Limited vocabulary often inappropriately used; limited control of word choice and word forms; little attempt to use topic-related terms"
+      },
+      "descriptor_word_counts": {
+        "5": 27,
+        "4": 19,
+        "3": 31,
+        "2": 26,
+        "1": 19
+      }
+    },
+    "phraseology": {
+      "display_name": "Phraseology",
+      "bands": {
+        "5": "Flexible and effective use of a variety of phrases, such as idioms, collocations, and lexical bundles, to convey precise and subtle meanings; rare minor inaccuracies that are negligible.",
+        "4": "Appropriate use of a variety of phrases, such as idioms, collocations, and lexical bundles; occasional inaccuracies and colloquialisms.",
+        "3": "Evident use of phrases such as idioms, collocations, and lexical bundles but without much variety; some noticeable repetitions and misuses.",
+        "2": "Narrow range of phrases, such as collocations and lexical bundles, used to convey basic and elementary meaning; many repetitions and/or misuses of phrases.",
+        "1": "Memorized chunks of language, or simple phrasal patterns predominate; many repetitions and misuses of phrases."
+      },
+      "descriptor_word_counts": {
+        "5": 28,
+        "4": 18,
+        "3": 20,
+        "2": 23,
+        "1": 15
+      }
+    },
+    "grammar": {
+      "display_name": "Grammar",
+      "bands": {
+        "5": "Command of grammar and usage with few or no errors.",
+        "4": "Minimal errors in grammar and usage.",
+        "3": "Some errors in grammar and usage.",
+        "2": "Many errors in grammar and usage.",
+        "1": "Errors in grammar and usage throughout."
+      },
+      "descriptor_word_counts": {
+        "5": 10,
+        "4": 6,
+        "3": 6,
+        "2": 6,
+        "1": 6
+      }
+    },
+    "conventions": {
+      "display_name": "Conventions",
+      "bands": {
+        "5": "Consistent use of appropriate conventions to convey meaning; spelling, capitalization, and punctuation errors nonexistent or negligible.",
+        "4": "Generally consistent use of appropriate conventions to convey meaning; spelling, capitalization, and punctuation errors few and not distracting.",
+        "3": "Developing use of conventions to convey meaning; errors in spelling, capitalization, and punctuation that are sometimes distracting.",
+        "2": "Variable use of conventions; spelling, capitalization, and punctuation errors frequent and distracting.",
+        "1": "Minimal use of conventions; spelling, capitalization, and punctuation errors throughout."
+      },
+      "descriptor_word_counts": {
+        "5": 16,
+        "4": 18,
+        "3": 17,
+        "2": 12,
+        "1": 10
+      }
+    }
+  },
+  "holistic_criterion": {
+    "overall": {
+      "display_name": "Overall",
+      "bands": {
+        "5": "Native-like facility in the use of language with syntactic variety, Appropriate word choice and phrases; well-controlled text organization; precise use of grammar and conventions; rare language inaccuracies that do not impede communication.",
+        "4": "Facility in the use of language with syntactic variety and range of words and phrases; controlled organization; accuracy in grammar and conventions; occasional language inaccuracies that rarely impede communication.",
+        "3": "Facility limited to the use of common structures and generic vocabulary; organization generally controlled although connection sometimes absent or unsuccessful; errors in grammar and syntax and usage. Communication is impeded by language inaccuracies in some cases.",
+        "2": "Inconsistent facility in sentence formation, word choice, and mechanics; organization partially developed but may be missing or unsuccessful. Communication impeded in many instances by language inaccuracies.",
+        "1": "A limited range of familiar words or phrases loosely strung together; frequent errors in grammar (including syntax) and usage. Communication impeded in most cases by language inaccuracies."
+      },
+      "descriptor_word_counts": {
+        "5": 32,
+        "4": 29,
+        "3": 36,
+        "2": 26,
+        "1": 27
+      }
+    }
+  },
+  "shuffled_rubric_derangement": {
+    "description": "Deterministic 1-to-1 cross-criterion bijection mapping each criterion name to a conceptually distant criterion's 1-5 descriptors. Preserves exact prompt length, academic wording, JSON schema, and 1->5 polarity while breaking semantic alignment between criterion name and rubric text.",
+    "target_to_source": {
+      "cohesion": "conventions",
+      "conventions": "phraseology",
+      "phraseology": "grammar",
+      "grammar": "cohesion",
+      "syntax": "vocabulary",
+      "vocabulary": "syntax"
+    }
+  }
+}

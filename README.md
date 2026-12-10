@@ -7,7 +7,7 @@ Controlled research investigation of AI-based analytic essay scoring against the
 ```text
 .
 ├── analysis/
-│   ├── 01_ellipse_data_audit.ipynb  # Executed train-only audit, test.csv sealed (18 cells, 4 figures)
+│   ├── 01_ellipse_data_audit.ipynb  # Executed train-only audit, test.csv sealed (19 cells, 4 figures)
 │   ├── ellipsis_raw_audit.xlsx      # Color-highlighted raw CSV anomaly workbook
 │   └── findings.md                  # Verified findings & paper critiques (for report & slides)
 ├── data/
@@ -17,10 +17,14 @@ Controlled research investigation of AI-based analytic essay scoring against the
 │   └── README.md                    # Statistical proof protocols & master project To-Do list
 ├── model/
 │   └── README.md                    # Kaggle FB3 winning solutions & modeling notes
+├── rubric/
+│   └── ellipse_rubric.json          # Clean JSON rubric + deterministic RQ #1 shuffled map
 ├── scripts/
-│   └── download_data.py             # Downloads & extracts ELLIPSE corpus + rubric
+│   ├── download_data.py             # Downloads & extracts ELLIPSE corpus + rubric
+│   └── build_rubric.py              # Parses ELL_Rubrics.docx into rubric/ellipse_rubric.json
 ├── utils/
 │   └── viz.py                       # Reusable plotting & BeautifulTable helpers
+├── PREREGISTRATION.md               # Pre-registered RQ #1 hypotheses, design & refutation rules
 ├── .env.example                     # Template for API keys (copy to .env)
 ├── .gitignore
 ├── .python-version
