@@ -87,6 +87,9 @@ Living log of verified data-quality issues, creation-pipeline leaks, and statist
 
 ---
 
-## 5. Additional Findings (To Be Added Post-Preregistration / During Experiments)
+## 5. Held-Out Test Confirmation (`N = 200`, Post-Preregistration)
 
-- *(Held-out `test.csv` human ceiling, floor baselines, and post-hoc LLM error attribution will be logged here strictly after `PREREGISTRATION.md` is committed.)*
+- **Dual human ceiling on locked `N = 200` (`seed = 42`, `sha256 = b7e5c86d61b5`):** `Rater_1` vs. `Rater_2` `Macro QWK = 0.511`, `Macro MAE = 0.476` (vs. Paper Table 1 `Macro κ = 0.562`); floor baselines: Mean `QWK = 0.000 / MAE = 0.484`, Word-Count Ridge `QWK = 0.004`, TF-IDF Ridge `QWK = 0.360 / MAE = 0.401`.
+- **Direct test-set confirmation of our MFRM critique:** Out-of-sample human rater harshness (computed strictly from `train.csv`) correlates significantly with held-out LLM signed residuals (`LLM − Human`) across all three conditions (`Full`: `Spearman ρ = +0.338, p = 9.54 × 10⁻⁷`; `Names-Only`: `ρ = +0.391, p = 9.94 × 10⁻⁹`; `Shuffled`: `ρ = +0.295, p = 2.17 × 10⁻⁵`).
+- **Hidden PII-tag penalty confirmed:** Despite System Rule #5 instructing the LLM to ignore redaction tokens, `test` essays containing PII placeholders (`n = 23` vs. `n = 177` clean) receive a statistically significant extra `-0.21` penalty on `Conventions` (`Full p = 0.042`, `Names-Only p = 0.046`, `Shuffled p = 0.017`) while `Vocabulary` (`p = 0.56–0.89`) and essay length (`ρ = -0.044, p = 0.54`) show zero bias.
+- *(Full experimental proofs, figures, and qualitative quote audits are documented in `analysis/02_rq1_results_and_error_analysis.ipynb` and `report/technical_report.pdf`.)*

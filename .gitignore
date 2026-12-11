@@ -11,6 +11,20 @@ analysis/*.pdf
 analysis/*.xlsx
 results/smoke_cache/
 
+# LaTeX build artifacts (keep .tex, .bib, and final .pdf)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
 # =============================================================================
 # Secrets & Environment Variables
 # =============================================================================

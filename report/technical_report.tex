@@ -1,0 +1,436 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.56in,top=0.55in,bottom=0.54in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}
+\usepackage[scaled=0.92]{helvet}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage[table]{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{float}
+\usepackage{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[nobottomtitles*]{titlesec}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+
+% --- Color Palette (calm academic navy + clean neutral slate) ---
+\definecolor{navy}{RGB}{20,62,107}
+\definecolor{accent}{RGB}{28,100,178}
+\definecolor{tintbg}{RGB}{241,246,253}
+\definecolor{warmbg}{RGB}{252,249,242}
+\definecolor{slatebg}{RGB}{245,247,250}
+\definecolor{bordercol}{RGB}{198,214,232}
+\definecolor{warmborder}{RGB}{224,200,145}
+\definecolor{muted}{RGB}{92,102,116}
+\definecolor{greenaccent}{RGB}{22,121,74}
+\definecolor{amberaccent}{RGB}{176,102,16}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accent,
+  citecolor=accent,
+  urlcolor=accent,
+  pdftitle={Does Rubric-Aware Prompting Improve Criterion-Level LLM Essay Scoring?},
+  pdfauthor={Mohammed Kamal}
+}
+
+% --- Clean Single-Column Typography ---
+\linespread{1.03}
+\setlength{\parskip}{2.8pt}
+\setlength{\parindent}{0pt}
+\setlength{\textfloatsep}{5.5pt plus 2pt minus 2pt}
+\setlength{\intextsep}{5.5pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{2.5pt}
+\setlength{\belowcaptionskip}{1.5pt}
+
+% --- Numbered Reference List Styling ([1]..[9] with clean hanging indent) ---
+\renewcommand{\bibnumfmt}[1]{\textbf{\color{navy}[#1]}}
+\setlength{\bibsep}{2.0pt}
+
+% --- Section Styling ---
+\renewcommand{\bottomtitlespace}{0.10\textheight}
+\titleformat{\section}
+  {\sffamily\large\bfseries\color{navy}}
+  {\thesection.}{0.45em}{}[\vspace{-0.35em}\color{bordercol}\rule{\linewidth}{0.65pt}]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+\titleformat{\subsection}
+  {\sffamily\normalsize\bfseries\color{navy}}
+  {\thesubsection}{0.45em}{}
+\titlespacing*{\subsection}{0pt}{4.5pt}{2pt}
+
+\captionsetup{font={small,sf},labelfont={bf,color=navy},margin=0.04in}
+\setlist[itemize]{leftmargin=1.25em,itemsep=1.1pt,topsep=1.3pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.4em,itemsep=1.1pt,topsep=1.3pt,parsep=0pt}
+
+% --- Clean Minimal Footer Only (No Repeating Top Header) ---
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\sffamily\footnotesize\color{muted}Page \thepage\ of \pageref{LastPage}}
+\setlength{\headheight}{12pt}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \renewcommand{\headrulewidth}{0pt}
+  \cfoot{\sffamily\footnotesize\color{muted}Page \thepage\ of \pageref{LastPage}}
+}
+
+% --- Callout Boxes & KPI Metric Card ---
+\newtcolorbox{summarybox}[1]{
+  colback=tintbg,
+  colframe=accent,
+  boxrule=0pt,
+  leftrule=3pt,
+  arc=2pt,
+  left=8pt,right=8pt,top=4pt,bottom=4pt,
+  title={\sffamily\small\bfseries\color{navy}#1},
+  coltitle=navy,
+  colbacktitle=tintbg,
+  attach title to upper={\par\vspace{1.2pt}}
+}
+
+\newtcolorbox{casebox}[1]{
+  colback=warmbg,
+  colframe=warmborder,
+  boxrule=0.6pt,
+  leftrule=3pt,
+  arc=2pt,
+  left=8pt,right=8pt,top=4pt,bottom=4pt,
+  title={\sffamily\small\bfseries\color{navy}#1},
+  coltitle=navy,
+  colbacktitle=warmbg,
+  attach title to upper={\par\vspace{1.2pt}}
+}
+
+\newcommand{\kpicard}[3]{%
+  \begin{tcolorbox}[colback=tintbg,colframe=bordercol,boxrule=0.5pt,arc=2pt,
+    left=5pt,right=5pt,top=4pt,bottom=4pt,nobeforeafter,valign=center,width=\linewidth]
+    \centering
+    {\sffamily\scriptsize\bfseries\color{muted}#1}\\[1.5pt]
+    {\sffamily\large\bfseries\color{navy}#2}\\[1pt]
+    {\sffamily\scriptsize\color{muted}#3}
+  \end{tcolorbox}%
+}
+
+\begin{document}
+\thispagestyle{plain}
+
+% --- Modern Clean Title Block ---
+\noindent\begin{minipage}{\linewidth}
+  {\sffamily\footnotesize\bfseries\color{accent}TECHNICAL REPORT \quad\textbar{}\quad CIS-AI-MER-01: RESEARCH ASSISTANT (AI) TAKE-HOME CHALLENGE}\\[2.5pt]
+  {\sffamily\LARGE\bfseries\color{navy}Does Rubric-Aware Prompting Improve Criterion-Level LLM Essay Scoring?}\\[2pt]
+  {\sffamily\normalsize\color{muted}A Pre-Registered Controlled Experiment and Forensic Error Audit on the ELLIPSE Corpus}\\[5pt]
+  {\sffamily\small\textbf{Mohammed Kamal} \quad\textbar{}\quad Candidate Submission --- CIS-AI-MER-01 \quad\textbar{}\quad December 2026}
+\end{minipage}
+\vspace{2pt}
+{\color{navy}\hrule height 1.1pt}
+\vspace{6pt}
+
+% --- 4-Card KPI Summary Strip ---
+\noindent
+\begin{minipage}[t]{0.242\linewidth}\kpicard{H1a: FULL vs. NAMES}{+0.085 QWK}{All 6/6 traits ($p<10^{-10}$)}\end{minipage}\hfill
+\begin{minipage}[t]{0.242\linewidth}\kpicard{RANKING \& CALIBRATED}{$r=0.632 \to 0.588^*$}{Beats 0.511 / 0.562 ceilings}\end{minipage}\hfill
+\begin{minipage}[t]{0.242\linewidth}\kpicard{STABILITY ($k=3$)}{ICC = 0.874}{Highest (vs.\ 0.858 / 0.844)}\end{minipage}\hfill
+\begin{minipage}[t]{0.242\linewidth}\kpicard{CAUSAL PERTURBATION}{3.36$\times$ Selective}{Target $-1.025$ ($p=3.6\times 10^{-4}$)}\end{minipage}
+\vspace{6pt}
+
+% --- Concise Narrative Abstract ---
+\begin{summarybox}{Abstract}
+\small
+We conduct a pre-registered, single-factor controlled experiment evaluating whether rubric-aware prompting improves zero-shot criterion-level automated essay scoring (AES) by \texttt{gemini-3.5-flash-lite} (Google AI Studio Free Tier, \$0; 1,070 cached responses, 0 schema errors) across six analytic traits on a locked, stratified $N=200$ held-out subset of the ELLIPSE corpus. Holding prompt formatting, scale polarity, and Pydantic JSON schema fixed, we compare \textbf{Full Rubric} (553 rubric words; 1,567 mean tokens), \textbf{Names-Only} (6 words; 710 tokens), and a zero-fixed-point \textbf{Shuffled Rubric} bijection (553 words; 1,567 tokens). \textbf{Full Rubric} decisively beats \textbf{Names-Only} on all 6/6 traits ($\Delta\text{QWK}=+0.085$, $\Delta\text{MAE}=-0.180$, $p_{\text{Holm}}<10^{-10}$, $r_{\text{rb}}=-0.871$), maximizes run-to-run stability ($\text{ICC}=0.874$), and achieves $3.36\times$ causal selectivity under mechanics perturbation. Crucially, however, our non-placebo control hypothesis (\textbf{H1b}) is \emph{refuted} on raw QWK (\textbf{Shuffled} $0.402$ vs.\ \textbf{Full} $0.345$) despite strictly worse ranking on all 6/6 traits ($r=0.609$ vs.\ $0.632$). Decomposition uncovers a \textbf{harshness-bias calibration confound}: zero-shot harshness ($\text{Bias}=-0.715$, 0\% predictions at $4.5$--$5.0$) is softened under semantic conflict ($-0.578$), mechanically lifting QWK across correlated human traits ($r=0.65$). Removing only a scalar mean offset lifts \textbf{Full Rubric} to exploratory $\text{QWK}=\mathbf{0.588}$, surpassing both human ceilings ($0.511$ and $0.562$). Forensic audits further validate our train-only MFRM critique on sealed test data ($\rho=+0.338, p=9.54\times 10^{-7}$), expose a hidden $-0.21$ PII-tag penalty on \texttt{Conventions} ($p=0.042$), and confirm $88.9\%$ exact verbatim quote faithfulness.
+\end{summarybox}
+
+% ==============================================================================
+\section{Introduction, Literature Context, and Pre-Registered Hypotheses}
+% ==============================================================================
+Automated essay scoring (AES) has shifted rapidly from supervised holistic regressors toward zero-shot and few-shot Large Language Models (LLMs) acting as rubric-guided analytic judges. Prior studies show that LLMs correlate meaningfully with human holistic scores on L2 corpora such as TOEFL11 \citep{mizumoto2023exploring}, produce near-human discourse coherence judgments with interpretable rationales \citep{naismith2023automated}, and approach specialized AWE baselines on CEFR-scored L2 essays once provided calibration anchors \citep{yancey2023rating}. Parallel LLM-as-a-Judge research documents systematic biases such as verbosity and position effects \citep{zheng2023judging}, while multi-trait L2 studies highlight both the promise of zero-shot analytic scoring \citep{banno2024can} and the need for rubric-conditioned post-hoc calibration such as \textsc{LLM-Rubric} \citep{hashemi2024llmrubric}.
+
+\textbf{Research Gap.} The ELLIPSE corpus \citep{crossley2023ellipse} comprises 6,482 Grade~8--12 English Language Learner (ELL) essays rated $1.0$--$5.0$ ($0.5$ grid) on six criteria (\texttt{Cohesion}, \texttt{Syntax}, \texttt{Vocabulary}, \texttt{Phraseology}, \texttt{Grammar}, \texttt{Conventions}). However, existing rubric-prompting comparisons typically pit a long rubric prompt against a short bare prompt---confounding genuine rubric comprehension with prompt length, academic phrasing, and scale calibration---and rarely verify whether apparent LLM errors reflect unadjusted human rater-severity noise baked into published ground-truth labels.
+
+\textbf{Pre-Registered Hypotheses (RQ \#1).} Before touching any held-out test label, we locked \texttt{PREREGISTRATION.md} (Git commit \texttt{63c3394}) around four falsifiable hypotheses tested via shared 10,000-resample paired bootstrap 95\% CIs and Holm-Bonferroni paired Wilcoxon tests:
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5.5pt}
+\begin{tabularx}{\linewidth}{l >{\raggedright\arraybackslash}X l l}
+\toprule
+\rowcolor{slatebg}
+\textbf{ID} & \textbf{Pre-Registered Prediction \& Refutation Criterion} & \textbf{Primary Metric} & \textbf{Outcome} \\
+\midrule
+\textbf{H1a} & \texttt{Full Rubric} outperforms \texttt{Names-Only} (refuted if $\Delta\text{QWK}\le 0$ or CI crosses $0$). & Macro QWK, MAE & \textbf{\color{greenaccent}Supported} \\
+\textbf{H1b} & \texttt{Full Rubric} outperforms \texttt{Shuffled} non-placebo control (refuted if $\Delta\text{QWK}\le 0$). & Macro QWK & \textbf{\color{amberaccent}Refuted (Confound)} \\
+\textbf{H2}  & Detailed criteria (99--122w) gain more QWK (\texttt{Full}$-$\texttt{Names}) than 34w \texttt{Grammar}. & $\Delta\text{QWK}$ interaction & \textbf{\color{greenaccent}Borderline ($p<.05$)} \\
+\textbf{H3}  & Under \texttt{Shuffled}, criterion $c$ shifts correlation toward source $s(c)$ ($\Delta r_{\text{src}}>0, \Delta r_{\text{own}}<0$). & Pearson $r$ shift & \textbf{\color{amberaccent}Partial / Mixed} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==============================================================================
+\newpage
+\section{Train-Only ELLIPSE Corpus Audit}
+% ==============================================================================
+To guarantee zero leakage, exploratory analysis (\texttt{analysis/01\_ellipse\_data\_audit.ipynb}) used strictly \texttt{train.csv} ($n=3{,}911$) and non-test raw rater records ($n=6{,}316$), keeping \texttt{test.csv} ($n=2{,}571$; verified 0 ID overlap) sealed. Table~\ref{tab:audit} summarizes the four forensic findings that directly shaped our experimental protocol.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{0.96}
+\setlength{\tabcolsep}{5pt}
+\caption{\textbf{Train-only forensic audit of ELLIPSE and direct design consequences} (\texttt{test.csv} sealed prior to pre-registration).}
+\label{tab:audit}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{1.15in} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{1.98in}}
+\toprule
+\rowcolor{slatebg}
+\textbf{Audit Finding} & \textbf{Verified Train-Only Evidence ($n=3{,}911$ train; $6{,}316$ raw non-test)} & \textbf{Direct Design Consequence} \\
+\midrule
+\textbf{1. Leaky Pre-Filter} & Despite Crossley et al.~\citep{crossley2023ellipse} claiming a $\ge 75\%$ English spelling filter, the raw pool retains `\texttt{?}' (\texttt{Row 6994}), keyboard smash (\texttt{Row 8611}), and 289--323w Spanish essays (\texttt{Rows 7084, 7189}) removed only by raters ($0/0$); \texttt{train.csv} keeps a 14w fragment (\texttt{F69C85F4C3CA}). & Added strict minimum-word, non-Latin, non-English stopword, and gibberish guardrails in our live demo. \\
+\addlinespace[1.5pt]
+\textbf{2. MFRM Pruning \& Unadjusted Severity} & Because pre-adjudication $\kappa$ ($0.518$--$0.599$) missed $0.60$ (misciting Cohen 1992 on power rather than Landis \& Koch \citep{landis1977measurement}), unidimensional \texttt{Facets} dropped 2,408 essays ($27.1\%$) outside $\text{Infit}\in[0.6,1.4]$ \citep{wright1994reasonable}, discarding valid ``spiky'' essays with 100\% agreement (e.g., \texttt{Row 6942}: \texttt{[3,4,3,3,3,2,2]}). Meanwhile, 27 raters span 13 severity strata ($0.79$-pt gap: \texttt{rater\_9} $2.67$ vs.\ \texttt{rater\_19} $3.46$), yet targets remain raw unadjusted $(R_1+R_2)/2$ means. & Predicted out-of-sample train rater severity would correlate with sealed test LLM residuals (confirmed in Section~\ref{sec:diag}); noted survivorship bias toward flatter profiles. \\
+\addlinespace[1.5pt]
+\textbf{3. Rubric Asymmetry \& Grammar Paradox} & \texttt{ELL\_Rubrics.docx} gives 99--122 words to \texttt{Cohesion}, \texttt{Syntax}, \texttt{Vocabulary}, and \texttt{Phraseology} vs.\ 34w to \texttt{Grammar}. Raw \texttt{Grammar} has the worst $\ge 2$-pt clash rate ($8.61\%$) and widest SD ($0.897$) yet the \emph{highest} raw QWK ($0.460$) via a $1.39\times$ wider variance denominator than narrow \texttt{Vocabulary} ($\text{SD}=0.760$, $\text{QWK}=0.395$, best $\text{MAE}=0.579$). Constant $3.0$ gives $\text{MAE}=0.484\approx\text{human}$ ($0.476$) at $\text{QWK}=0.000$. & Motivated \textbf{H2} (detailed vs.\ sparse rubric gain) and reporting \textbf{QWK primary} alongside \textbf{MAE and Pearson $r$}. \\
+\addlinespace[1.5pt]
+\textbf{4. Metadata Hygiene} & Resolved 7 train pre/post-anonymization duplicates (Row~2 matches labels), bypassed a corrupt \texttt{num\_words} column ($2{,}611$ logged on 152w \texttt{9725E454418F}) via direct tokenization, and logged 368 train essays with PII tokens (\texttt{Generic\_Name}, \texttt{LOCATION\_NAME}, \texttt{PROEPR\_NAME}). & Computed word counts directly from text; added prompt rule ignoring PII tags and a post-hoc PII-penalty audit. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==============================================================================
+\section{Experimental Design, Technical Choices, and Threats to Validity}
+% ==============================================================================
+\textbf{Single-Factor Prompting Control.} Only the rubric block varies across three conditions (\texttt{model/scorer.py}), holding system instructions, scale polarity ($1\to 5$), verbatim essay formatting, and Pydantic JSON schema fixed (Table~\ref{tab:conds}).
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\caption{\textbf{Single-factor prompting design} holding prompt length, rubric prose style, polarity, and JSON schema identical between \texttt{full} and \texttt{shuffled}.}
+\label{tab:conds}
+\begin{tabular}{lccl}
+\toprule
+\rowcolor{slatebg}
+\textbf{Condition} & \textbf{Rubric Words} & \textbf{Mean Input Tokens} & \textbf{Experimental Role \& Controlled Factors} \\
+\midrule
+\texttt{full}       & 553 & 1,567 & Official $1$--$5$ ELLIPSE descriptors for all 6 criteria (treatment). \\
+\texttt{names\_only} & 6   & 710   & Criterion names + $1.0$--$5.0$ scale only (zero-rubric baseline). \\
+\texttt{shuffled}   & 553 & \textbf{1,567} & Deterministic 0-fixed-point bijection (\texttt{cohe}$\leftarrow$\texttt{conv}, \texttt{conv}$\leftarrow$\texttt{phra}, \texttt{phra}$\leftarrow$\texttt{gram}, \\
+                    &     &       & \texttt{gram}$\leftarrow$\texttt{cohe}, \texttt{synt}$\leftarrow$\texttt{voca}, \texttt{voca}$\leftarrow$\texttt{synt}): exact token match, broken semantics. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}[itemsep=0.8pt]
+  \item \textbf{Rubric Encoding \& Scorer:} \texttt{scripts/build\_rubric.py} builds \texttt{rubric/ellipse\_rubric.json} from \texttt{ELL\_Rubrics.docx}, fixing 3 verified spacing typos (\texttt{capitalizatio n}, \texttt{inappropri ately}, \texttt{and /or}). Essays pass verbatim with exact paragraph breaks (\texttt{\textbackslash n\textbackslash n}) and zero truncation. The shared prompt anchors scoring to ELL Complexity \& Accuracy, instructs ignoring PII tags, and enforces native Pydantic JSON (\texttt{model/schemas.py}): \texttt{score} ($1.0$--$5.0$, $0.5$ step), \texttt{confidence} ($[0,1]$), verbatim \texttt{quote}, and 1-sentence \texttt{justification}.
+  \item \textbf{Model, Compute \& Reproducibility:} We use \textbf{\texttt{gemini-3.5-flash-lite}} via Google AI Studio Free Tier (15 RPM, 250K TPM, 500 RPD, \$0, no card; $\sim 5.1$\,s/call with native JSON schemas---unlike Groq Free's 200K TPD cap or Cerebras's card-gated trial). Total cached calls: \textbf{1,070} ($600$ primary at $\text{temp}=0.0, \text{seed}=42$; $450$ stability across $n=50\times 3\times k=3$ at $\text{temp}=0.2, \text{seeds}=\{42,43,44\}$; $20$ perturbation; \textbf{0 schema errors}). Running \texttt{uv run python reproduce.py} regenerates all outputs offline in $\sim 11$\,s; live audit (\texttt{-{}-verify-live 2}, 36 scores) confirmed \textbf{100.0\% exact match} ($\text{mean }|\Delta|=0.000$).
+  \item \textbf{Locked Split, Baselines \& Tests:} From sealed \texttt{test.csv} ($2{,}571$), we locked a stratified $N=200$ subset (\texttt{seed=42}, \texttt{sha256=b7e5c86d61b5}; \texttt{Low} $\le 2.0$: 19, \texttt{Mid} $2.5$--$3.5$: 148, \texttt{High} $\ge 4.0$: 33; 39/44 prompts), keeping single-trait 95\% QWK CIs below $\pm 0.10$ ($\pm 0.099$) within free daily quotas. We fit three \texttt{train.csv} baselines (Mean, Word-Count Ridge, TF-IDF Ridge), dual human ceilings ($R_1$ vs.\ $R_2$ on $N=200$ and Paper Table~1 $\kappa$), and run 10k-resample paired bootstrap CIs plus Holm-Bonferroni Wilcoxon tests ($r_{\text{rb}}$).
+  \item \textbf{Threats to Validity:} (a)~\emph{Leakage} --- \texttt{test.csv} sealed until after commit \texttt{63c3394} (0 overlap); (b)~\emph{Pretraining Exposure} --- \texttt{test.csv} password-protected, Kaggle \texttt{train.csv} disclosed; (c)~\emph{Prompt Sensitivity} --- controlled via identical 1,567-token prompts and $k=3$ runs; (d)~\emph{MFRM Noise} --- audited out-of-sample.
+\end{itemize}
+
+% ==============================================================================
+\newpage
+\section{Main Results and Hypothesis Verification}
+% ==============================================================================
+\subsection{H1a Supported, H1b Refuted: The Harshness-Bias Calibration Confound}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.8pt}
+\caption{\textbf{Macro performance on locked $N=200$ test subset} ($10{,}000$-resample 95\% CIs). \texttt{Cal\_QWK*} is an exploratory post-hoc mean-aligned diagnostic isolating ranking quality from the zero-shot harshness offset.}
+\label{tab:macro}
+\begin{tabular}{lccccccc}
+\toprule
+\rowcolor{slatebg}
+\textbf{Model / Benchmark} & \textbf{QWK} & \textbf{QWK 95\% CI} & \textbf{MAE} & \textbf{MAE 95\% CI} & \textbf{Bias} & \textbf{Pearson $r$} & \textbf{Cal\_QWK* (MAE*)} \\
+\midrule
+Mean Baseline (constant $3.0$) & 0.000 & --- & 0.484 & --- & --- & --- & --- \\
+Word-Count Ridge & 0.004 & --- & 0.491 & --- & --- & --- & --- \\
+TF-IDF + Ridge (supervised linear) & 0.360 & --- & 0.401 & --- & --- & --- & --- \\
+\midrule
+\rowcolor{tintbg}
+LLM --- \textbf{Full Rubric} (1,567 tok) & 0.345 & $[0.295, 0.392]$ & 0.745 & $[0.703, 0.788]$ & $-0.715$ & \textbf{0.632} & 0.588 (0.391) \\
+LLM --- \textbf{Names-Only} (710 tok) & 0.260 & $[0.216, 0.304]$ & 0.924 & $[0.881, 0.968]$ & $-0.912$ & 0.626 & 0.589 (0.372) \\
+LLM --- \textbf{Shuffled Rubric} (1,567 tok) & \textbf{0.402} & $[0.349, 0.451]$ & \textbf{0.640} & $[0.600, 0.680]$ & $-0.578$ & 0.609 & 0.584 (0.399) \\
+\midrule
+Human Ceiling ($R_1$ vs.\ $R_2$, $N=200$) & 0.511 & --- & 0.476 & --- & --- & --- & --- \\
+Paper Table 1 $\kappa$ \citep{crossley2023ellipse} & 0.562 & --- & --- & --- & --- & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.83\linewidth]{../results/figures/fig1_main_comparison.png}
+  \caption{\textbf{Main RQ \#1 comparison on the locked $N=200$ held-out test subset.} \textbf{(A)} Per-criterion and macro QWK with 95\% paired bootstrap CIs anchored between TF-IDF ($0.360$) and the subset human ceiling ($0.511$). \textbf{(B)} Harshness-bias confound: \texttt{Full} achieves the best bias-free ranking ($r=0.632$), yet \texttt{Shuffled} wins raw QWK ($0.402$ vs.\ $0.345$) because semantic conflict softens harshness ($-0.58$ vs.\ $-0.72$). Scalar mean-alignment lifts \texttt{Full} to $0.588$.}
+  \label{fig:main}
+\end{figure}
+
+\begin{itemize}
+  \item \textbf{H1a (\texttt{Full} $>$ \texttt{Names-Only}) --- Strongly Supported:} \texttt{Full Rubric} beats \texttt{Names-Only} on \textbf{all 6/6 criteria} ($\Delta\text{QWK}=+0.085$, CI $[+0.062,+0.107]$; $\Delta\text{MAE}=-0.180$, CI $[-0.205,-0.154]$; every $p_{\text{Holm}}<10^{-10}$, macro $r_{\text{rb}}=-0.871$). \texttt{Cohesion} gains most ($+0.156$, reaching $0.509$ vs.\ human $0.521$), while supervised TF-IDF excels on lexical \texttt{Vocabulary} ($0.435$) over structural \texttt{Syntax} ($0.302$).
+  \item \textbf{H1b (\texttt{Full} $>$ \texttt{Shuffled} on Raw QWK) --- Honestly Refuted:} \texttt{Shuffled} beats \texttt{Full} on raw QWK ($0.402$ vs.\ $0.345$, $\Delta=-0.057$, CI $[-0.081,-0.032]$) and MAE ($0.640$ vs.\ $0.745$).
+  \item \textbf{Exact Mechanistic Decomposition (Figure~\ref{fig:main}B):} On bias-free linear ranking (\textbf{Pearson $r$}), the true construct order holds on \emph{every single criterion}: \textbf{\texttt{Full} ($0.632$) $>$ \texttt{Names-Only} ($0.626$) $>$ \texttt{Shuffled} ($0.609$)} ($\Delta r=+0.023$, peaking on \texttt{Vocabulary} $+0.050$ and \texttt{Grammar} $+0.047$). Zero-shot \texttt{gemini-3.5-flash-lite} grades far more harshly than ELLIPSE humans ($\text{Bias}=-0.912$ \texttt{Names-Only}, $-0.715$ \texttt{Full}; mean $2.38$ vs.\ human $3.10$). Under \texttt{Shuffled}, rubric-vs-label conflict softens predictions toward the scale center ($\text{Bias}=-0.578$). Across correlated human traits (Halo $r=0.65$), this $+0.137$-pt shift cuts quadratic penalty far more than the $-0.023$ ranking drop costs. Removing only the scalar offset (exploratory \texttt{Cal\_QWK*}) raises \texttt{Full} to \textbf{0.588} ($\text{MAE}=0.391$)---\emph{above} both human ceilings ($0.511$ and $0.562$).
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.7pt}
+\caption{\textbf{Per-criterion QWK, MAE, paired Wilcoxon tests, and stability} ($N=200$ primary; $n=50, k=3$ stability). All \texttt{Full} vs.\ \texttt{Names-Only} error tests survive Holm-Bonferroni at $p_{\text{Holm}}<10^{-10}$ (negative $r_{\text{rb}}$ favors \texttt{Full}; full per-criterion 95\% CIs in \texttt{results/metrics\_summary.json}).}
+\label{tab:percrit}
+\begin{tabular}{lccccccccccc}
+\toprule
+\rowcolor{slatebg}
+\textbf{Criterion (Words)} & \textbf{Hum.} & \textbf{TF-IDF} & \textbf{Full} & \textbf{Names} & \textbf{Shuf} & \textbf{Full MAE} & \textbf{Names MAE} & \textbf{$p_{\text{Holm}}$} & \textbf{$r_{\text{rb}}$} & \textbf{$\Delta r$ (F$-$S)} & \textbf{ICC} \\
+\midrule
+Cohesion (121w)    & 0.521 & 0.338 & 0.509 & 0.353 & 0.517 & 0.543 & 0.743 & $8.7\times 10^{-14}$ & $-0.800$ & $+0.018$ & 0.943 \\
+Syntax (99w)       & 0.527 & 0.302 & 0.378 & 0.287 & 0.434 & 0.665 & 0.855 & $2.2\times 10^{-11}$ & $-0.717$ & $+0.014$ & 0.928 \\
+Vocabulary (122w)  & 0.489 & 0.435 & 0.303 & 0.213 & 0.360 & 0.720 & 0.870 & $5.9\times 10^{-11}$ & $-0.714$ & $+0.050$ & 0.783 \\
+Phraseology (104w) & 0.412 & 0.404 & 0.257 & 0.207 & 0.318 & 0.900 & 1.083 & $1.9\times 10^{-13}$ & $-0.785$ & $+0.004$ & 0.911 \\
+Grammar (34w)      & 0.506 & 0.361 & 0.286 & 0.222 & 0.351 & 0.865 & 1.028 & $1.0\times 10^{-12}$ & $-0.823$ & $+0.047$ & 0.815 \\
+Conventions (73w)  & 0.611 & 0.321 & 0.339 & 0.278 & 0.433 & 0.775 & 0.968 & $1.0\times 10^{-12}$ & $-0.748$ & $+0.005$ & 0.862 \\
+\midrule
+\rowcolor{tintbg}
+\textbf{MACRO}     & \textbf{0.511} & \textbf{0.360} & \textbf{0.345} & \textbf{0.260} & \textbf{0.402} & \textbf{0.745} & \textbf{0.924} & $\mathbf{<10^{-15}}$ & $\mathbf{-0.871}$ & $\mathbf{+0.023}$ & \textbf{0.874} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\newpage
+\subsection{Mechanistic Hypothesis Tests (H2 and H3)}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.86\linewidth]{../results/figures/fig2_h2_h3_mechanisms.png}
+  \caption{\textbf{Mechanistic hypothesis tests.} \textbf{(A) H2:} Rubric QWK gain (\texttt{Full}$-$\texttt{Names-Only}) sorted by rubric word count; detailed traits average $+0.097$ vs.\ $+0.064$ on 34-word \texttt{Grammar} ($\text{diff}=+0.033$, CI $[+0.0001,+0.0650]$). \textbf{(B) H3:} Under \texttt{Shuffled}, correlation drops on own label $c$ ($\Delta r_{\text{own}}=-0.023$) and shifts toward swapped source $s(c)$ ($\Delta r_{\text{src}}=+0.011$, led by \texttt{Conventions}$\leftarrow$\texttt{phraseology} $+0.076$).}
+  \label{fig:h2h3}
+\end{figure}
+
+\begin{itemize}
+  \item \textbf{H2 (Rubric-Detail Interaction) --- Borderline Supported (Figure~\ref{fig:h2h3}A):} Detailed criteria average a $+0.097$ QWK gain (CI $[+0.071,+0.122]$) compared to $+0.064$ (CI $[+0.032,+0.096]$) on 34-word \texttt{Grammar}, yielding an interaction of $+0.033$ (95\% CI $[+0.0001,+0.0650]$). Because the lower bound sits narrowly above zero (and 104-word \texttt{Phraseology} gained $+0.050$), we report H2 honestly as modest, audit-consistent support.
+  \item \textbf{H3 (Shuffled Mechanism) --- Partial / Essay-Dependent Support (Figure~\ref{fig:h2h3}B):} Correlation drops on the labeled trait ($\Delta r_{\text{own}}=-0.023$, CI $[-0.059,+0.012]$) and rises toward the swapped source ($\Delta r_{\text{src}}=+0.011$, CI $[-0.026,+0.048]$), led by \texttt{Conventions}$\leftarrow$\texttt{phraseology} ($+0.076$) and \texttt{Vocabulary}$\leftarrow$\texttt{syntax} ($+0.028$, $\Delta r_{\text{own}}=-0.050$). Essay-level inspection clarifies why the macro CI crosses zero: the model obeys swapped descriptors on some essays (e.g., on \texttt{006BBA75CDC8}, grading vocabulary under \texttt{syntax} and syntax under \texttt{vocabulary}) while reverting to criterion-name priors on others (e.g., \texttt{2652194CF346}).
+\end{itemize}
+
+% ==============================================================================
+\section{Error Analysis, Causal Perturbation, and Quote Audit}
+% ==============================================================================
+\subsection{Criterion Separation: Halo Amplification and MTMM Discriminant Validity}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\linewidth]{../results/figures/fig3_halo_mtmm.png}
+  \caption{\textbf{Halo Effect and MTMM discriminant validity ($N=200$).} \textbf{(A--B)} \texttt{Full Rubric} amplifies human inter-trait Halo from mean off-diagonal $r=0.65$ to $r=0.80$ ($99.0\%$ of LLM essays have within-essay spread $\le 1.0$). \textbf{(C)} Under MTMM, \texttt{Full} achieves diagonal dominance on $3/6$ traits (\texttt{Cohesion}, \texttt{Vocabulary}, \texttt{Conventions}; strictly $p<0.05$ on \texttt{Conventions}, CI $[+0.007,+0.174]$) vs.\ $2/6$ for \texttt{Names-Only}/\texttt{Shuffled}.}
+  \label{fig:halo}
+\end{figure}
+
+As shown in Figure~\ref{fig:halo}, the zero-shot LLM compresses within-essay score spread ($\max-\min$) from $0.89$ in human ratings ($88.0\%\le 1.0$) down to $0.67$ under \texttt{Full Rubric} ($99.0\%\le 1.0$), inflating mean off-diagonal inter-trait correlation from $0.65$ to $0.80$ ($0.84$--$0.89$ among \texttt{Cohesion}, \texttt{Syntax}, \texttt{Phraseology}, and \texttt{Grammar}). Despite this strong Halo coupling, \texttt{Full Rubric} improves MTMM diagonal dominance ($3/6$ traits vs.\ $2/6$ for \texttt{Names-Only} and \texttt{Shuffled}), with \texttt{Conventions} achieving statistically significant discriminant validity ($0.630$ diagonal vs.\ $0.542$ max off-diagonal, 95\% CI $[+0.007,+0.174]$).
+
+% ==============================================================================
+\newpage
+\subsection{Causal Mechanics Perturbation (\texttt{Break Conventions}, $n=20$)}
+To verify criterion isolation causally (\texttt{evaluation/perturbation\_test.py}), we stripped all punctuation and capitalization (keeping every word identical) on a stratified $n=20$ test sub-sample under \texttt{Full Rubric} (Table~\ref{tab:perturb}). \texttt{Conventions} dropped by \textbf{$-1.025$} ($85\%$ of essays dropped) vs.\ $0.305$ mean $|\Delta|$ across the other five criteria---\textbf{$3.36\times$ target selectivity} (paired Wilcoxon $p=3.60\times 10^{-4}, r_{\text{rb}}=+0.910$). Spillover concentrated logically on \texttt{Syntax} ($-0.425$, reflecting lost sentence boundaries) while leaking mildly ($-0.175$ to $-0.250$) into untouched lexical traits, directly confirming partial Halo coupling.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{7.5pt}
+\caption{\textbf{Controlled mechanics perturbation} (\texttt{Break Conventions}, $n=20$, \texttt{Full Rubric}). Target $|\Delta|=1.025$ vs.\ other-5 $|\Delta|=0.305$ ($3.36\times$ selectivity, paired Wilcoxon $p=3.60\times 10^{-4}, r_{\text{rb}}=+0.910$).}
+\label{tab:perturb}
+\begin{tabular}{lccccc}
+\toprule
+\rowcolor{slatebg}
+\textbf{Criterion} & \textbf{Original Mean} & \textbf{Modified Mean} & \textbf{Signed $\Delta$} & \textbf{Mean $|\Delta|$} & \textbf{Essays Dropped} \\
+\midrule
+Cohesion    & 2.525 & 2.250 & $-0.275$ & 0.325 & 55\% \\
+Syntax      & 2.300 & 1.875 & $-0.425$ & 0.425 & 65\% \\
+Vocabulary  & 2.475 & 2.225 & $-0.250$ & 0.250 & 50\% \\
+Phraseology & 2.125 & 1.950 & $-0.175$ & 0.225 & 40\% \\
+Grammar     & 2.000 & 1.750 & $-0.250$ & 0.300 & 45\% \\
+\rowcolor{tintbg}
+\textbf{Conventions (Target*)} & \textbf{2.300} & \textbf{1.275} & $\mathbf{-1.025}$ & \textbf{1.025} & \textbf{85\%} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Score Bands, Out-of-Sample MFRM Proof, Stability, and Bias Audits}\label{sec:diag}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.84\linewidth]{../results/figures/fig4_error_diagnostics.png}
+  \caption{\textbf{Score-band errors and MFRM rater-harshness attribution.} \textbf{(A)} Harshness error peaks in the \texttt{High} ($\ge 4.0$) band ($\text{Bias}=-0.95$ \texttt{Full}, $-1.15$ \texttt{Names-Only}). \textbf{(B)} Out-of-sample human rater harshness (computed strictly on \texttt{train.csv}) significantly predicts held-out LLM residuals ($\rho=+0.338, p=9.54\times 10^{-7}$), validating our MFRM critique.}
+  \label{fig:diag}
+\end{figure}
+
+\begin{itemize}
+  \item \textbf{Upper-Tail Compression (Figure~\ref{fig:diag}A):} Under \texttt{Full}, MAE rises monotonically from \texttt{Low} ($0.395$, $\text{Bias}=-0.307$) to \texttt{Mid} ($0.742$, $-0.715$) to \textbf{\texttt{High}} ($0.957$, $-0.952$; \texttt{Names-Only} $-1.146$) because the LLM imposes a hard $4.0$ ceiling ($0.0\%$ predictions at $4.5$--$5.0$). This also explains why $n=10$ unanimous human essays (\texttt{Exact diff=0}) show high MAE ($1.075$): several are $4.0$--$5.0$ essays clipped at $4.0$.
+  \item \textbf{Held-Out MFRM Rater-Harshness Proof (Figure~\ref{fig:diag}B):} Computing rater severity strictly out-of-sample on \texttt{train.csv}, assigned pair harshness strongly predicts sealed test residuals ($\text{LLM}-\text{Human}$): \textbf{Spearman $\rho=+0.338, p=9.54\times 10^{-7}$} (\texttt{Full}), $\rho=+0.391$ (\texttt{Names-Only}), and $\rho=+0.295$ (\texttt{Shuffled}). Unadjusted human rater severity directly accounts for a highly significant portion of apparent LLM error.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.4pt}
+\caption{\textbf{Stability ($n=50, k=3, \text{temp}=0.2$), ceiling compression, bias audits, and quote faithfulness} (1,200 quotes/condition; \texttt{PII Conv $\Delta$} tests $n=23$ PII-tagged vs.\ $177$ clean essays via Mann-Whitney $U$; plots in \texttt{fig5--6}).}
+\label{tab:diag}
+\begin{tabular}{lcccccccc}
+\toprule
+\rowcolor{slatebg}
+\textbf{Condition} & \textbf{Run SD} & \textbf{Exact \%} & \textbf{Adj $\le 0.5$} & \textbf{ICC(2,1)} & \textbf{4.5--5.0 \%} & \textbf{PII Conv $\Delta$ ($p$)} & \textbf{Length $\rho$ ($p$)} & \textbf{Quote Exact (Norm)} \\
+\midrule
+\rowcolor{tintbg}
+\textbf{Full Rubric} & \textbf{0.101} & \textbf{76.9\%} & 99.8\% & \textbf{0.874} & 0.0\% & $-0.214$ ($0.042^*$) & $-0.044$ ($0.54$) & 88.9\% (90.8\%) \\
+Names-Only           & 0.105 & 75.8\% & 100.0\% & 0.858 & 0.0\% & $-0.207$ ($0.046^*$) & $-0.013$ ($0.86$) & \textbf{90.5\%} (92.0\%) \\
+Shuffled Rubric      & 0.125 & 72.1\% & 98.8\% & 0.844 & 0.0\% & $-0.270$ ($0.017^*$) & $-0.043$ ($0.55$) & 86.7\% (88.2\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:diag} summarizes three critical diagnostics: (1)~\textbf{\texttt{Full Rubric} is strictly the most stable condition} ($\text{ICC}=0.874$, $\text{SD}=0.101$), whereas \texttt{Shuffled} introduces measurable run-to-run jitter ($\text{ICC}=0.844$); (2)~unlike general LLM judges \citep{zheng2023judging}, essay word count exhibits \textbf{zero verbosity bias} ($\rho=-0.044, p=0.54$), yet despite System Rule~\#5 explicitly instructing the model to ignore anonymization placeholders, essays with PII tokens ($n=23$) suffer a significant \textbf{$-0.21$ penalty on \texttt{Conventions}} in every condition while \texttt{Vocabulary} is unaffected ($p=0.56$--$0.89$); and (3)~\textbf{verbatim quote faithfulness} reaches $88.9\%$ exact ($90.8\%$ whitespace-normalized) under \texttt{Full}, with non-exact spans largely ``\texttt{...}'' shortenings.
+
+% ==============================================================================
+\newpage
+\subsection{Essay-Level Case Studies: Why Does the LLM Grade Harshly?}
+\begin{casebox}{Manual Inspection of the Two Largest-Error Essays (\texttt{results/error\_case\_studies.json}, both $\text{MAE}=1.67$)}
+\small
+\begin{itemize}
+  \item \textbf{\texttt{2652194CF346}} (\texttt{High}, 442w): Humans gave $5.0$ on \texttt{Cohesion}/\texttt{Conventions} ($4.0$--$4.5$ elsewhere) vs.\ \texttt{Full} $2.5$--$3.0$; all $6/6$ quotes are exact spans citing real errors: \emph{``we have \textbf{an way} to go to college''}, \emph{``paycheck \textbf{then} the others''}, \emph{``family issues \textbf{is a way why mostly half} of the students''}.
+  \item \textbf{\texttt{876A94E72E62}} (\texttt{Mid}, 181w, $\sum|R_1-R_2|=4$): Humans gave $3.5$ on \texttt{Syntax}/\texttt{Phraseology}/\texttt{Grammar}/\texttt{Conventions} vs.\ \texttt{Full} $1.5$--$2.0$; $6/6$ exact quotes include \emph{``\textbf{the word will not go no were front}''} and \emph{``if \textbf{their} give me homework\dots \textbf{sisther}\dots if \textbf{i don't now}''}.
+\end{itemize}
+\textbf{Diagnosis:} The LLM is \emph{not} hallucinating---its verbatim quotes justify deductions under a literal native-English standard, whereas ELLIPSE raters apply a lenient Grade~8--12 ELL baseline absent from zero-shot rubric prose.
+\end{casebox}
+
+% ==============================================================================
+\section{Discussion, Limitations, and Next Experiment}
+% ==============================================================================
+\textbf{Synthesis and Alternative Explanations.} Does rubric-aware prompting improve scoring? \emph{Yes for ranking, calibration over bare names, stability, and construct separation---but raw QWK is confounded without scale calibration.} Official ELLIPSE descriptors decisively beat \texttt{Names-Only} on all 6 traits ($+0.085$ QWK, $p<10^{-10}$), maximize stability ($\text{ICC}=0.874$), and improve MTMM validity ($3/6$). Yet our \texttt{Shuffled} control exposes a critical evaluation pitfall: on high-Halo corpora ($r=0.65$) with large zero-shot harshness ($-0.72$), any perturbation softening predictions toward the human mean can artificially win raw QWK while strictly harming ranking ($r: 0.632\to 0.609$) and stability ($\text{ICC}: 0.874\to 0.844$). Prompt length is ruled out because \texttt{Full} and \texttt{Shuffled} share identical token counts (1,567) yet diverge consistently.
+
+\textbf{Limitations.}
+\begin{enumerate}[itemsep=0.5pt,topsep=1pt]
+  \item \textbf{Subset Variance:} Locked stratified $N=200/2{,}571$ ($7.8\%$) widens macro QWK CIs ($\pm 0.05$).
+  \item \textbf{Single Model Family:} Harshness magnitude on \texttt{gemini-3.5-flash-lite} may differ across other LLMs.
+  \item \textbf{Pretraining Exposure:} While \texttt{test.csv} is password-protected, \texttt{train.csv} ($60\%$) appeared on Kaggle (2022).
+  \item \textbf{External Validity:} ELLIPSE covers U.S.\ Grade~8--12 ELLs (Complexity/Accuracy only), with spiky essays MFRM-pruned.
+\end{enumerate}
+
+\begin{summarybox}{Next Experiment: $2\times 2$ Anchor-Calibrated Prompting Factorial}
+\small
+Because scalar mean-alignment lifts \texttt{Full Rubric} from $0.345$ to $\mathbf{0.588}$ (exceeding both human ceilings), our next experiment is a $2\times 2$ factorial crossing \textbf{Prompting} (\texttt{Full} vs.\ \texttt{Shuffled}) $\times$ \textbf{Scale Calibration} (zero-shot vs.\ 3-shot stratified \texttt{train.csv} anchor essays at bands $1.5, 3.0, 4.5$, plus train-fit affine calibration following Yancey et al.~\citep{yancey2023rating} and Hashemi et al.~\citep{hashemi2024llmrubric}), replicated on an open-weight model (Qwen/Llama). \textbf{Prediction:} Calibration will remove the $-0.72$ harshness offset, restore \texttt{Full} $>$ \texttt{Shuffled} on raw QWK, and retain \texttt{Full}'s superior stability ($\text{ICC}=0.874$) and $3.36\times$ causal selectivity.
+\end{summarybox}
+
+\vspace{-3pt}
+\bibliographystyle{unsrtnat}
+{\footnotesize\bibliography{references}}
+
+\vspace{2pt}
+\noindent{\sffamily\scriptsize\color{muted}\textbf{Reproducibility \& AI:} Offline ($\sim 11$\,s): \texttt{uv run python reproduce.py} (\texttt{-{}-verify-live 2}). Demo: \texttt{streamlit run demo/app.py}. AI log: \texttt{AI\_TOOLS\_DECLARATION.md}.}
+
+\end{document}
