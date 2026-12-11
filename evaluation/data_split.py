@@ -52,9 +52,13 @@ def select_stratified_subset(
     seed: int = 42,
 ) -> pd.DataFrame:
     """Select a reproducible N-essay subset stratified by Overall band and prompt frequency."""
-    bands = score_band(df["Overall"])
-    prompt_counts = df["prompt"].map(df["prompt"].value_counts())
-    prompt_tier = pd.qcut(prompt_counts, q=3, labels=["SmallP", "MedP", "LargeP"]).astype(str)
+    bands = score_band(pd.Series(df["Overall"]))
+    prompt_counts_map = df["prompt"].value_counts().to_dict()
+    prompt_counts = pd.Series([prompt_counts_map[p] for p in df["prompt"]], index=df.index)
+    prompt_tier = pd.Series(
+        pd.qcut(prompt_counts, q=3, labels=["SmallP", "MedP", "LargeP"]),
+        index=df.index,
+    ).astype(str)
     strata = bands + "_" + prompt_tier
 
     # Fall back to score_band alone if any stratum has <2 samples
@@ -64,7 +68,7 @@ def select_stratified_subset(
     splitter = StratifiedShuffleSplit(n_splits=1, test_size=n, random_state=seed)
     _, subset_idx = next(splitter.split(df, strata))
     subset = df.iloc[subset_idx].sort_values("text_id_kaggle").reset_index(drop=True)
-    subset["score_band"] = score_band(subset["Overall"])
+    subset["score_band"] = score_band(pd.Series(subset["Overall"]))
     return subset
 
 
@@ -81,13 +85,14 @@ def load_clean_raw_raters() -> pd.DataFrame:
         dtype={"text_id_kaggle": str, "Filename": str},
     )
     dup_mask = raw["Filename"].duplicated(keep=False)
+    dup_df = pd.DataFrame(raw.loc[dup_mask])
     drop_idx: list[int] = []
-    for _, grp in raw[dup_mask].groupby("Filename"):
-        with_id = grp[grp["text_id_kaggle"].notna()]
-        without_id = grp[grp["text_id_kaggle"].isna()]
+    for _, grp in dup_df.groupby("Filename"):
+        with_id = pd.DataFrame(grp.loc[grp["text_id_kaggle"].notna()])
+        without_id = pd.DataFrame(grp.loc[grp["text_id_kaggle"].isna()])
         if len(with_id) == 1 and len(without_id) == 1:
             raw.loc[without_id.index[0], "text_id_kaggle"] = with_id["text_id_kaggle"].iloc[0]
-            drop_idx.append(int(with_id.index[0]))
+            drop_idx.append(int(str(with_id.index[0])))
     if drop_idx:
         raw = raw.drop(index=drop_idx)
     return raw.dropna(subset=["text_id_kaggle"]).drop_duplicates("text_id_kaggle")

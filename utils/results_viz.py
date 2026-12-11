@@ -19,6 +19,8 @@ import matplotlib
 if "ipykernel" not in sys.modules:
     matplotlib.use("Agg")  # Safe headless backend for CLI and reproduce.py
 
+from matplotlib.figure import Figure
+from matplotlib.patches import Rectangle
 import matplotlib.pyplot as plt
 import numpy as np
 import seaborn as sns
@@ -44,7 +46,7 @@ RUBRIC_WORDS = {
 }
 
 
-def _finalize(fig: plt.Figure, out_path: Path | None = None, show: bool = False) -> None:
+def _finalize(fig: Figure, out_path: Path | None = None, show: bool = False) -> None:
     """Tighten layout, optionally save PNG to disk, and display once or close cleanly."""
     fig.tight_layout()
     if out_path is not None:
@@ -213,7 +215,7 @@ def plot_halo_and_mtmm(summary: dict, out_path: Path | None = None, show: bool =
         xticklabels=short, yticklabels=short, square=True, ax=axes[2],
     )
     for i in range(len(CRITERIA)):
-        axes[2].add_patch(plt.Rectangle((i, i), 1, 1, fill=False, edgecolor="#1B5E20", lw=2.2))
+        axes[2].add_patch(Rectangle((i, i), 1, 1, fill=False, edgecolor="#1B5E20", lw=2.2))
     axes[2].set_xlabel("Human Criterion")
     axes[2].set_ylabel("LLM (Full) Criterion")
     axes[2].set_title(f"C. MTMM Matrix (Full vs. Human)\n(Diagonal Dominant: {mtmm_full['n_pass_point']}/6)")

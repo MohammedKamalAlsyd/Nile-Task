@@ -53,7 +53,7 @@ def clean_descriptor(text: str) -> str:
 
 
 def build_rubric_json(docx_path: Path = DOCX_PATH, out_path: Path = OUT_PATH) -> dict:
-    doc = Document(docx_path)
+    doc = Document(str(docx_path))
     tbl = doc.tables[0]
 
     headers = [c.text.strip() for c in tbl.rows[1].cells[1:]]

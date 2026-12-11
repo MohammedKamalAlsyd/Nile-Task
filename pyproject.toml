@@ -18,6 +18,7 @@ dependencies = [
     "scikit-learn>=1.4.0",
     "scipy>=1.12.0",
     "seaborn>=0.13.0",
+    "streamlit>=1.68.0",
 ]
 
 [tool.uv]

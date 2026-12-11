@@ -65,7 +65,8 @@ def evaluate_baselines_and_ceiling(
     rows = []
     metrics_out: dict[str, dict] = {}
     for col in TRAIT_COLS:
-        y_tr, y_te = train[col].values, test_sub[col].values
+        y_tr = train[col].to_numpy(dtype=float)
+        y_te = test_sub[col].to_numpy(dtype=float)
 
         # Floor 1: Constant training mean rounded to 0.5
         pred_mean = np.full_like(y_te, round(float(y_tr.mean()) * 2) / 2)
@@ -130,7 +131,7 @@ def evaluate_baselines_and_ceiling(
         "seed": 42,
         "subset_sha256": subset_sha256(test_sub),
         "score_band_counts": test_sub["score_band"].value_counts().to_dict(),
-        "unique_prompts_covered": int(test_sub["prompt"].nunique()),
+        "unique_prompts_covered": len(test_sub["prompt"].unique()),
         "metrics": metrics_out,
     }
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)

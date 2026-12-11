@@ -43,7 +43,9 @@ def show_table(
     """Print a DataFrame or list of rows as a clean rounded BeautifulTable."""
     table = BeautifulTable(maxwidth=200)
     table.detect_numerics = False
-    table.set_style(BeautifulTable.STYLE_BOX_ROUNDED)
+    table.set_style(getattr(BeautifulTable, "STYLE_BOX_ROUNDED"))
+    align_right = getattr(BeautifulTable, "ALIGN_RIGHT")
+    align_left = getattr(BeautifulTable, "ALIGN_LEFT")
 
     if isinstance(data, pd.DataFrame):
         df = data.reset_index() if data.index.name is not None else data.copy()
@@ -53,9 +55,9 @@ def show_table(
             table.rows.append([_fmt_cell(v, precision, wrap_width) for v in row])
         for i, col in enumerate(cols):
             if pd.api.types.is_numeric_dtype(df[col]):
-                table.columns.alignment[i] = BeautifulTable.ALIGN_RIGHT
+                table.columns.alignment[i] = align_right
             else:
-                table.columns.alignment[i] = BeautifulTable.ALIGN_LEFT
+                table.columns.alignment[i] = align_left
     else:
         if headers is not None:
             table.columns.header = [str(h) for h in headers]
@@ -64,9 +66,7 @@ def show_table(
         if data:
             for i, sample_val in enumerate(data[0]):
                 is_num = isinstance(sample_val, (int, float, np.number))
-                table.columns.alignment[i] = (
-                    BeautifulTable.ALIGN_RIGHT if is_num else BeautifulTable.ALIGN_LEFT
-                )
+                table.columns.alignment[i] = align_right if is_num else align_left
 
     if title:
         print(f"\n{title}")
@@ -231,7 +231,7 @@ def plot_halo_and_spread(
 
     # --- Panel A: Pearson correlation heatmap across Overall + 6 traits ---
     sns.heatmap(
-        final[all_scores].corr(),
+        pd.DataFrame(final[all_scores]).corr(),
         annot=True,
         fmt=".2f",
         cmap="YlGnBu",
@@ -270,7 +270,8 @@ def plot_imbalance_and_length(
     fig, axes = plt.subplots(2, 2, figsize=(13.6, 8.2))
 
     # --- Panel A: Weak word-count correlation across the 6 criteria ---
-    wc_corrs = pd.Series({t: final["wc_actual"].corr(final[t]) for t in traits})
+    wc_s = pd.Series(final["wc_actual"], dtype=float)
+    wc_corrs = pd.Series({t: wc_s.corr(pd.Series(final[t], dtype=float)) for t in traits})
     bars = axes[0, 0].barh(wc_corrs.index, wc_corrs.values, color="#26A69A")
     axes[0, 0].set_xlim(0, 0.35)
     axes[0, 0].set_title("Weak Word-Count Correlation with Human Scores")

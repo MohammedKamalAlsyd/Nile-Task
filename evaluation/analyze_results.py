@@ -16,10 +16,11 @@ import json
 import re
 import sys
 from pathlib import Path
+from typing import Any
 
 import numpy as np
 import pandas as pd
-from scipy.stats import mannwhitneyu, pearsonr, spearmanr, wilcoxon
+from scipy.stats import mannwhitneyu, spearmanr, wilcoxon
 
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
@@ -89,6 +90,14 @@ def holm_bonferroni(p_values: list[float]) -> list[float]:
     return [float(x) for x in adj]
 
 
+def _scalar(val: Any) -> float:
+    return float(np.asarray(val).item())
+
+
+def _pearson(a: np.ndarray, b: np.ndarray) -> float:
+    return float(np.corrcoef(np.asarray(a, dtype=float), np.asarray(b, dtype=float))[0, 1])
+
+
 def paired_wilcoxon_r(err_a: np.ndarray, err_b: np.ndarray) -> tuple[float, float]:
     """Paired Wilcoxon p-value and rank-biserial effect size on |e_A| - |e_B| (negative r = A better)."""
     diff = np.asarray(err_a, dtype=float) - np.asarray(err_b, dtype=float)
@@ -96,11 +105,11 @@ def paired_wilcoxon_r(err_a: np.ndarray, err_b: np.ndarray) -> tuple[float, floa
     if len(nz) == 0:
         return 1.0, 0.0
     res = wilcoxon(nz, alternative="two-sided", zero_method="wilcox")
-    ranks = pd.Series(np.abs(nz)).rank().values
+    ranks = pd.Series(np.abs(nz)).rank().to_numpy(dtype=float)
     w_pos = float(ranks[nz > 0].sum())
     w_neg = float(ranks[nz < 0].sum())
     r_rb = (w_pos - w_neg) / (w_pos + w_neg)
-    return float(res.pvalue), float(r_rb)
+    return _scalar(getattr(res, "pvalue", res[1])), float(r_rb)
 
 
 def icc_2_1(mat: np.ndarray) -> float:
@@ -164,7 +173,7 @@ def analyze_primary_and_hypotheses(
     """Compute per-criterion/macro QWK, MAE, Bias, Pearson r with 95% CIs + H1/H2/H3 tests."""
     n = len(test_sub)
     idx = bootstrap_indices(n, n_boot=n_boot, seed=seed)
-    truth = {c: test_sub[col].values.astype(float) for col, c in zip(TRAIT_COLS, CRITERIA)}
+    truth = {c: test_sub[col].to_numpy(dtype=float) for col, c in zip(TRAIT_COLS, CRITERIA)}
     shuffle_map = rubric["shuffled_rubric_derangement"]["target_to_source"]
 
     # Sanity-check exact QWK equivalence on first criterion
@@ -196,7 +205,7 @@ def analyze_primary_and_hypotheses(
                 "mae": float(np.mean(np.abs(yp - yt))),
                 "mae_ci95": ci95(bm),
                 "bias": bias,
-                "pearson_r": float(pearsonr(yp, yt)[0]),
+                "pearson_r": _pearson(yp, yt),
                 "pearson_r_ci95": ci95(br),
                 "mean_pred": float(np.mean(yp)),
                 "std_pred": float(np.std(yp)),
@@ -299,10 +308,10 @@ def analyze_primary_and_hypotheses(
         src_shifts_b.append(src_shift_b)
         own_shifts_b.append(own_shift_b)
 
-        r_s_src = float(pearsonr(yp_s, yt_src)[0])
-        r_f_src = float(pearsonr(yp_f, yt_src)[0])
-        r_s_own = float(pearsonr(yp_s, yt_own)[0])
-        r_f_own = float(pearsonr(yp_f, yt_own)[0])
+        r_s_src = _pearson(yp_s, yt_src)
+        r_f_src = _pearson(yp_f, yt_src)
+        r_s_own = _pearson(yp_s, yt_own)
+        r_f_own = _pearson(yp_f, yt_own)
         h3_per_c[c] = {
             "source_criterion": src,
             "r_full_own": r_f_own,
@@ -397,11 +406,11 @@ def analyze_diagnostics(
 ) -> tuple[dict, dict]:
     """Run all zero-extra-call error diagnostics and extract qualitative error case studies."""
     idx = bootstrap_indices(len(test_sub), n_boot=n_boot, seed=seed)
-    human_df = test_sub[TRAIT_COLS].rename(columns=str.lower).reset_index(drop=True)
+    human_df = pd.DataFrame({c: test_sub[col].to_numpy(dtype=float) for col, c in zip(TRAIT_COLS, CRITERIA)})
 
     # 5a. Halo Effect (6x6 inter-criterion correlations & within-essay spread) + MTMM diagonal dominance
     halo_out: dict[str, dict] = {}
-    h_corr = human_df.corr().values
+    h_corr = human_df.corr().to_numpy(dtype=float)
     off_mask = ~np.eye(len(CRITERIA), dtype=bool)
     h_spread = human_df.max(axis=1) - human_df.min(axis=1)
     halo_out["human"] = {
@@ -414,7 +423,7 @@ def analyze_diagnostics(
     mtmm_out: dict[str, dict] = {}
     for cond in CONDITIONS:
         pred_df = pd.DataFrame({c: scores_r1[cond][c] for c in CRITERIA})
-        p_corr = pred_df.corr().values
+        p_corr = pred_df.corr().to_numpy(dtype=float)
         p_spread = pred_df.max(axis=1) - pred_df.min(axis=1)
         halo_out[cond] = {
             "corr_matrix": p_corr.round(4).tolist(),
@@ -427,13 +436,14 @@ def analyze_diagnostics(
         mtmm_mat = np.zeros((len(CRITERIA), len(CRITERIA)))
         diag_checks = {}
         for i, c in enumerate(CRITERIA):
+            p_arr = pred_df[c].to_numpy(dtype=float)
             for j, k in enumerate(CRITERIA):
-                mtmm_mat[i, j] = float(pearsonr(pred_df[c], human_df[k])[0])
+                mtmm_mat[i, j] = _pearson(p_arr, human_df[k].to_numpy(dtype=float))
             best_off_j = int(np.argmax([mtmm_mat[i, j] if j != i else -2.0 for j in range(len(CRITERIA))]))
             best_off_c = CRITERIA[best_off_j]
-            margin_b = fast_pearson_batch(pred_df[c].values[idx], human_df[c].values[idx]) - fast_pearson_batch(
-                pred_df[c].values[idx], human_df[best_off_c].values[idx]
-            )
+            h_own = human_df[c].to_numpy(dtype=float)
+            h_off = human_df[best_off_c].to_numpy(dtype=float)
+            margin_b = fast_pearson_batch(p_arr[idx], h_own[idx]) - fast_pearson_batch(p_arr[idx], h_off[idx])
             diag_checks[c] = {
                 "diag_r": float(mtmm_mat[i, i]),
                 "max_off_diag_c": best_off_c,
@@ -452,27 +462,29 @@ def analyze_diagnostics(
 
     # 5b. Rater-Harshness Attribution (computed strictly out-of-sample on train.csv raters!) & 4-Tier Variation
     raw_clean = load_clean_raw_raters()
-    train_ids = set(train["text_id_kaggle"])
-    raw_train = raw_clean[raw_clean["text_id_kaggle"].isin(train_ids)].copy()
+    train_ids = list(train["text_id_kaggle"].astype(str))
+    raw_train = pd.DataFrame(raw_clean.loc[raw_clean["text_id_kaggle"].isin(train_ids)])
 
     # Out-of-sample rater severity (mean across all 6 traits assigned by each rater on train.csv)
-    r_rows = []
+    rater_buckets: dict[str, list[float]] = {}
     for side in ("1", "2"):
-        sub_r = raw_train[[f"Rater_{side}"] + [f"{col}_{side}" for col in TRAIT_COLS]].copy()
-        sub_r.columns = ["rater"] + list(CRITERIA)
-        sub_r["mean6"] = sub_r[list(CRITERIA)].mean(axis=1)
-        r_rows.append(sub_r[["rater", "mean6"]])
-    rater_train_mean = pd.concat(r_rows, ignore_index=True).groupby("rater")["mean6"].mean()
-    global_train_mean = float(rater_train_mean.mean())
+        means6 = raw_train[[f"{col}_{side}" for col in TRAIT_COLS]].mean(axis=1).to_numpy(dtype=float)
+        for r_name, val in zip(raw_train[f"Rater_{side}"].astype(str), means6):
+            rater_buckets.setdefault(r_name, []).append(float(val))
+    rater_train_map: dict[str, float] = {k: float(np.mean(v)) for k, v in rater_buckets.items()}
+    global_train_mean = float(np.mean(list(rater_train_map.values())))
 
     test_raw = test_sub.merge(raw_clean, on="text_id_kaggle", how="inner")
-    r1_sev = test_raw["Rater_1"].map(rater_train_mean).fillna(global_train_mean)
-    r2_sev = test_raw["Rater_2"].map(rater_train_mean).fillna(global_train_mean)
+    r1_sev = np.array([rater_train_map.get(str(r), global_train_mean) for r in test_raw["Rater_1"]], dtype=float)
+    r2_sev = np.array([rater_train_map.get(str(r), global_train_mean) for r in test_raw["Rater_2"]], dtype=float)
     # Positive harshness = assigned raters scored LOWER than average on train.csv (e.g., rater_9)
-    pair_harshness = (global_train_mean - 0.5 * (r1_sev + r2_sev)).values
+    pair_harshness = global_train_mean - 0.5 * (r1_sev + r2_sev)
 
     # Human disagreement sum across the 6 analytic traits -> 4 Human-Variation Tiers
-    sum_diff_6 = np.sum([np.abs(test_raw[f"{col}_1"].values - test_raw[f"{col}_2"].values) for col in TRAIT_COLS], axis=0)
+    sum_diff_6 = np.sum(
+        [np.abs(test_raw[f"{col}_1"].to_numpy(dtype=float) - test_raw[f"{col}_2"].to_numpy(dtype=float)) for col in TRAIT_COLS],
+        axis=0,
+    )
     tiers = np.where(
         sum_diff_6 == 0,
         "0_Exact_Agree",
@@ -483,14 +495,14 @@ def analyze_diagnostics(
     variation_out: dict[str, dict] = {}
     for cond in CONDITIONS:
         pred_macro = np.mean([scores_r1[cond][c] for c in CRITERIA], axis=0)
-        true_macro = human_df.mean(axis=1).values
+        true_macro = human_df.mean(axis=1).to_numpy(dtype=float)
         resid_macro = pred_macro - true_macro
-        mae_essay = np.mean([np.abs(scores_r1[cond][c] - human_df[c].values) for c in CRITERIA], axis=0)
+        mae_essay = np.mean([np.abs(scores_r1[cond][c] - human_df[c].to_numpy(dtype=float)) for c in CRITERIA], axis=0)
 
-        rho_h, p_h = spearmanr(pair_harshness, resid_macro)
+        sp_h = spearmanr(pair_harshness, resid_macro)
         harshness_out[cond] = {
-            "spearman_r_harshness_vs_residual": float(rho_h),
-            "p_value": float(p_h),
+            "spearman_r_harshness_vs_residual": _scalar(sp_h[0]),
+            "p_value": _scalar(sp_h[1]),
         }
 
         tier_stats = {}
@@ -504,24 +516,24 @@ def analyze_diagnostics(
         # Per-criterion pooled exact agreement (|R1-R2|==0) vs disagreement (|R1-R2|>=1)
         exact_errs, disag_errs = [], []
         for col, c in zip(TRAIT_COLS, CRITERIA):
-            h_diff = np.abs(test_raw[f"{col}_1"].values - test_raw[f"{col}_2"].values)
-            e_abs = np.abs(scores_r1[cond][c] - human_df[c].values)
+            h_diff = np.abs(test_raw[f"{col}_1"].to_numpy(dtype=float) - test_raw[f"{col}_2"].to_numpy(dtype=float))
+            e_abs = np.abs(scores_r1[cond][c] - human_df[c].to_numpy(dtype=float))
             exact_errs.extend(e_abs[h_diff == 0].tolist())
             disag_errs.extend(e_abs[h_diff >= 1].tolist())
-        u_stat, u_p = mannwhitneyu(exact_errs, disag_errs, alternative="two-sided")
+        u_res = mannwhitneyu(exact_errs, disag_errs, alternative="two-sided")
         variation_out[cond] = {
             "tiers": tier_stats,
             "pooled_exact_agree_mae": float(np.mean(exact_errs)),
             "pooled_disagree_mae": float(np.mean(disag_errs)),
-            "mannwhitney_u_p": float(u_p),
+            "mannwhitney_u_p": _scalar(u_res[1]),
         }
 
     # 5c. Score-Band Error Breakdown (Low <=2.0, Mid 2.5-3.5, High >=4.0)
     bands_out: dict[str, dict] = {}
-    band_col = test_sub["score_band"].values
+    band_col = test_sub["score_band"].to_numpy(dtype=str)
     for cond in CONDITIONS:
-        mae_essay = np.mean([np.abs(scores_r1[cond][c] - human_df[c].values) for c in CRITERIA], axis=0)
-        bias_essay = np.mean([scores_r1[cond][c] - human_df[c].values for c in CRITERIA], axis=0)
+        mae_essay = np.mean([np.abs(scores_r1[cond][c] - human_df[c].to_numpy(dtype=float)) for c in CRITERIA], axis=0)
+        bias_essay = np.mean([scores_r1[cond][c] - human_df[c].to_numpy(dtype=float) for c in CRITERIA], axis=0)
         bands_out[cond] = {}
         for bname in ("Low", "Mid", "High"):
             m = band_col == bname
@@ -532,34 +544,34 @@ def analyze_diagnostics(
             }
 
     # 5d. Length / Verbosity Bias & PII Placeholder Penalty
-    wc = test_sub["wc_actual"].values
-    has_pii = test_sub["full_text"].apply(lambda t: bool(PII_PATTERN.search(str(t)))).values
+    wc = test_sub["wc_actual"].to_numpy(dtype=float)
+    has_pii = np.array([bool(PII_PATTERN.search(str(t))) for t in test_sub["full_text"]], dtype=bool)
     length_out: dict[str, dict] = {}
-    pii_out: dict[str, dict] = {"n_with_pii": int(has_pii.sum()), "n_clean": int((~has_pii).sum())}
+    pii_out: dict[str, Any] = {"n_with_pii": int(has_pii.sum()), "n_clean": int((~has_pii).sum())}
 
     for cond in CONDITIONS:
         length_out[cond] = {}
         for c in CRITERIA:
-            rho, pv = spearmanr(wc, scores_r1[cond][c] - human_df[c].values)
-            length_out[cond][c] = {"spearman_r": float(rho), "p_value": float(pv)}
-        resid_macro = np.mean([scores_r1[cond][c] - human_df[c].values for c in CRITERIA], axis=0)
-        rho_m, pv_m = spearmanr(wc, resid_macro)
-        length_out[cond]["macro"] = {"spearman_r": float(rho_m), "p_value": float(pv_m)}
+            sp_c = spearmanr(wc, scores_r1[cond][c] - human_df[c].to_numpy(dtype=float))
+            length_out[cond][c] = {"spearman_r": _scalar(sp_c[0]), "p_value": _scalar(sp_c[1])}
+        resid_macro = np.mean([scores_r1[cond][c] - human_df[c].to_numpy(dtype=float) for c in CRITERIA], axis=0)
+        sp_m = spearmanr(wc, resid_macro)
+        length_out[cond]["macro"] = {"spearman_r": _scalar(sp_m[0]), "p_value": _scalar(sp_m[1])}
 
         pii_out[cond] = {}
         for c in ("conventions", "vocabulary"):
-            res_c = scores_r1[cond][c] - human_df[c].values
-            _, pv_pii = mannwhitneyu(res_c[has_pii], res_c[~has_pii], alternative="two-sided")
+            res_c = scores_r1[cond][c] - human_df[c].to_numpy(dtype=float)
+            u_pii = mannwhitneyu(res_c[has_pii], res_c[~has_pii], alternative="two-sided")
             pii_out[cond][c] = {
                 "pii_mean_bias": float(res_c[has_pii].mean()),
                 "clean_mean_bias": float(res_c[~has_pii].mean()),
-                "mannwhitney_p": float(pv_pii),
+                "mannwhitney_p": _scalar(u_pii[1]),
             }
 
     # 5e. Score-grid distribution across 1.0..5.0 (exposes ceiling compression at 4.0)
     grid_vals = [1.0 + 0.5 * i for i in range(9)]
     score_dist: dict[str, dict[str, float]] = {}
-    h_flat = human_df.values.ravel()
+    h_flat = human_df.to_numpy(dtype=float).ravel()
     score_dist["human"] = {f"{v:.1f}": float(np.mean(h_flat == v) * 100.0) for v in grid_vals}
     for cond in CONDITIONS:
         c_flat = np.concatenate([scores_r1[cond][c] for c in CRITERIA])

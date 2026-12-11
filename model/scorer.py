@@ -181,13 +181,13 @@ if __name__ == "__main__":
         train = pd.read_csv(ROOT / "data" / "raw" / "ELLIPSE_Final_github_train.csv", dtype={"text_id_kaggle": str})
         client = get_client()
         for _, row in train.sample(n=2, random_state=42).iterrows():
-            eid, text = row["text_id_kaggle"], row["full_text"]
+            eid, text = str(row["text_id_kaggle"]), str(row["full_text"])
             for cond in CONDITIONS:
                 res = score_essay(client, eid, text, rubric, condition=cond, cache_dir=ROOT / "results" / "smoke_cache")
                 sc = res["scores"]
                 vals = [sc[c]["score"] for c in CRITERIA]
                 q_ok = sum(quote_in_essay(sc[c]["quote"], text)[0] for c in CRITERIA)
                 print(f"{eid} | {cond:10s} | {vals} | exact_quotes={q_ok}/6 | {res['latency_s']}s")
-            print(f"{eid} | HUMAN_TRUE | {[float(row[c.capitalize()]) for c in CRITERIA]}")
+            print(f"{eid} | HUMAN_TRUE | {[float(str(row[c.capitalize()])) for c in CRITERIA]}")
     else:
         print("Usage: uv run python -m model.scorer --dry-run | --smoke-test")
