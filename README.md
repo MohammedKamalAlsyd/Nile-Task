@@ -32,6 +32,12 @@ A pre-registered, single-factor controlled experiment investigating whether rubr
 3. **`H2` Borderline Supported:** Detailed criteria (`99–122` rubric words) gain `+0.097` vs `+0.064` on 34-word `Grammar` (`diff = +0.033`, 95% CI `[+0.0001, +0.0650]`).
 4. **Diagnostics & Perturbation:** Out-of-sample human rater harshness predicts test residuals (`Spearman ρ = +0.338, p = 9.54 × 10⁻⁷`), PII redaction tags trigger a hidden `-0.21` `Conventions` penalty (`p = 0.042`), verbatim quote accuracy is `88.9%` exact (`90.8%` normalized), and controlled `Break Conventions` perturbation (`n = 20`) achieves **`3.36×` selectivity** (`-1.025` target vs `0.305` other-5 spillover, Wilcoxon `p = 3.60 × 10⁻⁴`, `r_rb = +0.910`).
 
+### Experimental Budget & Sample-Size Rationale (`N = 200`, `n = 50`, `k = 3` → `1,050` Calls)
+- **Why `N = 200` stratified essays (not 100 or 500):** Train-only 400-resample bootstrap power checks (`analysis/01_ellipse_data_audit.ipynb`, Section 2c) showed `N = 200` is the first sample size whose single-trait 95% QWK CI half-width drops below `±0.10` (`±0.099`) while covering `> 90%` of the `15.6×`-skewed prompts (`41.0/44` expected; `39/44` realized in `test.csv`) and preserving rare `Low ≤ 2.0` (`19`) and `High ≥ 4.0` (`33`) score bands via stratification.
+- **Why `k = 3` repeated runs (not 2 or 5):** Follows the **Koo & Li (2016)** ICC reliability guideline (`k ≥ 3` repeated measurements). Unlike `k = 2` (`df = 1`, where a single outlier is indistinguishable from systematic drift), `k = 3` yields `df = 2` within-essay SDs, valid `ICC(2,1)` estimates, and 3 pairwise checks per score without burning extra quota (`+150` calls per additional `k`).
+- **Why `n = 50` stability subsample (25% of `N = 200`):** Exceeds Koo & Li's `n ≥ 30` minimum by `67%`, preserves rare `Low`/`High` strata (`~5` Low / `~37` Mid / `~8` High essays), and produces **`300` criterion-level SD estimates** (`50 × 6`) and **`900` pairwise comparisons** (`50 × 6 × 3`) per condition while avoiding the `1,800`-call overhead of repeating all 200 essays 3 times.
+- **Why `1,050` total calls (`600 + 450`):** Primary evaluation runs **`200 × 3 × 1 = 600` calls at `T = 0.0, seed = 42`** for exact reproducibility (`100.0%` live-vs-cache match), while stability runs **`50 × 3 × 3 = 450` separate calls at `T = 0.2`** (`seeds 102–104`) so deterministic (`T = 0.0`) and stochastic (`T = 0.2`) variances are never mixed.
+
 ---
 
 ## Repository Structure
@@ -82,7 +88,7 @@ A pre-registered, single-factor controlled experiment investigating whether rubr
 │   └── presentation.pdf                       # Submission-ready 10-slide PDF export
 └── utils/
     ├── text_utils.py                          # Score snapping, guardrails, forensics & HTML diff
-    ├── viz.py                                 # Audit plots & BeautifulTable helpers
+    ├── viz.py                                 # Recharts-styled audit plots & annotated HTML table helpers
     └── results_viz.py                         # 6 publication figures (headless + Jupyter)
 ```
 
