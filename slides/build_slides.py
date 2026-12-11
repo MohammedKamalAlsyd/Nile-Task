@@ -19,8 +19,9 @@ from typing import Sequence
 from PIL import Image
 from pptx import Presentation
 from pptx.dml.color import RGBColor
-from pptx.enum.shapes import MSO_SHAPE
+from pptx.enum.shapes import MSO_CONNECTOR, MSO_SHAPE
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
+from pptx.oxml import parse_xml
 from pptx.oxml.ns import qn
 from pptx.oxml.xmlchemy import OxmlElement
 from pptx.presentation import Presentation as PresentationType
@@ -45,8 +46,16 @@ RULE = RGBColor(0xDA, 0xE2, 0xEA)
 NAVY = RGBColor(0x14, 0x3E, 0x6B)
 NAVY_SOFT = RGBColor(0x2B, 0x61, 0x99)
 GREEN = RGBColor(0x16, 0x65, 0x34)
+GREEN_BG = RGBColor(0xF0, 0xFD, 0xF4)
 AMBER = RGBColor(0xB4, 0x53, 0x09)
 WARM_BORDER = RGBColor(0xE0, 0xC8, 0x91)
+
+# Severity-coded red/amber spectrum (stroke thickness encodes severity)
+SEV_LOW = RGBColor(0xD9, 0x77, 0x06)
+SEV_MED = RGBColor(0xEA, 0x58, 0x0C)
+SEV_CRIT = RGBColor(0xDC, 0x26, 0x26)
+MED_BG = RGBColor(0xFF, 0xF7, 0xED)
+CRIT_BG = RGBColor(0xFE, 0xF2, 0xF2)
 
 FONT_SERIF = "Georgia"
 FONT_SANS = "Segoe UI"
@@ -115,6 +124,379 @@ def _add_line(
     color: RGBColor = RULE,
 ):
     return _add_rect(slide, left, top, width, height, fill_color=color)
+
+
+def _add_node_circle(
+    slide,
+    cx: float,
+    cy: float,
+    diam: float,
+    title: str,
+    subtitle: str = "",
+    border_color: RGBColor = NAVY,
+    border_pt: float = 2.6,
+    fill_color: RGBColor = WHITE,
+    title_color: RGBColor = INK,
+    dashed: bool = False,
+):
+    """Draw a clean flat circular graph node centered at (cx, cy)."""
+    shape = slide.shapes.add_shape(
+        MSO_SHAPE.OVAL,
+        Inches(cx - diam / 2.0),
+        Inches(cy - diam / 2.0),
+        Inches(diam),
+        Inches(diam),
+    )
+    shape.fill.solid()
+    shape.fill.fore_color.rgb = fill_color
+    shape.line.color.rgb = border_color
+    shape.line.width = Pt(border_pt)
+    if dashed:
+        ln = shape.line._get_or_add_ln()
+        prst_dash = OxmlElement("a:prstDash")
+        prst_dash.set("val", "dash")
+        ln.append(prst_dash)
+    _strip_shadow(shape)
+
+    tf = shape.text_frame
+    tf.word_wrap = True
+    tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    tf.margin_left = Inches(0.03)
+    tf.margin_right = Inches(0.03)
+    tf.margin_top = Inches(0.02)
+    tf.margin_bottom = Inches(0.02)
+
+    p1 = tf.paragraphs[0]
+    p1.alignment = PP_ALIGN.CENTER
+    p1.line_spacing = 1.05
+    r1 = p1.add_run()
+    r1.text = title
+    r1.font.name = FONT_SANS
+    r1.font.size = Pt(12.0 if len(title) <= 6 else 10.4)
+    r1.font.bold = True
+    r1.font.color.rgb = title_color
+
+    if subtitle:
+        p2 = tf.add_paragraph()
+        p2.alignment = PP_ALIGN.CENTER
+        p2.line_spacing = 1.05
+        p2.space_before = Pt(1.5)
+        r2 = p2.add_run()
+        r2.text = subtitle
+        r2.font.name = FONT_SANS
+        r2.font.size = Pt(8.8)
+        r2.font.color.rgb = MUTED
+    return shape
+
+
+def _add_badge_circle(
+    slide,
+    cx: float,
+    cy: float,
+    num_text: str,
+    fill_color: RGBColor = SEV_CRIT,
+    diam: float = 0.28,
+):
+    """Small circular step-number badge on graph edges or callout cards."""
+    shape = slide.shapes.add_shape(
+        MSO_SHAPE.OVAL,
+        Inches(cx - diam / 2.0),
+        Inches(cy - diam / 2.0),
+        Inches(diam),
+        Inches(diam),
+    )
+    shape.fill.solid()
+    shape.fill.fore_color.rgb = fill_color
+    shape.line.fill.background()
+    _strip_shadow(shape)
+
+    tf = shape.text_frame
+    tf.word_wrap = False
+    tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    tf.margin_left = Inches(0.0)
+    tf.margin_right = Inches(0.0)
+    tf.margin_top = Inches(0.0)
+    tf.margin_bottom = Inches(0.0)
+    p = tf.paragraphs[0]
+    p.alignment = PP_ALIGN.CENTER
+    r = p.add_run()
+    r.text = num_text
+    r.font.name = FONT_SANS
+    r.font.size = Pt(9.5)
+    r.font.bold = True
+    r.font.color.rgb = WHITE
+    return shape
+
+
+def _add_arrow(
+    slide,
+    x1: float,
+    y1: float,
+    x2: float,
+    y2: float,
+    color: RGBColor = NAVY_SOFT,
+    pt: float = 2.2,
+    dashed: bool = False,
+    arrow_end: bool = True,
+):
+    """Draw a clean directional connector with optional dash and triangle head."""
+    conn = slide.shapes.add_connector(
+        MSO_CONNECTOR.STRAIGHT, Inches(x1), Inches(y1), Inches(x2), Inches(y2)
+    )
+    conn.line.color.rgb = color
+    conn.line.width = Pt(pt)
+    ln = conn.line._get_or_add_ln()
+    if dashed:
+        dash = OxmlElement("a:prstDash")
+        dash.set("val", "dash")
+        ln.append(dash)
+    if arrow_end:
+        tail = OxmlElement("a:tailEnd")
+        tail.set("type", "triangle")
+        tail.set("w", "sm" if pt >= 5.5 else "med")
+        tail.set("len", "sm" if pt >= 5.5 else "med")
+        ln.append(tail)
+    _strip_shadow(conn)
+    return conn
+
+
+def _add_curved_arrow(
+    slide,
+    x1: float,
+    y1: float,
+    cx1: float,
+    cy1: float,
+    cx2: float,
+    cy2: float,
+    x2: float,
+    y2: float,
+    color: RGBColor = NAVY_SOFT,
+    pt: float = 2.4,
+    dashed: bool = False,
+    arrow_end: bool = True,
+):
+    """Draw a smooth rounded cubic Bezier curved arrow via native OOXML <a:custGeom>."""
+    min_x = min(x1, cx1, cx2, x2)
+    max_x = max(x1, cx1, cx2, x2)
+    min_y = min(y1, cy1, cy2, y2)
+    max_y = max(y1, cy1, cy2, y2)
+    w_in = max(max_x - min_x, 0.08)
+    h_in = max(max_y - min_y, 0.08)
+
+    shape = slide.shapes.add_shape(
+        MSO_SHAPE.RECTANGLE,
+        Inches(min_x),
+        Inches(min_y),
+        Inches(w_in),
+        Inches(h_in),
+    )
+    emu = 914400.0
+    w_emu = max(int(round(w_in * emu)), 1)
+    h_emu = max(int(round(h_in * emu)), 1)
+
+    def _pt(px: float, py: float) -> tuple[int, int]:
+        return (
+            int(round((px - min_x) * emu)),
+            int(round((py - min_y) * emu)),
+        )
+
+    p1x, p1y = _pt(x1, y1)
+    c1x, c1y = _pt(cx1, cy1)
+    c2x, c2y = _pt(cx2, cy2)
+    p2x, p2y = _pt(x2, y2)
+
+    cust_geom = parse_xml(
+        f'<a:custGeom xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">'
+        f'  <a:avLst/><a:gdLst/><a:ahLst/><a:cxnLst/>'
+        f'  <a:rect l="l" t="t" r="r" b="b"/>'
+        f'  <a:pathLst>'
+        f'    <a:path w="{w_emu}" h="{h_emu}" fill="none">'
+        f'      <a:moveTo><a:pt x="{p1x}" y="{p1y}"/></a:moveTo>'
+        f'      <a:cubicBezTo>'
+        f'        <a:pt x="{c1x}" y="{c1y}"/>'
+        f'        <a:pt x="{c2x}" y="{c2y}"/>'
+        f'        <a:pt x="{p2x}" y="{p2y}"/>'
+        f'      </a:cubicBezTo>'
+        f'    </a:path>'
+        f'  </a:pathLst>'
+        f'</a:custGeom>'
+    )
+    spPr = shape._element.spPr
+    prst = spPr.find(qn("a:prstGeom"))
+    if prst is not None:
+        prst.addnext(cust_geom)
+        spPr.remove(prst)
+    else:
+        spPr.append(cust_geom)
+
+    shape.fill.background()
+    shape.line.color.rgb = color
+    shape.line.width = Pt(pt)
+    ln = shape.line._get_or_add_ln()
+    ln.set("cap", "rnd")
+    if dashed:
+        dash = OxmlElement("a:prstDash")
+        dash.set("val", "dash")
+        ln.append(dash)
+    if arrow_end:
+        tail = OxmlElement("a:tailEnd")
+        tail.set("type", "triangle")
+        tail.set("w", "sm" if pt >= 5.0 else "med")
+        tail.set("len", "sm" if pt >= 5.0 else "med")
+        ln.append(tail)
+    _strip_shadow(shape)
+    return shape
+
+
+def _add_callout_card(
+    slide,
+    left: float,
+    top: float,
+    width: float,
+    height: float,
+    num_text: str,
+    title: str,
+    sev_tag: str,
+    body: str,
+    accent: RGBColor,
+    bg_color: RGBColor,
+) -> list:
+    """Compact right-rail numbered note card that animates in with its graph step."""
+    bg = _add_rect(slide, left, top, width, height, fill_color=bg_color, line_color=RULE, line_pt=0.6)
+    bar = _add_rect(slide, left, top, 0.06, height, fill_color=accent)
+    badge = _add_badge_circle(slide, left + 0.28, top + 0.27, num_text, fill_color=accent, diam=0.26)
+    head = _add_textbox(
+        slide,
+        left + 0.48,
+        top + 0.13,
+        width - 1.38,
+        0.28,
+        text=title,
+        font_name=FONT_SANS,
+        font_size=10.8,
+        bold=True,
+        color=INK,
+    )
+    tag = _add_textbox(
+        slide,
+        left + width - 0.92,
+        top + 0.14,
+        0.84,
+        0.24,
+        text=sev_tag,
+        font_name=FONT_SANS,
+        font_size=8.4,
+        bold=True,
+        color=accent,
+        align=PP_ALIGN.RIGHT,
+    )
+    txt = _add_textbox(
+        slide,
+        left + 0.16,
+        top + 0.45,
+        width - 0.26,
+        height - 0.50,
+        text=body,
+        font_name=FONT_SANS,
+        font_size=9.7,
+        color=MUTED,
+        line_spacing=1.18,
+    )
+    return [bg, bar, badge, head, tag, txt]
+
+
+def _add_click_fade_animations(slide, click_groups: Sequence[Sequence[int]]) -> None:
+    """Inject native ECMA-376 PowerPoint click-by-click Fade-In animations (<p:timing>).
+
+    Each inner sequence of shape_ids appears together on one slide-show click
+    (first shape = clickEffect, remaining shapes = withEffect).
+    """
+    valid_groups = [[int(sid) for sid in grp] for grp in click_groups if grp]
+    if not valid_groups:
+        return
+
+    nid = 3
+    group_xml_parts: list[str] = []
+    for grp in valid_groups:
+        g_outer = nid
+        g_inner = nid + 1
+        nid += 2
+        eff_parts: list[str] = []
+        for idx, spid in enumerate(grp):
+            c_par = nid
+            c_set = nid + 1
+            c_anim = nid + 2
+            nid += 3
+            node_type = "clickEffect" if idx == 0 else "withEffect"
+            eff_parts.append(
+                f'<p:par>'
+                f'  <p:cTn id="{c_par}" presetID="10" presetClass="entr" presetSubtype="0" fill="hold" nodeType="{node_type}">'
+                f'    <p:stCondLst><p:cond delay="0"/></p:stCondLst>'
+                f'    <p:childTnLst>'
+                f'      <p:set>'
+                f'        <p:cBhvr>'
+                f'          <p:cTn id="{c_set}" dur="1" fill="hold"><p:stCondLst><p:cond delay="0"/></p:stCondLst></p:cTn>'
+                f'          <p:tgtEl><p:spTgt spid="{spid}"/></p:tgtEl>'
+                f'          <p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst>'
+                f'        </p:cBhvr>'
+                f'        <p:to><p:strVal val="visible"/></p:to>'
+                f'      </p:set>'
+                f'      <p:animEffect transition="in" filter="fade">'
+                f'        <p:cBhvr>'
+                f'          <p:cTn id="{c_anim}" dur="350"/>'
+                f'          <p:tgtEl><p:spTgt spid="{spid}"/></p:tgtEl>'
+                f'        </p:cBhvr>'
+                f'      </p:animEffect>'
+                f'    </p:childTnLst>'
+                f'  </p:cTn>'
+                f'</p:par>'
+            )
+        group_xml_parts.append(
+            f'<p:par>'
+            f'  <p:cTn id="{g_outer}" fill="hold">'
+            f'    <p:stCondLst><p:cond delay="indefinite"/></p:stCondLst>'
+            f'    <p:childTnLst>'
+            f'      <p:par>'
+            f'        <p:cTn id="{g_inner}" fill="hold">'
+            f'          <p:stCondLst><p:cond delay="0"/></p:stCondLst>'
+            f'          <p:childTnLst>{"".join(eff_parts)}</p:childTnLst>'
+            f'        </p:cTn>'
+            f'      </p:par>'
+            f'    </p:childTnLst>'
+            f'  </p:cTn>'
+            f'</p:par>'
+        )
+
+    timing_xml = (
+        '<p:timing xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main"'
+        '          xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">'
+        '  <p:tnLst>'
+        '    <p:par>'
+        '      <p:cTn id="1" dur="indefinite" restart="never" nodeType="tmRoot">'
+        '        <p:childTnLst>'
+        '          <p:seq concurrent="1" nextAc="seek">'
+        '            <p:cTn id="2" dur="indefinite" nodeType="mainSeq">'
+        f'              <p:childTnLst>{"".join(group_xml_parts)}</p:childTnLst>'
+        '            </p:cTn>'
+        '            <p:prevCondLst><p:cond evt="onPrev" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:prevCondLst>'
+        '            <p:nextCondLst><p:cond evt="onNext" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:nextCondLst>'
+        '          </p:seq>'
+        '        </p:childTnLst>'
+        '      </p:cTn>'
+        '    </p:par>'
+        '  </p:tnLst>'
+        '</p:timing>'
+    )
+    timing_el = parse_xml(timing_xml)
+    sld = slide._element
+    existing = sld.find(qn("p:timing"))
+    if existing is not None:
+        sld.remove(existing)
+    ext_lst = sld.find(qn("p:extLst"))
+    if ext_lst is not None:
+        ext_lst.addprevious(timing_el)
+    else:
+        sld.append(timing_el)
 
 
 def _add_textbox(
@@ -493,109 +875,52 @@ def build_slide_01(prs: PresentationType) -> None:
 
 
 def build_slide_02(prs: PresentationType) -> None:
-    """Slide 2: THE INVESTIGATION KEYMAP (5 Connected Stages — How We Think)."""
+    """Slide 2: Light, Clean 5-Step Presentation Outline (Zero Internal Repo Jargon)."""
     slide = _new_slide(prs)
     _add_header(
         slide,
         2,
-        "Investigation Keymap  ·  How We Think",
-        "Five connected stages: each finding drove the very next decision",
-        bridge_next="Walkthrough begins at Stage 1: What the train-only audit uncovered before any experiment →",
+        "Presentation Outline",
+        "Five steps from dataset audit to live evaluation",
+        bridge_next="Step 1: How the ELLIPSE corpus was built — and where critical biases entered →",
     )
 
-    # Subtle literature gap anchor at top (1 clean line)
     _add_textbox(
         slide,
         0.65,
-        1.22,
+        1.28,
         12.03,
         0.34,
-        text="Literature Gap: Prior AES studies [1–6] pit long rubrics against short bare prompts (confounding length with meaning) and rarely audit human label noise [7].",
+        text="Research Question #1: Does rubric-aware prompting improve criterion-level LLM essay scoring on the ELLIPSE corpus?",
         font_name=FONT_SANS,
-        font_size=11.5,
+        font_size=12.5,
         italic=True,
         color=MUTED,
     )
 
-    # 5-stage horizontal connected timeline
-    stages_data = [
-        (
-            "01",
-            "Train-Only Audit",
-            "Notebook 01 · test sealed",
-            NAVY,
-            [
-                "Leaky English filter",
-                "0.79-pt rater severity gap",
-                "34w Grammar paradox",
-            ],
-            "Drove guardrails, H2 & metrics",
-        ),
-        (
-            "02",
-            "Locked Design",
-            "Commit 63c3394",
-            NAVY,
-            [
-                "Pre-registered H1a–H3",
-                "Exact 1,567 = 1,567 tok",
-                "Stratified N = 200 ($0)",
-            ],
-            "Isolated semantics from length",
-        ),
-        (
-            "03",
-            "Controlled Test",
-            "Notebook 02 · 1,050 calls",
-            GREEN,
-            [
-                "H1a won: +0.085 (6/6)",
-                "H1b refuted on raw QWK",
-                "Twist: Full won r = 0.632",
-            ],
-            "Exposed harshness confound",
-        ),
-        (
-            "04",
-            "Forensic Audit",
-            "Perturbation & Quotes",
-            AMBER,
-            [
-                "Hard 4.0 ceiling (0% ≥ 4.5)",
-                "MFRM proof (p = 9.5e-7)",
-                "3.36× selectivity · PII −0.21",
-            ],
-            "Proved bias, not hallucination",
-        ),
-        (
-            "05",
-            "Demo & Next",
-            "Streamlit + 2×2 Plan",
-            NAVY_SOFT,
-            [
-                "Live 2-tab Diff Lab",
-                "Scalar fix → 0.588* QWK",
-                "Next: 2×2 anchor study",
-            ],
-            "Ready for live essays now",
-        ),
+    outline = [
+        ("01", "Dataset & Audit", "How ELLIPSE was built, filtered, and where bias entered.", NAVY),
+        ("02", "Experimental Design", "Controlled prompting conditions, hypotheses, and baselines.", NAVY),
+        ("03", "Main Results", "Rubric gains, the calibration twist, and mechanistic tests.", GREEN),
+        ("04", "Error Forensics", "Trait separation, run stability, and why the model is harsh.", AMBER),
+        ("05", "Demo & Next Steps", "Live interactive scoring app, limitations, and calibration plan.", NAVY_SOFT),
     ]
 
     col_w = 2.22
     gap = 0.23
     start_x = 0.65
-    top_y = 2.02
+    top_y = 2.42
 
-    for i, (num, name, src, accent, findings, outcome) in enumerate(stages_data):
+    for i, (num, title, desc, accent) in enumerate(outline):
         x = start_x + i * (col_w + gap)
 
-        # Stage number pill (clean flat square)
-        _add_rect(slide, x, top_y, 0.54, 0.54, fill_color=accent)
+        # Clean flat numbered square
+        _add_rect(slide, x, top_y, 0.56, 0.56, fill_color=accent)
         _add_textbox(
             slide,
             x,
-            top_y + 0.08,
-            0.54,
+            top_y + 0.09,
+            0.56,
             0.38,
             text=num,
             font_name=FONT_SERIF,
@@ -605,13 +930,13 @@ def build_slide_02(prs: PresentationType) -> None:
             align=PP_ALIGN.CENTER,
         )
 
-        # Clean horizontal connector segment + arrow between stages (no overhang)
+        # Connector hairline + arrow to next step
         if i < 4:
-            _add_line(slide, x + 0.62, top_y + 0.27, col_w - 0.64, height=0.020, color=RULE)
+            _add_line(slide, x + 0.64, top_y + 0.28, col_w - 0.66, height=0.020, color=RULE)
             _add_textbox(
                 slide,
                 x + col_w + 0.01,
-                top_y + 0.07,
+                top_y + 0.08,
                 gap - 0.02,
                 0.38,
                 text="→",
@@ -622,147 +947,238 @@ def build_slide_02(prs: PresentationType) -> None:
                 align=PP_ALIGN.CENTER,
             )
 
-        # Stage title & artifact source
-        _add_textbox(slide, x, top_y + 0.66, col_w, 0.34, name, FONT_SANS, 13.5, bold=True, color=NAVY)
-        _add_textbox(slide, x, top_y + 0.98, col_w, 0.28, src, FONT_SANS, 9.8, italic=True, color=MUTED)
-
-        # Clean light panel holding the 3 extracted findings
-        _add_rect(slide, x, top_y + 1.34, col_w, 1.98, fill_color=TINT_BG, line_color=RULE, line_pt=0.6)
-        _add_rect(slide, x, top_y + 1.34, col_w, 0.05, fill_color=accent)
-        _add_bullets(
-            slide,
-            x + 0.10,
-            top_y + 1.48,
-            col_w - 0.20,
-            1.76,
-            [("", f) for f in findings],
-            font_size=11.6,
-            space_after=10.5,
-        )
-
-        # Outcome arrow below box
+        # Light airy card with topic title + 1 simple sentence
+        _add_rect(slide, x, top_y + 0.80, col_w, 2.04, fill_color=TINT_BG, line_color=RULE, line_pt=0.6)
+        _add_rect(slide, x, top_y + 0.80, col_w, 0.05, fill_color=accent)
+        _add_textbox(slide, x + 0.16, top_y + 1.02, col_w - 0.32, 0.42, title, FONT_SANS, 13.8, bold=True, color=NAVY)
         _add_textbox(
             slide,
-            x,
-            top_y + 3.44,
-            col_w,
-            0.66,
-            text="↓\n" + outcome,
+            x + 0.16,
+            top_y + 1.50,
+            col_w - 0.32,
+            1.15,
+            text=desc,
             font_name=FONT_SANS,
-            font_size=10.8,
-            bold=True,
-            color=accent,
-            align=PP_ALIGN.CENTER,
-            line_spacing=1.18,
+            font_size=11.6,
+            color=MUTED,
+            line_spacing=1.28,
         )
 
     _set_notes(
         slide,
-        "Timing: ~1:30.\n"
-        "Here is our entire research story in one map. Most prior AES papers pit a long rubric against a short "
-        "prompt, confounding prompt length with rubric meaning. We worked strictly in five linked stages: "
-        "Stage 1 audited train.csv alone — uncovering a leaky filter, unadjusted human rater harshness, and a "
-        "34-word Grammar paradox. Stage 2 locked those insights into PREREGISTRATION.md at commit 63c3394 with an "
-        "exact 1,567-token Shuffled control. Stage 3 ran 1,050 calls: H1a won decisively across all six criteria, "
-        "but H1b produced a surprising twist — Shuffled beat Full on raw QWK even though Full ranked better on "
-        "every single trait. Stage 4 went forensic to uncover the exact root cause: a 4.0 ceiling, human rater "
-        "harshness, a hidden PII penalty, and ELL rater leniency — not hallucination. Stage 5 turns every insight "
-        "into our live Streamlit Diff Lab and a concrete 2x2 calibration next experiment.",
+        "Timing: ~0:45.\n"
+        "Here is the simple five-step outline we will follow today: First, how the ELLIPSE dataset itself was built "
+        "and where critical selection and rater biases entered. Second, our controlled single-factor experimental "
+        "design. Third, our main findings — including an unexpected calibration twist. Fourth, a forensic error "
+        "audit explaining trait separation, stability, and harshness. Finally, our live demo and concrete next "
+        "experiment.",
     )
 
 
 def build_slide_03(prs: PresentationType) -> None:
-    """Slide 3: Stage 1 — Train-Only Audit (Clean 3-Row Finding -> Decision Flow)."""
+    """Slide 3: Stage 1 — Unified Rounded-Curve Animated ELLIPSE Pipeline & Key Biases."""
     slide = _new_slide(prs)
     _add_header(
         slide,
         3,
-        "Stage 1 · Train-Only Data Audit",
-        "Auditing train.csv first let three real flaws dictate our design",
+        "Stage 1 · ELLIPSE Dataset Pipeline & Key Biases",
+        "How 600k essays & 38 rubrics became 6,482 — and where bias entered",
         active_stage=0,
-        bridge_next="Stage 1 → Stage 2: How we locked these findings into commit 63c3394 before touching test.csv →",
+        bridge_next="Click [1]–[4] in Slide Show  ·  Stage 1 → Stage 2: How these findings shaped our experimental design →",
     )
 
+    # Clean Qualitative Color Legend (Zero numeric severity scores!)
+    _add_textbox(slide, 0.65, 1.18, 1.85, 0.24, "Highlight Legend:", FONT_SANS, 9.6, bold=True, color=MUTED)
+    _add_curved_arrow(slide, 2.22, 1.31, 2.38, 1.24, 2.52, 1.24, 2.68, 1.31, color=SEV_MED, pt=3.4, arrow_end=False)
+    _add_textbox(slide, 2.76, 1.18, 1.30, 0.24, "Moderate Bias", FONT_SANS, 9.4, bold=True, color=SEV_MED)
+    _add_curved_arrow(slide, 4.18, 1.31, 4.34, 1.24, 4.48, 1.24, 4.66, 1.31, color=SEV_CRIT, pt=6.2, arrow_end=False)
+    _add_textbox(slide, 4.74, 1.18, 1.35, 0.24, "High Severity", FONT_SANS, 9.6, bold=True, color=SEV_CRIT)
+    _add_curved_arrow(slide, 6.18, 1.31, 6.34, 1.24, 6.48, 1.24, 6.64, 1.31, color=GREEN, pt=3.0, arrow_end=False)
+    _add_textbox(slide, 6.72, 1.18, 1.40, 0.24, "Sealed Evaluation", FONT_SANS, 9.4, bold=True, color=GREEN)
     _add_textbox(
         slide,
-        0.65,
-        1.22,
-        12.03,
-        0.30,
-        text="Zero leakage: explored train.csv (n = 3,911) + non-test raw rater pool (6,316); kept test.csv (2,571; 0 ID overlap) sealed.",
+        9.20,
+        1.18,
+        3.48,
+        0.24,
+        text="Animated step-by-step on click [1]–[4]",
         font_name=FONT_SANS,
-        font_size=11.5,
+        font_size=9.2,
+        italic=True,
         color=MUTED,
+        align=PP_ALIGN.RIGHT,
     )
 
-    rows = [
-        (
-            "01",
-            "Leaky Pre-Filter",
-            "Raw pool keeps ‘?’, keyboard smash & 323w Spanish essays; train keeps a 14w fragment.",
-            "Built strict length, language & gibberish guardrails in live demo.",
-        ),
-        (
-            "02",
-            "Unadjusted Human Severity",
-            "MFRM pruned 27.1% (100%-agreed spiky essays) yet left a 0.79-pt rater gap unadjusted.",
-            "Predicted train rater harshness would correlate with test LLM errors.",
-        ),
-        (
-            "03",
-            "34-Word Grammar Paradox",
-            "Grammar has 34w (vs. 99–122w) & worst clash (8.6%), yet highest raw QWK (1.39× SD).",
-            "Formulated H2 + locked QWK primary alongside MAE and Pearson r.",
-        ),
+    # Starting Input Nodes (visible immediately on slide entry)
+    _add_node_circle(slide, 1.20, 2.38, 1.04, "600k", "US Essays", border_color=NAVY, border_pt=2.5)
+    _add_node_circle(slide, 1.20, 4.22, 1.04, "18P / 38R", "Lit & Rubrics", border_color=NAVY, border_pt=2.5)
+
+    # --- CLICK 1: Student Essays -> 3 Filters -> 8,890 Candidates (Moderate Bias) ---
+    c1 = [
+        _add_curved_arrow(slide, 1.75, 2.36, 2.32, 2.08, 2.74, 2.08, 3.24, 2.36, color=SEV_MED, pt=3.6),
+        _add_textbox(slide, 1.82, 1.84, 1.38, 0.24, "3 Filters", FONT_SANS, 9.8, bold=True, color=INK, align=PP_ALIGN.CENTER),
+        _add_textbox(slide, 1.74, 2.40, 1.54, 0.24, "ELL · Demo · ≥75%", FONT_SANS, 8.6, bold=True, color=SEV_MED, align=PP_ALIGN.CENTER),
+        _add_badge_circle(slide, 2.50, 2.16, "1", fill_color=SEV_MED, diam=0.28),
+        _add_node_circle(slide, 3.80, 2.38, 1.02, "8,890", "Candidates", border_color=SEV_MED, border_pt=2.8),
     ]
+    c1.extend(
+        _add_callout_card(
+            slide,
+            0.65,
+            5.48,
+            2.86,
+            1.28,
+            "1",
+            "3-Filter Selection",
+            "Moderate",
+            "Binary ELL + ≥75% spell clips weak beginners (1.0–1.5 scarce).",
+            SEV_MED,
+            MED_BG,
+        )
+    )
 
-    # Column labels
-    _add_textbox(slide, 0.65, 1.72, 6.20, 0.28, "WHAT WE FOUND IN NOTEBOOK 01", FONT_SANS, 9.5, bold=True, color=MUTED)
-    _add_textbox(slide, 7.65, 1.72, 5.00, 0.28, "HOW IT CHANGED OUR DESIGN", FONT_SANS, 9.5, bold=True, color=NAVY)
-    _add_line(slide, 0.65, 2.02, 12.03, height=0.014, color=RULE)
+    # --- CLICK 2: 18 Papers & 38 Rubrics -> Selection & Boards -> 7 Scales (1–5) (Moderate Bias) ---
+    c2 = [
+        _add_curved_arrow(slide, 1.75, 4.24, 2.32, 4.52, 2.74, 4.52, 3.24, 4.24, color=SEV_MED, pt=3.6),
+        _add_textbox(slide, 1.74, 3.92, 1.54, 0.24, "Selection & Boards", FONT_SANS, 9.2, bold=True, color=INK, align=PP_ALIGN.CENTER),
+        _add_textbox(slide, 1.74, 4.54, 1.54, 0.24, "Grammar vague (34w)", FONT_SANS, 8.5, bold=True, color=SEV_MED, align=PP_ALIGN.CENTER),
+        _add_badge_circle(slide, 2.50, 4.42, "2", fill_color=SEV_MED, diam=0.28),
+        _add_node_circle(slide, 3.80, 4.22, 1.02, "7 Scales", "1–5 Rubric", border_color=SEV_MED, border_pt=2.8),
+    ]
+    c2.extend(
+        _add_callout_card(
+            slide,
+            3.71,
+            5.48,
+            2.86,
+            1.28,
+            "2",
+            "Rubric Selection",
+            "Moderate",
+            "38 rubrics narrowed to 7 scales (1–5); Grammar left vague (34w).",
+            SEV_MED,
+            MED_BG,
+        )
+    )
 
-    for idx, (num, heading, evidence, action) in enumerate(rows):
-        y = 2.22 + idx * 1.38
-        if idx > 0:
-            _add_line(slide, 0.65, y - 0.18, 12.03, height=0.010, color=RULE)
+    # --- CLICK 3: Converge -> 8,890 Rated Pool -> MFRM (High Severity) -> -2,408 Dropped (27%) ---
+    c3 = [
+        _add_curved_arrow(slide, 4.34, 2.46, 4.92, 2.60, 5.10, 3.04, 5.42, 3.20, color=NAVY_SOFT, pt=2.4),
+        _add_curved_arrow(slide, 4.34, 4.14, 4.92, 4.00, 5.10, 3.56, 5.42, 3.40, color=NAVY_SOFT, pt=2.4),
+        _add_node_circle(slide, 5.98, 3.30, 1.04, "8,890", "2 Raters", border_color=SEV_CRIT, border_pt=3.0),
+        _add_textbox(slide, 5.42, 3.88, 1.12, 0.24, "κ < 0.60!", FONT_SANS, 9.2, bold=True, color=SEV_CRIT, align=PP_ALIGN.CENTER),
+        # Thick crimson curved arrow into MFRM
+        _add_curved_arrow(slide, 6.54, 3.30, 6.84, 3.16, 7.06, 3.16, 7.34, 3.30, color=SEV_CRIT, pt=6.0),
+        _add_node_circle(slide, 7.94, 3.30, 1.12, "MFRM", "Infit Filter", border_color=SEV_CRIT, border_pt=3.6, title_color=SEV_CRIT),
+        # Thick crimson sweeping curve UP to -2,408 Dropped
+        _add_curved_arrow(slide, 8.28, 2.76, 8.54, 2.08, 8.88, 1.94, 9.30, 1.96, color=SEV_CRIT, pt=6.4),
+        _add_badge_circle(slide, 8.64, 2.22, "3", fill_color=SEV_CRIT, diam=0.30),
+        _add_node_circle(
+            slide,
+            9.88,
+            1.96,
+            1.02,
+            "−2,408",
+            "27% Cut",
+            border_color=SEV_CRIT,
+            border_pt=3.2,
+            title_color=SEV_CRIT,
+            dashed=True,
+        ),
+        _add_textbox(slide, 10.46, 1.72, 1.48, 0.48, "Drops valid\nspiky essays!", FONT_SANS, 8.8, bold=True, color=SEV_CRIT, line_spacing=1.15),
+    ]
+    c3.extend(
+        _add_callout_card(
+            slide,
+            6.77,
+            5.48,
+            2.86,
+            1.28,
+            "3",
+            "Low κ & MFRM Cut",
+            "High",
+            "All 7 κ < 0.60; MFRM cut 27% on Infit, dropping 100%-agreed spiky essays.",
+            SEV_CRIT,
+            CRIT_BG,
+        )
+    )
 
-        # Left: Finding
-        _add_textbox(slide, 0.65, y, 0.58, 0.45, num, FONT_SERIF, 22.0, bold=True, color=NAVY_SOFT)
-        _add_textbox(slide, 1.30, y + 0.02, 5.45, 0.34, heading, FONT_SANS, 15.0, bold=True, color=NAVY)
-        _add_textbox(slide, 1.30, y + 0.40, 5.45, 0.68, evidence, FONT_SANS, 12.5, color=INK, line_spacing=1.22)
+    # --- CLICK 4: High Severity Lower Bypass + 6,482 Final -> Train (3,911) & Test (2,571) ---
+    c4 = [
+        # Moderate smooth kept curve MFRM -> 6,482
+        _add_curved_arrow(slide, 8.54, 3.34, 8.88, 3.40, 9.08, 3.52, 9.36, 3.60, color=SEV_MED, pt=3.4),
+        _add_textbox(slide, 8.56, 3.10, 0.86, 0.24, "73% kept", FONT_SANS, 8.6, bold=True, color=MUTED, align=PP_ALIGN.CENTER),
+        # Thick crimson sweeping LOWER BYPASS curve under MFRM into 6,482
+        _add_curved_arrow(slide, 8.06, 3.90, 8.38, 4.94, 9.52, 4.94, 9.86, 4.24, color=SEV_CRIT, pt=6.4),
+        _add_badge_circle(slide, 8.96, 4.68, "4", fill_color=SEV_CRIT, diam=0.30),
+        _add_textbox(
+            slide,
+            7.40,
+            4.86,
+            3.12,
+            0.26,
+            text="13 rater severity levels left unadjusted!",
+            font_name=FONT_SANS,
+            font_size=8.8,
+            bold=True,
+            color=SEV_CRIT,
+            align=PP_ALIGN.CENTER,
+        ),
+        _add_node_circle(slide, 9.96, 3.66, 1.10, "6,482", "Final Corpus", border_color=NAVY, border_pt=3.0),
+        # Smooth split curves -> Train (3,911) & Test (2,571)
+        _add_curved_arrow(slide, 10.52, 3.48, 10.98, 3.24, 11.16, 2.86, 11.54, 2.76, color=NAVY_SOFT, pt=2.8),
+        _add_node_circle(slide, 12.10, 2.72, 0.98, "3,911", "Train", border_color=NAVY, border_pt=2.6),
+        _add_curved_arrow(slide, 10.52, 3.84, 10.98, 4.08, 11.16, 4.44, 11.54, 4.52, color=GREEN, pt=3.0),
+        _add_node_circle(slide, 12.10, 4.54, 0.98, "2,571", "Test", border_color=GREEN, border_pt=3.0, title_color=GREEN),
+        _add_textbox(slide, 11.52, 5.06, 1.16, 0.22, "Sealed Eval", FONT_SANS, 8.6, bold=True, color=GREEN, align=PP_ALIGN.CENTER),
+    ]
+    c4.extend(
+        _add_callout_card(
+            slide,
+            9.83,
+            5.48,
+            2.85,
+            1.28,
+            "4",
+            "Rater Noise Bypass",
+            "High",
+            "Raw (R1+R2)/2 published despite 0.79-pt rater gap (proven on Test: p=9.5e-7).",
+            SEV_CRIT,
+            CRIT_BG,
+        )
+    )
 
-        # Center clean arrow
-        _add_textbox(slide, 6.88, y + 0.24, 0.60, 0.45, "→", FONT_SANS, 22.0, bold=True, color=NAVY, align=PP_ALIGN.CENTER)
-
-        # Right: Design Consequence
-        _add_rect(slide, 7.62, y + 0.06, 5.06, 0.94, fill_color=TINT_BG)
-        _add_rect(slide, 7.62, y + 0.06, 0.06, 0.94, fill_color=NAVY)
-        _add_textbox(slide, 7.82, y + 0.20, 4.76, 0.72, action, FONT_SANS, 13.0, bold=True, color=NAVY, line_spacing=1.24)
-
-    # Compact metadata footnote
-    _add_textbox(
+    _add_click_fade_animations(
         slide,
-        0.65,
-        6.40,
-        12.03,
-        0.42,
-        text="Metadata hygiene also resolved 7 train duplicates, bypassed a corrupt num_words column (2,611 logged on 152w essay), and flagged 368 PII-tagged essays for auditing.",
-        font_name=FONT_SANS,
-        font_size=11.0,
-        color=MUTED,
+        [
+            [s.shape_id for s in c1],
+            [s.shape_id for s in c2],
+            [s.shape_id for s in c3],
+            [s.shape_id for s in c4],
+        ],
     )
 
     _set_notes(
         slide,
-        "Timing: ~1:30.\n"
-        "Starting with Stage 1 — our train-only audit in Notebook 01 while test.csv stayed completely sealed. "
-        "Three findings directly shaped every decision that followed. First, despite the paper claiming a 75% "
-        "English spelling filter, the raw pool leaked single-character rows, keyboard smash, and 323-word Spanish "
-        "essays — so we built explicit guardrails into our demo. Second, unidimensional MFRM pruned 27% of essays "
-        "including 100%-agreed spiky essays while leaving a 0.79-point rater harshness gap unadjusted — so we "
-        "planned an out-of-sample test of whether human rater harshness predicts LLM residuals. Third, Grammar has "
-        "only 34 rubric words and the highest QWK only because its score variance is 1.39x wider than Vocabulary, "
-        "while predicting a constant 3.0 matches human MAE — motivating H2 and reporting QWK, MAE, and Pearson r.",
+        "Timing: ~2:00 (Animated step-by-step on click: 4 smooth clicks).\n"
+        "Before touching any LLM, we audited how ELLIPSE was built from scratch — orange curves mark moderate biases, "
+        "bold red curves mark high-severity issues.\n"
+        "[Click 1] Top track: From 600,000 U.S. state essays, 3 automated filters (binary state ELL, demographics, "
+        "and ≥75% English spelling) selected 8,890 candidate essays across 44 prompts. That filtering introduced "
+        "selection bias: weak beginners (1.0-1.5 scores) became scarce (only 2 essays at Vocab=1.0 in train). "
+        "(Note: 9 non-English/gibberish rows bypassed the spelling filter but were caught by human 0/0 scores; "
+        "zero survive in train/test, though this motivated guardrails in our live demo.)\n"
+        "[Click 2] Bottom track: The authors reviewed 18 published papers and 38 rubrics, narrowed them via teacher "
+        "and SLA boards into 7 integer scales (1-5). Here too there is rubric asymmetry: Grammar received only 34 "
+        "vague words vs. 99-122 words for other traits — which directly motivated Hypothesis H2.\n"
+        "[Click 3] HIGH SEVERITY: Two trained raters scored all 8,890 essays, but ALL 7 scales missed κ=0.60 "
+        "(0.518-0.599). To salvage reliability, authors applied unidimensional MFRM (Facets) and cut 2,408 essays "
+        "(27.1%) outside Infit [0.6, 1.4] — throwing away valid spiky essays with 100% human agreement (e.g., Row "
+        "6942: [3,4,3,3,3,2,2]).\n"
+        "[Click 4] HIGH SEVERITY BYPASS: MFRM found 13 distinct rater severity strata (0.79-pt gap: rater_9=2.67 vs. "
+        "rater_19=3.46), yet published raw unadjusted (R1+R2)/2 scores instead of MFRM Fair Averages! That rater "
+        "noise bypassed MFRM straight into the final 6,482 essays (3,911 Train for audit + 2,571 sealed Test — where "
+        "we later proved train rater harshness predicts sealed test LLM residuals at ρ=+0.338, p=9.54e-7).",
     )
 
 
@@ -1043,7 +1459,6 @@ def build_slide_09(prs: PresentationType) -> None:
         bridge_next="One final slide on limitations & our next experiment — then straight into the 5-minute live demo →",
     )
 
-    # Clean 3-column architectural flow (Step 1 -> Step 2 -> Step 3)
     pillars = [
         (
             "01",
@@ -1051,7 +1466,7 @@ def build_slide_09(prs: PresentationType) -> None:
             "From Stage 1 Audit",
             NAVY,
             [
-                ("Input Hygiene:", "Blocks <10w, non-Latin, Spanish & smash."),
+                ("Input Hygiene:", "Blocks <10w, non-Latin, Spanish & smash (0/6,482 FP)."),
                 ("Injection Flag:", "Detects ‘ignore / give 5.0’ pre-API."),
                 ("Deterministic:", "temp = 0.0, seed = 42, bounded retries."),
             ],
@@ -1062,7 +1477,7 @@ def build_slide_09(prs: PresentationType) -> None:
             "From Stage 3 & 4 Findings",
             NAVY_SOFT,
             [
-                ("Any Input:", "Paste, upload .txt, or pick random train."),
+                ("Any Input:", "Paste, upload .txt, or pick random train essay."),
                 ("Compare Live:", "Full, Names-Only, Shuffled, or side-by-side."),
                 ("Evidence + Bias:", "Inline highlighted quotes + +0.72 toggle."),
             ],
@@ -1105,7 +1520,6 @@ def build_slide_09(prs: PresentationType) -> None:
                 align=PP_ALIGN.CENTER,
             )
 
-    # Clean bottom launch bar
     _add_line(slide, 0.65, 6.08, 12.03, height=0.014, color=RULE)
     _add_textbox(
         slide,
@@ -1113,7 +1527,7 @@ def build_slide_09(prs: PresentationType) -> None:
         6.22,
         12.03,
         0.48,
-        text="Launch:  uv run streamlit run demo/app.py   ·   Reuses model/scorer.py & rubric/ellipse_rubric.json directly (zero duplicated logic).",
+        text="Launch:  uv run streamlit run demo/app.py   ·   Reuses model/scorer.py & rubric/ellipse_rubric.json directly.",
         font_name=FONT_SANS,
         font_size=12.0,
         bold=True,
@@ -1124,11 +1538,9 @@ def build_slide_09(prs: PresentationType) -> None:
     _set_notes(
         slide,
         "Timing: ~1:00.\n"
-        "Stage 5 turns every discovery into our live interview app. Stage 1's leaky filter became our input "
-        "guardrails; Stage 3's harshness discovery became an optional +0.72 calibration reference toggle in Tab 1 "
-        "alongside inline highlighted verbatim quotes; and Stage 4's perturbation test became Tab 2 — an interactive "
-        "Original vs. Modified Diff Lab with token-exact diffs and a live Target vs. Spillover chart, ready for "
-        "whatever essays you hand me in the next five minutes.",
+        "Stage 5 turns every discovery into our live interview app: input guardrails (verified at 0/6,482 false "
+        "positives on ELLIPSE), Tab 1 inline highlighted quotes + optional +0.72 calibration reference toggle, and "
+        "Tab 2 interactive Original vs. Modified Diff Lab with live Target vs. Spillover chart.",
     )
 
 
@@ -1143,7 +1555,6 @@ def build_slide_10(prs: PresentationType) -> None:
         active_stage=4,
     )
 
-    # Left 44%: Ultra-crisp 4 Limitations
     _add_textbox(slide, 0.65, 1.34, 5.20, 0.34, "Four Honest Limitations", FONT_SANS, 14.0, bold=True, color=NAVY)
     _add_bullets(
         slide,
@@ -1154,7 +1565,7 @@ def build_slide_10(prs: PresentationType) -> None:
         [
             ("1. Subset Variance:", "Locked N = 200 / 2,571 widens macro CIs (±0.05)."),
             ("2. Single Model:", "Harshness offset (−0.72) may vary across LLMs."),
-            ("3. Pretraining Risk:", "test.csv is sealed, but train.csv was on Kaggle (2022)."),
+            ("3. Pretraining Risk:", "test.csv is sealed, but train.csv was public (2022)."),
             ("4. Corpus Scope:", "Grade 8–12 ELLs only; spiky essays MFRM-pruned."),
         ],
         font_size=12.5,
@@ -1163,7 +1574,6 @@ def build_slide_10(prs: PresentationType) -> None:
         bullet_char="",
     )
 
-    # Right 52%: Clean 2x2 Next Experiment Design
     _add_rect(slide, 6.20, 1.34, 6.48, 3.42, fill_color=TINT_BG, line_color=RULE, line_pt=0.6)
     _add_rect(slide, 6.20, 1.34, 0.07, 3.42, fill_color=NAVY)
     _add_textbox(
@@ -1186,7 +1596,7 @@ def build_slide_10(prs: PresentationType) -> None:
         2.72,
         [
             ("Trigger:", "Scalar alignment already lifts Full from 0.345 → 0.588* (> human)."),
-            ("Factors:", "Prompt (Full vs. Shuffled) × Calibration (Zero-Shot vs. 3-Shot train.csv anchors at 1.5, 3.0, 4.5 + affine fit [3, 6])."),
+            ("Factors:", "Prompt (Full vs. Shuffled) × Calibration (Zero-Shot vs. 3-Shot train anchors at 1.5, 3.0, 4.5 + affine fit [3, 6])."),
             ("Replication:", "Run across Gemini + open-weight Qwen / Llama."),
             ("Prediction:", "Removes −0.72 bias, restores Full > Shuffled on raw QWK, keeps ICC 0.874 & 3.36× selectivity."),
         ],
@@ -1194,7 +1604,6 @@ def build_slide_10(prs: PresentationType) -> None:
         space_after=8.0,
     )
 
-    # Bottom crisp 1-sentence conclusion + compact references
     _add_line(slide, 0.65, 5.04, 12.03, height=0.018, color=NAVY)
     _add_textbox(
         slide,
@@ -1215,7 +1624,7 @@ def build_slide_10(prs: PresentationType) -> None:
         5.98,
         12.03,
         0.88,
-        text="References:  [1] Mizumoto & Eguchi (2023) · [2] Naismith et al. (2023) · [3] Yancey et al. (2023) · [4] Zheng et al. (2023) · [5] Bannò et al. (2024) · [6] Hashemi et al. (2024) · [7] Crossley et al. (2023) · [8] Landis & Koch (1977) · [9] Wright & Linacre (1994).\nOffline Reproduction: uv run python reproduce.py (~11s)  |  Switching now to Live Demo & Q&A.",
+        text="References:  [1] Mizumoto & Eguchi (2023) · [2] Naismith et al. (2023) · [3] Yancey et al. (2023) · [4] Zheng et al. (2023) · [5] Bannò et al. (2024) · [6] Hashemi et al. (2024) · [7] Crossley et al. (2023) · [8] Landis & Koch (1977) · [9] Wright & Linacre (1994).\nOffline Reproduction: uv run python reproduce.py (~11s; --verify-live 2 = 100% exact match)  |  Switching now to Live Demo & Q&A.",
         font_name=FONT_SANS,
         font_size=9.5,
         color=MUTED,
@@ -1225,7 +1634,7 @@ def build_slide_10(prs: PresentationType) -> None:
     _set_notes(
         slide,
         "Timing: ~1:30 (Total talk: ~14:30-15:00).\n"
-        "To close cleanly: we note four clear limitations — N=200 subset variance, single model family, 2022 Kaggle "
+        "To close cleanly: we note four clear limitations — N=200 subset variance, single model family, 2022 public "
         "exposure of train.csv, and ELLIPSE's Grade 8-12 MFRM-pruned scope. Because removing a single scalar bias "
         "already lifts Full Rubric to 0.588, the exact next experiment is a 2x2 factorial crossing Full vs. Shuffled "
         "with 3-shot stratified train anchors and affine calibration across Gemini plus an open-weight model. "

@@ -29,6 +29,7 @@ if str(ROOT) not in sys.path:
 
 from model.schemas import CONDITIONS, CRITERIA, DEFAULT_MODEL, Condition
 from model.scorer import get_client, load_rubric, score_essay
+from utils.results_viz import COND_COLORS, RECHARTS_CORAL, RECHARTS_TEAL, round_bars, style_recharts_ax
 from utils.text_utils import (
     check_input_guardrails,
     essay_forensics,
@@ -123,49 +124,56 @@ def _plot_single_or_pair(res_a: dict, label_a: str, res_b: dict | None = None, l
 
     if res_b is None:
         fig, ax = plt.subplots(figsize=(6.4, 3.4))
-        bars = ax.barh(x, va, color="#1E88E5", height=0.55)
+        ax.set_xlim(0, 5.45)
+        ax.set_ylim(-0.6, len(CRITERIA) - 0.4)
+        style_recharts_ax(ax, grid_axis="x")
+        bars = ax.barh(x, va, color=COND_COLORS["full"], height=0.54, zorder=3)
+        round_bars(ax, bars, horizontal=True)
         for bar, v in zip(bars, va):
-            ax.text(v + 0.08, bar.get_y() + bar.get_height() / 2, f"{v:.1f}", va="center", fontsize=9)
+            ax.text(v + 0.09, bar.get_y() + bar.get_height() / 2, f"{v:.1f}", va="center", fontsize=9.0, color="#374151")
         ax.set_yticks(x)
-        ax.set_yticklabels(labels)
-        ax.set_xlim(0, 5.4)
-        ax.set_xlabel("Score (1.0 - 5.0)")
-        ax.set_title(f"{label_a} — Criterion Scores")
-        ax.grid(axis="x", alpha=0.35)
+        ax.set_yticklabels(labels, fontsize=9.0)
+        ax.set_xlabel("Score (1.0 – 5.0)")
+        ax.set_title(f"{label_a} — Criterion Scores", fontsize=10.8, fontweight="semibold", pad=10)
         fig.tight_layout()
         return fig
 
     vb = [res_b["scores"][c]["score"] for c in CRITERIA]
     deltas = [b - a for a, b in zip(va, vb)]
-    fig, axes = plt.subplots(1, 2, figsize=(11.5, 3.5))
+    fig, axes = plt.subplots(1, 2, figsize=(11.5, 3.6))
 
     w = 0.36
-    axes[0].bar(x - w / 2, va, width=w, color="#1E88E5", label=label_a)
-    axes[0].bar(x + w / 2, vb, width=w, color="#FB8C00", label=label_b)
+    axes[0].set_ylim(0, 5.45)
+    axes[0].set_xlim(-0.55, len(CRITERIA) - 0.45)
+    style_recharts_ax(axes[0], grid_axis="y")
+    b1 = axes[0].bar(x - w / 2, va, width=w * 0.90, color=COND_COLORS["full"], label=label_a, zorder=3)
+    b2 = axes[0].bar(x + w / 2, vb, width=w * 0.90, color=COND_COLORS["shuffled"], label=label_b, zorder=3)
+    round_bars(axes[0], b1)
+    round_bars(axes[0], b2)
     axes[0].set_xticks(x)
-    axes[0].set_xticklabels(labels, rotation=18, ha="right", fontsize=8.5)
-    axes[0].set_ylim(0, 5.4)
-    axes[0].set_ylabel("Score (1.0 - 5.0)")
-    axes[0].set_title(f"{label_a} vs. {label_b}")
-    axes[0].legend(fontsize=8.5)
-    axes[0].grid(axis="y", alpha=0.35)
+    axes[0].set_xticklabels(labels, rotation=16, ha="right", fontsize=8.8)
+    axes[0].set_ylabel("Score (1.0 – 5.0)")
+    axes[0].set_title(f"{label_a} vs. {label_b}", fontsize=10.8, fontweight="semibold", pad=10)
+    axes[0].legend(fontsize=8.6, frameon=False)
 
-    colors = ["#2E7D32" if d > 0 else ("#C62828" if d < 0 else "#90A4AE") for d in deltas]
-    bars = axes[1].barh(x, deltas, color=colors, height=0.55)
-    axes[1].axvline(0, color="#263238", lw=1.0)
+    lim = max(1.0, max(abs(d) for d in deltas) + 0.45)
+    axes[1].set_xlim(-lim, lim)
+    axes[1].set_ylim(-0.6, len(CRITERIA) - 0.4)
+    style_recharts_ax(axes[1], grid_axis="x")
+    colors = [RECHARTS_TEAL if d > 0 else (RECHARTS_CORAL if d < 0 else COND_COLORS["names_only"]) for d in deltas]
+    bars = axes[1].barh(x, deltas, color=colors, height=0.54, zorder=3)
+    round_bars(axes[1], bars, horizontal=True)
+    axes[1].axvline(0, color="#9CA3AF", lw=1.0, zorder=2)
     for bar, d in zip(bars, deltas):
-        offset = 0.04 if d >= 0 else -0.04
+        offset = 0.05 if d >= 0 else -0.05
         axes[1].text(
             d + offset, bar.get_y() + bar.get_height() / 2, f"{d:+.1f}",
-            va="center", ha="left" if d >= 0 else "right", fontsize=8.8,
+            va="center", ha="left" if d >= 0 else "right", fontsize=8.8, color="#374151",
         )
     axes[1].set_yticks(x)
-    axes[1].set_yticklabels(labels, fontsize=8.5)
-    lim = max(1.0, max(abs(d) for d in deltas) + 0.4)
-    axes[1].set_xlim(-lim, lim)
-    axes[1].set_xlabel(f"Score Change ({label_b} - {label_a})")
-    axes[1].set_title("Exact Per-Criterion Delta")
-    axes[1].grid(axis="x", alpha=0.35)
+    axes[1].set_yticklabels(labels, fontsize=8.8)
+    axes[1].set_xlabel(f"Score Change ({label_b} − {label_a})")
+    axes[1].set_title("Exact Per-Criterion Delta", fontsize=10.8, fontweight="semibold", pad=10)
     fig.tight_layout()
     return fig
 
