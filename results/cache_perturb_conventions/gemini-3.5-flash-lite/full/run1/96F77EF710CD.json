@@ -1,0 +1,57 @@
+{
+  "essay_id": "96F77EF710CD",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-11T00:19:47.176636+00:00",
+  "latency_s": 1.84,
+  "parse_attempts": 1,
+  "prompt_tokens": 1430,
+  "output_tokens": 470,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "first i think that is a good phrase because is true",
+      "justification": "The writer uses basic transitional markers like first and second to organize the essay, though cohesion is somewhat repetitive and mechanical."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "if you want to be a good singer and you know about music but you dont try to demostrate your talent you never can do something like a singer and you never will be in big escenaries",
+      "justification": "The writer attempts complex conditional and compound structures, but run-on sentences and structural problems are evident."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "professional",
+      "justification": "The vocabulary is minimally adequate for discussing personal growth and careers, featuring some topic-related terms alongside basic word choices."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "do all the posible to be a better in your carrier",
+      "justification": "The phraseology is restricted to basic lexical bundles with awkward collocations and noticeable misuses."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "i writing you today because i want to tell you about what i think about your phrase",
+      "justification": "Numerous grammatical errors are present, including missing auxiliary verbs, subject-verb agreement issues, and missing pronouns."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "dear ralph waldo emerson",
+      "justification": "The text completely lacks capitalization and standard punctuation throughout, creating frequent and distracting errors."
+    }
+  }
+}

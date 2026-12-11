@@ -1,0 +1,57 @@
+{
+  "essay_id": "1598CF951277",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-11T00:17:44.058994+00:00",
+  "latency_s": 3.856,
+  "parse_attempts": 1,
+  "prompt_tokens": 1599,
+  "output_tokens": 490,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "that why some people said i dont like this group then they ask if they can move for different group",
+      "justification": "The text relies on repetitive and run-on structures with minimal cohesive transitions to structure paragraphs logically."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "because when we come front different counry and we dont no speak inglish is very difficult",
+      "justification": "The essay is characterized by run-on sentences and a lack of proper subordination, leading to severe structural problems."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "is a gropu and they do not has to stop talking about persons",
+      "justification": "Vocabulary is elementary and repetitive, with frequent word choice and word form errors that occasionally distort meaning."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "we help doing work in project also working on group help to know new friends",
+      "justification": "Phrasal patterns are awkward, unnatural, and frequently misused, reflecting a lack of standard collocations."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "if he or she do not enythig we has to help hen because is new",
+      "justification": "There are pervasive errors in verb forms, subject-verb agreement, pronouns, and tense usage throughout the essay."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "i think the best benefits of working with a group if becasuse",
+      "justification": "The writer fails to use standard capitalization at the beginning of sentences and exhibits frequent, distracting spelling and punctuation errors."
+    }
+  }
+}

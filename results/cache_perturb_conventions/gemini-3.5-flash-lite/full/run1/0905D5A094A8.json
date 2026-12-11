@@ -1,0 +1,57 @@
+{
+  "essay_id": "0905D5A094A8",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-11T00:17:30.088630+00:00",
+  "latency_s": 2.515,
+  "parse_attempts": 2,
+  "prompt_tokens": 1506,
+  "output_tokens": 580,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "most companies or employers are looking employ person who has experience in the work i think the employers in some case dont have to look someone who has experience because for many people is their first job and they dont have experience in none type of job so how they can have experience if they never work",
+      "justification": "The text lacks proper punctuation and paragraph breaks initially, creating a run-on structure with repetitive sequencing."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "i think the employers can evaluated to the employee during a couple of time and see is he/she is a good worker because you dont know is a person have potential in something if they never try or if no one give to then the opportunity to try it",
+      "justification": "The essay contains pervasive sentence structure issues, featuring long run-on sentences joined by run-on clauses rather than appropriate subordination or coordination."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "someone how wants to work someone how is responsible honest and hardworkers",
+      "justification": "The vocabulary is very limited and basic, with recurrent word-form errors like 'hardworkers' instead of 'hard workers'."
+    },
+    "phraseology": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "give to then the opportunity to try it during the time that they are learn how to work",
+      "justification": "Frequent misuse of lexical chunks and prepositions demonstrates poor command of natural English collocations."
+    },
+    "grammar": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "the employers should have to giving to them a opportunity to those person how dont have experience",
+      "justification": "Grammatical errors are pervasive throughout, including incorrect verb tenses, missing auxiliary verbs, and faulty subject-verb agreement."
+    },
+    "conventions": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.9,
+      "quote": "most companies or employers are looking employ person who has experience in the work i think the employers in some case dont have to look someone who has experience",
+      "justification": "The text completely lacks capitalization, apostrophes for contractions, and sentence-ending punctuation throughout."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "006BBA75CDC8",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-11T00:17:05.807417+00:00",
+  "latency_s": 1.965,
+  "parse_attempts": 1,
+  "prompt_tokens": 1453,
+  "output_tokens": 502,
+  "scores": {
+    "cohesion": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "first off you learn more things then you already know and you just dont be just sitting around not being active and wasteing your time",
+      "justification": "The essay lacks proper punctuation and paragraph breaks, relying on run-on sentences that make the logical sequencing of ideas difficult to follow."
+    },
+    "syntax": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "it not help you with anything on the way to help you be be the person you want to be why is it always good to be doing something",
+      "justification": "The writing suffers from pervasive run-on structures and missing periods between independent clauses, resulting in severe sentence formation errors."
+    },
+    "vocabulary": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "alots of things",
+      "justification": "The vocabulary is very basic, repetitive, and marred by lexical errors like non-standard word forms."
+    },
+    "phraseology": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.85,
+      "quote": "take more time to do something that takes hard work to do",
+      "justification": "The phrasing is frequently repetitive and clunky, conveying basic meanings with little variety or idiomatic usage."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "when we are not active we will be slow and take more time",
+      "justification": "Numerous grammatical errors, including missing auxiliary verbs, incorrect verb forms, and tense shifts, appear throughout the text."
+    },
+    "conventions": {
+      "score": 1.0,
+      "raw_score": 1.0,
+      "confidence": 0.95,
+      "quote": "we do accomplish more when we are doing something then not doing anything at all when we are not active",
+      "justification": "There is a total absence of capital letters and end punctuation across the entire essay, making conventions nearly nonexistent."
+    }
+  }
+}

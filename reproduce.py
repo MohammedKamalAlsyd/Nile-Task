@@ -32,6 +32,7 @@ if str(ROOT) not in sys.path:
 
 from evaluation.analyze_results import run_full_analysis
 from evaluation.data_split import load_splits, select_stratified_subset
+from evaluation.perturbation_test import PERTURB_CACHE_DIR, run_perturbation_test
 from evaluation.run_experiment import evaluate_baselines_and_ceiling, run_llm_batch
 from model.schemas import CONDITIONS, CRITERIA, DEFAULT_MODEL
 from model.scorer import DEFAULT_CACHE_DIR, get_client, load_rubric, score_essay
@@ -114,8 +115,13 @@ def main() -> None:
     print("\n[3/4] Running pre-registered statistical tests & error diagnostics from results/cache/...")
     run_full_analysis(model=args.model)
 
-    # 4. Generate all 6 publication figures
-    print("\n[4/4] Generating report & slide figures...")
+    # 4. Reproduce controlled single-criterion perturbation summary from cache (0 API calls)
+    if PERTURB_CACHE_DIR.exists():
+        print("\n[4/5] Reproducing controlled Break-Conventions perturbation test (n=20) from cache...")
+        run_perturbation_test(model=args.model)
+
+    # 5. Generate all 6 publication figures
+    print("\n[5/5] Generating report & slide figures...")
     figs = generate_all_figures()
 
     elapsed = time.perf_counter() - t0

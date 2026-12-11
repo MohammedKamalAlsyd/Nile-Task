@@ -1,0 +1,57 @@
+{
+  "essay_id": "744C96D9BE0B",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-11T00:19:18.085080+00:00",
+  "latency_s": 1.849,
+  "parse_attempts": 1,
+  "prompt_tokens": 1686,
+  "output_tokens": 498,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "first reason you accomplish more being active is when you want a goal in life you will try to reach it",
+      "justification": "The essay uses basic transitional markers like first reason and another reason to sequence paragraphs, but the overall flow relies heavily on run-on structures."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "if a person is being active and doing something all the time you are most likely to accomplish a activity or job some people believe that being inactive sometimes doesnt hurt and can cause less stress or you dont have to rush everything",
+      "justification": "The writer attempts complex sentences using conditional and relative clauses, but long unpunctuated run-on sentences create significant structural problems."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "build up tasks that will never go away",
+      "justification": "The vocabulary is minimally adequate for discussing productivity and goals, but often relies on basic or slightly imprecise word choices."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "take their mind set off negative thoughts",
+      "justification": "Phrases are generally understandable and use common collocations, but they lack variety and occasionally sound awkward."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "accomplish a activity",
+      "justification": "Frequent grammatical errors, such as missing articles, determiner-noun agreement issues like an activity, and pronoun shifts, occur throughout the text."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "active or inactive",
+      "justification": "The text completely lacks capitalization at the beginning of sentences and proper nouns, and relies solely on lowercase letters with minimal punctuation."
+    }
+  }
+}

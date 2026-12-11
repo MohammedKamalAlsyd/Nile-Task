@@ -1,0 +1,298 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "perturbation": "break_conventions_no_caps_no_punct",
+  "target_criterion": "conventions",
+  "n_essays": 20,
+  "seed": 42,
+  "target_mean_abs_delta": 1.025,
+  "other5_mean_abs_delta": 0.305,
+  "selectivity_ratio": 3.360655737704918,
+  "wilcoxon_p_target_vs_other": 0.0003596227521207614,
+  "rank_biserial_r": 0.9095238095238095,
+  "per_criterion": {
+    "cohesion": {
+      "orig_mean": 2.525,
+      "mod_mean": 2.25,
+      "mean_signed_delta": -0.275,
+      "mean_abs_delta": 0.325,
+      "pct_dropped": 55.00000000000001
+    },
+    "syntax": {
+      "orig_mean": 2.3,
+      "mod_mean": 1.875,
+      "mean_signed_delta": -0.425,
+      "mean_abs_delta": 0.425,
+      "pct_dropped": 65.0
+    },
+    "vocabulary": {
+      "orig_mean": 2.475,
+      "mod_mean": 2.225,
+      "mean_signed_delta": -0.25,
+      "mean_abs_delta": 0.25,
+      "pct_dropped": 50.0
+    },
+    "phraseology": {
+      "orig_mean": 2.125,
+      "mod_mean": 1.95,
+      "mean_signed_delta": -0.175,
+      "mean_abs_delta": 0.225,
+      "pct_dropped": 40.0
+    },
+    "grammar": {
+      "orig_mean": 2.0,
+      "mod_mean": 1.75,
+      "mean_signed_delta": -0.25,
+      "mean_abs_delta": 0.3,
+      "pct_dropped": 45.0
+    },
+    "conventions": {
+      "orig_mean": 2.3,
+      "mod_mean": 1.275,
+      "mean_signed_delta": -1.025,
+      "mean_abs_delta": 1.025,
+      "pct_dropped": 85.0
+    }
+  },
+  "essays": [
+    {
+      "essay_id": "006BBA75CDC8",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": -0.5,
+        "syntax": -0.5,
+        "vocabulary": -0.5,
+        "phraseology": 0.0,
+        "grammar": 0.0,
+        "conventions": -1.0
+      }
+    },
+    {
+      "essay_id": "04C82DE05927",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": -0.5,
+        "syntax": -0.5,
+        "vocabulary": -0.5,
+        "phraseology": 0.0,
+        "grammar": -0.5,
+        "conventions": -0.5
+      }
+    },
+    {
+      "essay_id": "0905D5A094A8",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": -0.5,
+        "syntax": -0.5,
+        "vocabulary": -0.5,
+        "phraseology": -0.5,
+        "grammar": -0.5,
+        "conventions": -1.5
+      }
+    },
+    {
+      "essay_id": "1044E1AAD86E",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": -0.5,
+        "syntax": -1.0,
+        "vocabulary": 0.0,
+        "phraseology": -0.5,
+        "grammar": -0.5,
+        "conventions": -2.0
+      }
+    },
+    {
+      "essay_id": "1598CF951277",
+      "score_band": "Low",
+      "deltas": {
+        "cohesion": 0.5,
+        "syntax": 0.0,
+        "vocabulary": 0.0,
+        "phraseology": 0.0,
+        "grammar": 0.0,
+        "conventions": 0.0
+      }
+    },
+    {
+      "essay_id": "199C1E645FB4",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": -0.5,
+        "syntax": -0.5,
+        "vocabulary": -0.5,
+        "phraseology": 0.0,
+        "grammar": -0.5,
+        "conventions": -1.0
+      }
+    },
+    {
+      "essay_id": "1A88F6F7E8CE",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": 0.0,
+        "syntax": -0.5,
+        "vocabulary": -0.5,
+        "phraseology": 0.0,
+        "grammar": 0.0,
+        "conventions": 0.0
+      }
+    },
+    {
+      "essay_id": "2F0BD3FAFB2E",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": -0.5,
+        "syntax": 0.0,
+        "vocabulary": 0.0,
+        "phraseology": 0.0,
+        "grammar": 0.0,
+        "conventions": -1.0
+      }
+    },
+    {
+      "essay_id": "3875FD41B005",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": 0.0,
+        "syntax": 0.0,
+        "vocabulary": 0.0,
+        "phraseology": 0.0,
+        "grammar": 0.5,
+        "conventions": 0.0
+      }
+    },
+    {
+      "essay_id": "50F0190B5C09",
+      "score_band": "High",
+      "deltas": {
+        "cohesion": 0.0,
+        "syntax": -0.5,
+        "vocabulary": 0.0,
+        "phraseology": 0.0,
+        "grammar": -0.5,
+        "conventions": -1.5
+      }
+    },
+    {
+      "essay_id": "55B605649F35",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": -1.0,
+        "syntax": -1.5,
+        "vocabulary": -0.5,
+        "phraseology": -0.5,
+        "grammar": -1.0,
+        "conventions": -1.5
+      }
+    },
+    {
+      "essay_id": "5CF677AC0E17",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": 0.0,
+        "syntax": 0.0,
+        "vocabulary": 0.0,
+        "phraseology": 0.0,
+        "grammar": 0.0,
+        "conventions": -0.5
+      }
+    },
+    {
+      "essay_id": "64FA1F7F556F",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": 0.0,
+        "syntax": -0.5,
+        "vocabulary": -0.5,
+        "phraseology": 0.0,
+        "grammar": -0.5,
+        "conventions": -1.0
+      }
+    },
+    {
+      "essay_id": "650FFD51AD15",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": 0.0,
+        "syntax": -0.5,
+        "vocabulary": -0.5,
+        "phraseology": -0.5,
+        "grammar": -0.5,
+        "conventions": -1.0
+      }
+    },
+    {
+      "essay_id": "744C96D9BE0B",
+      "score_band": "High",
+      "deltas": {
+        "cohesion": -0.5,
+        "syntax": -1.0,
+        "vocabulary": -0.5,
+        "phraseology": -0.5,
+        "grammar": -1.0,
+        "conventions": -1.5
+      }
+    },
+    {
+      "essay_id": "87263FC3308B",
+      "score_band": "Low",
+      "deltas": {
+        "cohesion": -0.5,
+        "syntax": -0.5,
+        "vocabulary": 0.0,
+        "phraseology": -0.5,
+        "grammar": 0.0,
+        "conventions": -0.5
+      }
+    },
+    {
+      "essay_id": "8D4183A83E96",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": 0.0,
+        "syntax": 0.0,
+        "vocabulary": 0.0,
+        "phraseology": 0.5,
+        "grammar": 0.0,
+        "conventions": -1.0
+      }
+    },
+    {
+      "essay_id": "96F77EF710CD",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": 0.0,
+        "syntax": 0.0,
+        "vocabulary": 0.0,
+        "phraseology": -0.5,
+        "grammar": 0.0,
+        "conventions": -1.5
+      }
+    },
+    {
+      "essay_id": "9E987A93FC75",
+      "score_band": "High",
+      "deltas": {
+        "cohesion": -0.5,
+        "syntax": -0.5,
+        "vocabulary": -0.5,
+        "phraseology": 0.0,
+        "grammar": 0.0,
+        "conventions": -2.0
+      }
+    },
+    {
+      "essay_id": "9F5DEA54203D",
+      "score_band": "Mid",
+      "deltas": {
+        "cohesion": -0.5,
+        "syntax": 0.0,
+        "vocabulary": 0.0,
+        "phraseology": -0.5,
+        "grammar": 0.0,
+        "conventions": -1.5
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "essay_id": "50F0190B5C09",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-11T00:18:14.776824+00:00",
+  "latency_s": 1.771,
+  "parse_attempts": 1,
+  "prompt_tokens": 1315,
+  "output_tokens": 484,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.9,
+      "quote": "however the student in 21st generation have lower average scores",
+      "justification": "The writer uses basic transitional devices like 'however' to connect contrasting ideas, though overall organizational control is somewhat repetitive."
+    },
+    "syntax": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "as the smart phone uses increased many classes are tend to allow smart phone uses when it helps to find and understand topics and concepts in classes",
+      "justification": "Complex sentences are attempted, but run-on structures and awkward phrasing indicate emerging control over syntactic boundaries."
+    },
+    "vocabulary": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "educational smart phone uses cause negative effects to student study habit",
+      "justification": "Vocabulary is minimally adequate for the topic, relying on repetitive terms like 'smart phone' and simple word choices with limited precision."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "takes the huge portion",
+      "justification": "Collocations are sometimes unnatural or misused, reflecting a narrow range of lexical bundles."
+    },
+    "grammar": {
+      "score": 2.0,
+      "raw_score": 2.0,
+      "confidence": 0.9,
+      "quote": "the 21st generation has been lived with the exponential growth",
+      "justification": "Frequent grammatical errors such as incorrect passive verb forms and missing articles are present throughout the text."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.9,
+      "quote": "the 21st generation has been lived with the exponential growth of technology expecially smart phone in our life smart phone takes the huge portion",
+      "justification": "The text lacks terminal punctuation between clauses, has spelling errors like 'expecially', and misses necessary capitalization."
+    }
+  }
+}

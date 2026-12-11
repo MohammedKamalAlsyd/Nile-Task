@@ -1,0 +1,57 @@
+{
+  "essay_id": "9F5DEA54203D",
+  "condition": "full",
+  "model": "gemini-3.5-flash-lite",
+  "run_id": 1,
+  "temperature": 0.0,
+  "seed": 42,
+  "timestamp_utc": "2026-12-11T00:19:58.816191+00:00",
+  "latency_s": 1.562,
+  "parse_attempts": 1,
+  "prompt_tokens": 1337,
+  "output_tokens": 467,
+  "scores": {
+    "cohesion": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "my first reason on why going outside is still an enjoyable activity is because you get to play all sorts of games",
+      "justification": "The essay uses repetitive transitional phrases to connect ideas, which creates a somewhat mechanical structure."
+    },
+    "syntax": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "playing sports can help improve your bodies muscles going outside can also make you have more endurance and be able to work better as a adult",
+      "justification": "The text contains run-on sentences and a limited range of complex syntactic structures."
+    },
+    "vocabulary": {
+      "score": 3.0,
+      "raw_score": 3.0,
+      "confidence": 0.95,
+      "quote": "the amount of games you can play outside is endless",
+      "justification": "The vocabulary is minimally adequate for the topic with basic word choices and limited precision."
+    },
+    "phraseology": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.9,
+      "quote": "play all sorts of games such as tug of war soccer football and all other sorts of games",
+      "justification": "There is noticeable repetition and a narrow range of phrasal usage throughout the text."
+    },
+    "grammar": {
+      "score": 2.5,
+      "raw_score": 2.5,
+      "confidence": 0.95,
+      "quote": "your bodies muscles",
+      "justification": "Grammatical errors such as missing possessive apostrophes and article misuse occur throughout the essay."
+    },
+    "conventions": {
+      "score": 1.5,
+      "raw_score": 1.5,
+      "confidence": 0.95,
+      "quote": "generic_name and i enjoyed going outside we used to play on the swings",
+      "justification": "The complete lack of capitalization and punctuation, including missing periods and commas, makes the conventions extremely weak."
+    }
+  }
+}
